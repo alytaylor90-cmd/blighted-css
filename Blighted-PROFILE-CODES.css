@@ -31,7 +31,7 @@ PROFILE CODES
 .bw-tl-p34 br{display:none!important;content:none!important;}
 
 .bw-tl-p34{padding:clamp(8px,4%,32px);background:rgba(var(--layd),.96);border:1px solid rgba(var(--text1),.05)}.bw-tl-p34 .bw-tl-head{position:relative;padding:0 0 24px 38px}.bw-tl-p34 .bw-tl-star{position:absolute;left:0;top:2px;font-size:23px;color:rgba(var(--ug2),.7);text-shadow:0 0 12px rgba(var(--ug2),.3)}.bw-tl-p34 .bw-tl-title{font-family:var(--title1);font-size:42px;line-height:1.08;color:rgba(var(--text1),.93)}.bw-tl-p34 .bw-tl-sub{margin-top:7px;font-family:var(--font5);font-size:12px;color:rgba(var(--text1),.5)}
-.bw-tl-p34 .bw-tl-events{position:relative}.bw-tl-p34 .bw-tl-events:before{content:'';position:absolute;left:19px;top:10px;bottom:10px;width:1px;background:linear-gradient(to bottom,rgba(var(--ug1),.35),rgba(var(--ug2),.55),rgba(var(--ug3),.55),rgba(var(--ug4),.35));transform:rotate(3deg);transform-origin:top}.bw-tl-p34 p{position:relative;padding:17px 20px 17px 58px;margin-bottom:12px}.bw-tl-p34 p:before{content:'âœ¦';position:absolute;left:10px;top:18px;color:rgba(var(--ug2),.7);text-shadow:0 0 8px rgba(var(--ug2),.25)}
+.bw-tl-p34 .bw-tl-events{position:relative}.bw-tl-p34 .bw-tl-events:before{content:'';position:absolute;left:19px;top:10px;bottom:10px;width:1px;background:linear-gradient(to bottom,rgba(var(--ug1),.35),rgba(var(--ug2),.55),rgba(var(--ug3),.55),rgba(var(--ug4),.35));transform:rotate(3deg);transform-origin:top}.bw-tl-p34 p{position:relative;padding:17px 20px 17px 58px;margin-bottom:12px}.bw-tl-p34 p:before{content:'\002726';position:absolute;left:10px;top:18px;color:rgba(var(--ug2),.7);text-shadow:0 0 8px rgba(var(--ug2),.25)}
 .bw-tl-p34 .bw-tl-date{display:inline-block;padding:5px 7px;background:rgba(var(--ug2),.07);font:700 6px/1 var(--font1);letter-spacing:.14em;color:rgba(var(--ug2),.72)}.bw-tl-p34 .bw-tl-entry-title{display:block;margin:7px 0 5px;font-family:var(--title1);font-size:26px;color:rgba(var(--text1),.9)}.bw-tl-p34 .bw-tl-event{display:block}
 
 .bw-tl-p35{box-sizing:border-box;width:100%;max-width:950px;min-width:0;margin:28px auto;font-family:var(--font2);font-size:11px;line-height:19px;color:rgba(var(--text1),.72);}
@@ -638,7 +638,7 @@ PROFILE CODES
 }
 
 .bfe-template4 .bfe-hero::before {
-  content: "â¦";
+  content: "\002766";
   display: block;
   font-size: 70px;
   line-height: 1;
@@ -665,7 +665,7 @@ PROFILE CODES
 }
 
 .bfe-template4 .bfe-chapter::before {
-  content: "âœ¥";
+  content: "\002725";
   display: block;
   font-size: 30px;
   color: rgb(var(--text2));
@@ -920,7 +920,7 @@ PROFILE CODES
 }
 
 .bfe-template7 .bfe-quote::before {
-  content: "â€œ";
+  content: "\00201C";
   display: block;
   font: 90px/.7 var(--bf-serif);
   color: rgb(var(--text2));
@@ -2210,7 +2210,7 @@ PROFILE CODES
 }
 
 .bfe-template20 .bfe-hero::before {
-  content: "âœ¦  âœ§  âœ¦";
+  content: "\002726  \002727  \002726";
   display: block;
   margin-bottom: 25px;
   font: 45px/1 var(--bfe-serif);
@@ -2241,7 +2241,7 @@ PROFILE CODES
 }
 
 .bfe-template20 .bfe-chapter::before {
-  content: "âœ§";
+  content: "\002727";
   display: block;
   margin-bottom: 15px;
   font: 45px/1 var(--bfe-serif);
@@ -2674,7 +2674,7 @@ PROFILE CODES
 }
 
 .bfe-template21 .bfe-hero::after {
-  content: "âœ¦  â–  âœ¦";
+  content: "\002726  \002756  \002726";
   display: block;
   margin-top: 30px;
   color: var(--med-sub);
@@ -2749,7 +2749,7 @@ PROFILE CODES
 }
 
 .bfe-template22 .bfe-section::before {
-  content: "âœ§";
+  content: "\002727";
   position: absolute;
   top: 35px;
   left: 12px;
@@ -2832,7 +2832,7 @@ PROFILE CODES
 }
 
 .bfe-template23 .bfe-sigil::before {
-  content: "âœ§";
+  content: "\002727";
   font: 100px/1 var(--med-serif);
   color: var(--med-sub);
   text-shadow: 0 0 25px rgba(var(--ug2),.65);
@@ -2857,7 +2857,7 @@ PROFILE CODES
 }
 
 .bfe-template23 .bfe-chapter::before {
-  content: "âœ¦ âœ§ âœ¦";
+  content: "\002726 \002727 \002726";
   display: block;
   margin-bottom: 15px;
   color: var(--med-sub);
@@ -2967,7 +2967,7 @@ PROFILE CODES
 }
 
 .bfe-template25 .bfe-hero::before {
-  content: "â–";
+  content: "\002756";
   display: block;
   margin-bottom: 20px;
   color: var(--med-sub);
@@ -3471,7 +3471,7 @@ Includes styling for: i, b, u, s, a
 }
 
 .bd-wrap5 .bd-med-divider::after{
-  content: "◆"; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 0.95rem; color: rgba(var(--ug3), 0.9); text-shadow: 0 0 12px rgba(var(--ug3), 0.25); background: rgba(var(--layd), 0.75); padding: 0 10px; border-radius: 999px; border: 1px solid rgba(var(--ug3), 0.18);
+  content: "\0025C6"; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 0.95rem; color: rgba(var(--ug3), 0.9); text-shadow: 0 0 12px rgba(var(--ug3), 0.25); background: rgba(var(--layd), 0.75); padding: 0 10px; border-radius: 999px; border: 1px solid rgba(var(--ug3), 0.18);
 }
 
 /* Body area */
@@ -3635,7 +3635,7 @@ Includes styling for: i, b, u, s, a
 /* Center crest */
 
 .bd-wrap6 .bd-herald-divider::after{
-  content: "✦"; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 1.0rem; color: rgba(var(--ug3), 0.95); padding: 2px 14px; border-radius: 999px; background: rgba(var(--layd), 0.78); border: 1px solid rgba(var(--ug3), 0.18); box-shadow: 0 0 18px rgba(var(--ug3), 0.15);
+  content: "\002726"; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-size: 1.0rem; color: rgba(var(--ug3), 0.95); padding: 2px 14px; border-radius: 999px; background: rgba(var(--layd), 0.78); border: 1px solid rgba(var(--ug3), 0.18); box-shadow: 0 0 18px rgba(var(--ug3), 0.15);
 }
 
 /* Body */
@@ -3804,7 +3804,7 @@ Parent scope: .bd-wrap7
 }
 
 .bd-wrap7 .bd-divtext::before, .bd-wrap7 .bd-divtext::after{
-  content: "✦"; font-style: normal; color: rgba(var(--ug3), 0.92); text-shadow: none; opacity: 0.95;
+  content: "\002726"; font-style: normal; color: rgba(var(--ug3), 0.92); text-shadow: none; opacity: 0.95;
 }
 
 /* Body */
@@ -4235,7 +4235,7 @@ Variant scope: .bd-wrap1--medieval4
 }
 
 .bd-wrap1.bd-wrap1--medieval4 .bd-hdr .bd-hdr-title::after{
-  content: "✦"; opacity: 0.75; color: rgba(var(--ug2), 0.90);
+  content: "\002726"; opacity: 0.75; color: rgba(var(--ug2), 0.90);
 }
 
 /* --- Item Table --- */
@@ -4621,7 +4621,7 @@ Variant scope: .bd-wrap1--standard7
 }
 
 .bd-wrap1.bd-wrap1--standard7 .bd-plaque span::after{
-  content: "✧"; opacity: 0.70; color: rgba(var(--ug2),0.90);
+  content: "\002727"; opacity: 0.70; color: rgba(var(--ug2),0.90);
 }
 
 /* wax seal */
@@ -4964,7 +4964,7 @@ Variant scope: .bd-wrap1--maximal12
 }
 
 .bd-wrap1.bd-wrap1--maximal12 .bd-hdr span::after{
-  content: "✦"; opacity: 0.70; color: rgba(var(--ug2),0.55);
+  content: "\002726"; opacity: 0.70; color: rgba(var(--ug2),0.55);
 }
 
 /* --- Item table: left meta + right 100x100 image (soft) --- */
@@ -5445,7 +5445,7 @@ Scope: .bd-quote14 (standalone; no dependency on other templates)
 /* big decorative quote mark (subtle) */
 
 .bd-quote14 .bdq-frame::after{
-  content: "“"; position: absolute; right: 14px; top: 6px; font-family: var(--title1); font-size: 72px; line-height: 1; color: rgba(var(--text1),0.10); pointer-events: none;
+  content: "\00201C"; position: absolute; right: 14px; top: 6px; font-family: var(--title1); font-size: 72px; line-height: 1; color: rgba(var(--text1),0.10); pointer-events: none;
 }
 
 /* Main quote text (25px gradient) */
@@ -12192,7 +12192,7 @@ NEW SPACERS 1-10
 }
 
 .vc-freeform-content .bw-ff-spacer7:before{
-  content: "â—†  â—†  â—†"; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: var(--font1); font-size: 7px; letter-spacing: 16px; color: rgba(var(--ug2),.45);
+  content: "\0025C6  \0025C6  \0025C6"; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: var(--font1); font-size: 7px; letter-spacing: 16px; color: rgba(var(--ug2),.45);
 }
 
 .vc-freeform-content .bw-ff-spacer8{
@@ -17416,7 +17416,7 @@ BLIGHTED FACT TEMPLATES 3-15
 }
 
 .bw-tl-p23 p:before{
-  content: "âœ¦"; position: absolute; left: 18px; top: 20px; color: rgba(var(--ug2),.7);
+  content: "\002726"; position: absolute; left: 18px; top: 20px; color: rgba(var(--ug2),.7);
 }
 
 .bw-tl-p23 .bw-tl-date,.bw-tl-p23 .bw-tl-entry-title,.bw-tl-p23 .bw-tl-event{
@@ -18048,7 +18048,7 @@ BLIGHTED FACT TEMPLATES 3-15
 }
 
 .bw-tl-p34 p:before{
-  content: "âœ¦"; position: absolute; left: 10px; top: 18px; color: rgba(var(--ug2),.7); text-shadow: 0 0 8px rgba(var(--ug2),.25);
+  content: "\002726"; position: absolute; left: 10px; top: 18px; color: rgba(var(--ug2),.7); text-shadow: 0 0 8px rgba(var(--ug2),.25);
 }
 
 .bw-tl-p34 .bw-tl-date{
@@ -19196,3 +19196,6 @@ BLIGHTED FACT TEMPLATES 3-15
   letter-spacing: 0.5px;
   color: rgba(var(--text2), 1);
 }
+
+
+
