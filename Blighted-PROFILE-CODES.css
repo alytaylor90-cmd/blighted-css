@@ -2,6 +2,2972 @@
 PROFILE CODES
 ======================================== */
 
+
+/* ==========================================================
+   BLIGHTED | HISTORY COLLECTION 2.0
+   COMPLETE CSS | ALL TEN TEMPLATES
+   ========================================================== */
+
+/* ==========================================================
+   00. GLOBAL FOUNDATION
+   ========================================================== */
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) {
+  --bf-gradient: linear-gradient(115deg,rgb(var(--ug1)) 0%,rgb(var(--ug2)) 32%,rgb(var(--ug3)) 67%,rgb(var(--ug4)) 100%);
+  --bf-gradient-reverse: linear-gradient(115deg,rgb(var(--ug4)),rgb(var(--ug3)),rgb(var(--ug2)),rgb(var(--ug1)));
+  --bf-gradient-soft: linear-gradient(125deg,rgba(var(--ug1),.18),rgba(var(--ug2),.07),rgba(var(--ug3),.15),rgba(var(--ug4),.08));
+  --bf-1: rgb(var(--ug1));
+  --bf-2: rgb(var(--ug2));
+  --bf-3: rgb(var(--ug3));
+  --bf-4: rgb(var(--ug4));
+  --bf-text: rgb(var(--text1));
+  --bf-muted: rgb(var(--text2));
+  --bf-bg: rgb(var(--layc));
+  --bf-panel: rgb(var(--layb));
+  --bf-serif: var(--font-body2,'Noto Serif',serif);
+  --bf-sans: var(--font-body1,'Lexend',sans-serif);
+  --bf-display: var(--font-title2,'Pirata One',serif);
+  --bf-gothic: var(--font-title1,'UnifrakturMaguntia',serif);
+  position: relative;
+  display: block;
+  width: 100%;
+  max-width: 980px;
+  margin: 35px auto;
+  background: var(--bf-bg);
+  color: var(--bf-text);
+  font: 14px/1.9 var(--bf-serif);
+  overflow: hidden;
+  isolation: isolate;
+  overflow-wrap: anywhere;
+  box-sizing: border-box;
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) *,
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) *::before,
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) *::after {
+  box-sizing: border-box;
+}
+
+/* ==========================================================
+   01. AUTOMATIC LINE BREAK HANDLING
+   ========================================================== */
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) br {
+  display: none !important;
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-writeup br {
+  display: block !important;
+  content: "" !important;
+}
+
+/* ==========================================================
+   02. SHARED STRUCTURAL ELEMENTS
+   ========================================================== */
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-hero {
+  position: relative;
+  z-index: 1;
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-eyebrow {
+  display: block;
+  font: 700 10px/1.6 var(--bf-sans);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: rgb(var(--text2));
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-title {
+  display: block;
+  margin: 12px 0;
+  font: 400 clamp(39px,6vw,76px)/1.12 var(--bf-display);
+  background: var(--bf-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-subtitle {
+  display: block;
+  margin-top: 14px;
+  font: italic 13px/1.8 var(--bf-serif);
+  color: rgb(var(--text2));
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-content {
+  position: relative;
+  z-index: 1;
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-section {
+  position: relative;
+  margin-bottom: 55px;
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-chapter {
+  position: relative;
+  margin-bottom: 22px;
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-number {
+  display: block;
+  font: 700 11px/1.5 var(--bf-sans);
+  letter-spacing: 3px;
+  color: rgb(var(--text2));
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-heading {
+  display: block;
+  margin: 7px 0;
+  font: 400 clamp(27px,4vw,43px)/1.2 var(--bf-display);
+  background: var(--bf-gradient-reverse);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-deck {
+  display: block;
+  font: italic 12px/1.7 var(--bf-serif);
+  color: rgb(var(--text2));
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-writeup {
+  display: block;
+  margin: 20px 0;
+  font: 14px/2.05 var(--bf-serif);
+  text-align: justify;
+  color: rgb(var(--text1));
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-writeup p {
+  margin: 0 0 18px;
+  color: rgb(var(--text1));
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-writeup p:last-child {
+  margin-bottom: 0;
+}
+
+/* ==========================================================
+   03. B, I, U, S, A TAG STYLING
+   ========================================================== */
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-writeup b,
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-writeup strong {
+  font-weight: 800;
+  color: rgb(var(--text1));
+  text-shadow: 0 0 12px rgba(var(--ug2),.25);
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-writeup i,
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-writeup em {
+  font-style: italic;
+  color: rgb(var(--text1));
+  text-shadow: 0 0 10px rgba(var(--ug3),.20);
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-writeup u {
+  color: rgb(var(--text1));
+  text-decoration-line: underline;
+  text-decoration-color: rgb(var(--ug2));
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-writeup s,
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-writeup strike {
+  color: rgb(var(--text1));
+  text-decoration-line: line-through;
+  text-decoration-color: rgb(var(--ug4));
+  text-decoration-thickness: 2px;
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-writeup a {
+  color: rgb(var(--text1));
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 2px solid rgb(var(--ug2));
+  background: linear-gradient(0deg,rgba(var(--ug2),.12),transparent);
+  transition: background .2s ease,color .2s ease;
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-writeup a:hover {
+  color: rgb(var(--text1));
+  background: rgba(var(--ug2),.25);
+}
+
+/* ==========================================================
+   04. SHARED QUOTES, IMAGES, DIVIDERS
+   ========================================================== */
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-quote {
+  display: block;
+  position: relative;
+  margin: 30px 0;
+  padding: 25px 30px;
+  font: italic 20px/1.7 var(--bf-serif);
+  color: rgb(var(--text1));
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-image {
+  display: block;
+  position: relative;
+  margin: 28px 0;
+  overflow: hidden;
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-image img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  min-height: 180px;
+  object-fit: cover;
+  border: 0;
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-image:empty {
+  display: none;
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-rule {
+  display: block;
+  width: 100%;
+  height: 2px;
+  margin: 35px 0;
+  border: 0;
+  background: var(--bf-gradient);
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-inline-title {
+  display: block;
+  margin: 24px 0 10px;
+  font: 700 11px/1.5 var(--bf-sans);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: rgb(var(--text2));
+}
+
+:is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-end {
+  display: block;
+  height: 5px;
+  background: var(--bf-gradient-reverse);
+}
+
+/* ==========================================================
+   TEMPLATE 01 | THE BLACK CHRONICLE
+   ========================================================== */
+
+.bfe-template1 {
+  box-shadow: 0 25px 75px rgba(0,0,0,.30);
+}
+
+.bfe-template1 .bfe-hero {
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 70px 65px 95px;
+  background: var(--bf-gradient-soft);
+}
+
+.bfe-template1 .bfe-hero .bfe-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  margin: 0;
+}
+
+.bfe-template1 .bfe-hero .bfe-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 420px;
+  object-fit: cover;
+}
+
+.bfe-template1 .bfe-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(0deg,var(--bf-bg),rgba(var(--layc),.80) 45%,rgba(var(--layc),.20));
+}
+
+.bfe-template1 .bfe-title {
+  max-width: 760px;
+  font-size: clamp(48px,8vw,100px);
+  line-height: 1;
+}
+
+.bfe-template1 .bfe-content {
+  width: calc(100% - 90px);
+  margin: -48px auto 0;
+  padding: 55px 60px;
+  background: var(--bf-panel);
+  border-top: 5px solid transparent;
+  border-image: var(--bf-gradient) 1;
+  box-shadow: 0 15px 40px rgba(0,0,0,.20);
+}
+
+.bfe-template1 .bfe-chapter {
+  padding-left: 25px;
+  border-left: 4px solid var(--bf-2);
+}
+
+.bfe-template1 .bfe-heading {
+  font-size: 48px;
+}
+
+.bfe-template1 .bfe-quote {
+  padding: 30px 40px;
+  background: var(--bf-gradient-soft);
+  border-left: 6px solid var(--bf-3);
+  font-size: 25px;
+}
+
+.bfe-template1 .bfe-section > .bfe-image {
+  height: 260px;
+  border-bottom: 5px solid var(--bf-2);
+}
+
+/* ==========================================================
+   TEMPLATE 02 | THE SPLIT TESTAMENT
+   ========================================================== */
+
+.bfe-template2 {
+  display: grid;
+  grid-template-columns: minmax(190px,35%) minmax(0,1fr);
+  border: 1px solid rgba(var(--ug2),.35);
+}
+
+.bfe-template2 .bfe-hero {
+  grid-column: 1;
+  grid-row: 1;
+  min-height: 500px;
+  padding: 35px 28px;
+  background: var(--bf-gradient-soft);
+  border-right: 3px solid var(--bf-2);
+}
+
+.bfe-template2 .bfe-hero > .bfe-image {
+  height: 290px;
+  margin: -35px -28px 35px;
+}
+
+.bfe-template2 .bfe-hero > .bfe-image img {
+  height: 100%;
+}
+
+.bfe-template2 .bfe-title {
+  font-size: clamp(32px,4vw,54px);
+}
+
+.bfe-template2 .bfe-content {
+  grid-column: 2;
+  grid-row: 1;
+  padding: 55px 48px;
+}
+
+.bfe-template2 .bfe-section {
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(var(--ug2),.25);
+}
+
+.bfe-template2 .bfe-number {
+  display: inline-block;
+  padding: 5px 12px;
+  background: var(--bf-gradient);
+  color: rgb(var(--text1));
+  text-shadow: 0 1px 3px rgba(0,0,0,.5);
+}
+
+.bfe-template2 .bfe-heading {
+  font-family: var(--bf-serif);
+  font-weight: 700;
+}
+
+.bfe-template2 .bfe-quote {
+  padding: 20px 0 20px 25px;
+  border-left: 3px solid var(--bf-2);
+  font-size: 22px;
+}
+
+.bfe-template2 .bfe-end {
+  grid-column: 1 / -1;
+}
+
+/* ==========================================================
+   TEMPLATE 03 | THE BLOODLINE
+   ========================================================== */
+
+.bfe-template3 {
+  background: radial-gradient(circle at 15% 10%,rgba(var(--ug1),.15),transparent 35%),var(--bf-bg);
+}
+
+.bfe-template3 .bfe-hero {
+  padding: 75px 60px 55px;
+  text-align: center;
+  border-bottom: 1px solid rgba(var(--ug2),.35);
+}
+
+.bfe-template3 .bfe-hero .bfe-image {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 30px;
+  padding: 4px;
+  border-radius: 50%;
+  background: var(--bf-gradient);
+}
+
+.bfe-template3 .bfe-hero .bfe-image img {
+  min-height: 0;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.bfe-template3 .bfe-content {
+  padding: 70px 80px 75px 125px;
+}
+
+.bfe-template3 .bfe-content::before {
+  content: "";
+  position: absolute;
+  top: 60px;
+  bottom: 65px;
+  left: 85px;
+  width: 3px;
+  background: var(--bf-gradient);
+}
+
+.bfe-template3 .bfe-section {
+  padding: 0 0 30px 35px;
+}
+
+.bfe-template3 .bfe-section::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: -49px;
+  width: 24px;
+  height: 24px;
+  border: 5px solid var(--bf-bg);
+  border-radius: 50%;
+  background: var(--bf-2);
+  box-shadow: 0 0 0 2px var(--bf-3);
+}
+
+.bfe-template3 .bfe-number {
+  font-size: 12px;
+  letter-spacing: 4px;
+}
+
+.bfe-template3 .bfe-heading {
+  font-family: var(--bf-serif);
+  font-weight: 700;
+}
+
+.bfe-template3 .bfe-quote {
+  background: var(--bf-gradient-soft);
+  border-radius: 0 40px 0 40px;
+  text-align: center;
+}
+
+.bfe-template3 .bfe-image {
+  height: 210px;
+  border-radius: 5px;
+}
+
+/* ==========================================================
+   TEMPLATE 04 | THE ILLUMINATED CODEX
+   ========================================================== */
+
+.bfe-template4 {
+  padding: 12px;
+  background: var(--bf-gradient);
+}
+
+.bfe-template4::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  z-index: 0;
+  background: var(--bf-bg);
+}
+
+.bfe-template4::after {
+  content: "";
+  position: absolute;
+  inset: 25px;
+  z-index: 0;
+  border: 1px solid rgba(var(--ug2),.45);
+  pointer-events: none;
+}
+
+.bfe-template4 .bfe-hero {
+  padding: 90px 80px 50px;
+  text-align: center;
+}
+
+.bfe-template4 .bfe-hero::before {
+  content: "â¦";
+  display: block;
+  font-size: 70px;
+  line-height: 1;
+  color: rgb(var(--text2));
+  text-shadow: 0 0 20px rgba(var(--ug2),.35);
+}
+
+.bfe-template4 .bfe-title {
+  font-family: var(--bf-gothic);
+  font-size: clamp(48px,7vw,88px);
+}
+
+.bfe-template4 .bfe-content {
+  padding: 20px 85px 80px;
+}
+
+.bfe-template4 .bfe-section {
+  padding: 25px 25px 40px;
+  border: 1px solid rgba(var(--ug2),.35);
+}
+
+.bfe-template4 .bfe-chapter {
+  text-align: center;
+}
+
+.bfe-template4 .bfe-chapter::before {
+  content: "âœ¥";
+  display: block;
+  font-size: 30px;
+  color: rgb(var(--text2));
+  text-shadow: 0 0 15px rgba(var(--ug3),.45);
+}
+
+.bfe-template4 .bfe-heading {
+  font-family: var(--bf-gothic);
+  font-size: 48px;
+}
+
+.bfe-template4 .bfe-writeup::first-letter {
+  float: left;
+  margin: 5px 12px 0 0;
+  font: 65px/.9 var(--bf-gothic);
+  color: rgb(var(--text1));
+  text-shadow: 0 0 15px rgba(var(--ug2),.4);
+}
+
+.bfe-template4 .bfe-quote {
+  text-align: center;
+  border-top: 2px solid var(--bf-2);
+  border-bottom: 2px solid var(--bf-4);
+}
+
+.bfe-template4 .bfe-image {
+  padding: 7px;
+  background: var(--bf-gradient);
+}
+
+/* ==========================================================
+   TEMPLATE 05 | THE CLASSIFIED ARCHIVE
+   ========================================================== */
+
+.bfe-template5 {
+  border: 1px solid rgba(var(--ug2),.4);
+  box-shadow: 0 20px 55px rgba(0,0,0,.22);
+}
+
+.bfe-template5 .bfe-hero {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 160px;
+  gap: 25px;
+  padding: 45px 55px;
+  background: var(--bf-panel);
+  border-top: 10px solid transparent;
+  border-image: var(--bf-gradient) 1;
+}
+
+.bfe-template5 .bfe-hero .bfe-image {
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  height: 180px;
+  margin: 0;
+  padding: 5px;
+  border: 1px solid var(--bf-2);
+}
+
+.bfe-template5 .bfe-eyebrow,
+.bfe-template5 .bfe-title,
+.bfe-template5 .bfe-subtitle {
+  grid-column: 1;
+}
+
+.bfe-template5 .bfe-title {
+  font: 800 clamp(36px,5vw,60px)/1.1 var(--bf-sans);
+  text-transform: uppercase;
+  letter-spacing: -2px;
+}
+
+.bfe-template5 .bfe-content {
+  padding: 55px;
+}
+
+.bfe-template5 .bfe-section {
+  border: 1px solid rgba(var(--ug2),.3);
+  padding: 30px 35px;
+  background: rgba(var(--ug1),.035);
+}
+
+.bfe-template5 .bfe-chapter {
+  padding-bottom: 20px;
+  border-bottom: 2px dashed rgba(var(--ug2),.55);
+}
+
+.bfe-template5 .bfe-number {
+  display: inline-block;
+  padding: 5px 12px;
+  border: 2px solid var(--bf-3);
+  transform: rotate(-2deg);
+  color: rgb(var(--text2));
+}
+
+.bfe-template5 .bfe-heading {
+  font: 800 34px/1.15 var(--bf-sans);
+  text-transform: uppercase;
+}
+
+.bfe-template5 .bfe-quote {
+  padding: 25px;
+  border: 2px dashed var(--bf-2);
+  font: 700 18px/1.7 var(--bf-sans);
+  text-transform: uppercase;
+}
+
+.bfe-template5 .bfe-image {
+  padding: 5px;
+  border: 1px solid rgba(var(--ug2),.5);
+}
+
+/* ==========================================================
+   TEMPLATE 06 | THE SHATTERED RECORD
+   ========================================================== */
+
+.bfe-template6 {
+  background: var(--bf-panel);
+}
+
+.bfe-template6 .bfe-hero {
+  padding: 95px 65px 100px;
+  background: var(--bf-gradient);
+  clip-path: polygon(0 0,100% 0,100% 82%,0 100%);
+}
+
+.bfe-template6 .bfe-title {
+  max-width: 800px;
+  background: none;
+  -webkit-text-fill-color: rgb(var(--text1));
+  color: rgb(var(--text1));
+  font: 900 clamp(50px,8vw,100px)/.95 var(--bf-sans);
+  letter-spacing: -5px;
+  text-transform: uppercase;
+  text-shadow: 0 2px 8px rgba(0,0,0,.4);
+}
+
+.bfe-template6 .bfe-eyebrow,
+.bfe-template6 .bfe-subtitle {
+  color: rgb(var(--text1));
+  text-shadow: 0 1px 5px rgba(0,0,0,.6);
+}
+
+.bfe-template6 .bfe-content {
+  padding: 35px 70px 70px;
+}
+
+.bfe-template6 .bfe-section {
+  margin-bottom: 80px;
+}
+
+.bfe-template6 .bfe-chapter {
+  padding: 25px 30px;
+  background: var(--bf-bg);
+  border-left: 12px solid var(--bf-2);
+  transform: skewY(-2deg);
+}
+
+.bfe-template6 .bfe-chapter > * {
+  transform: skewY(2deg);
+}
+
+.bfe-template6 .bfe-heading {
+  font: 900 clamp(30px,5vw,55px)/1.05 var(--bf-sans);
+  text-transform: uppercase;
+  letter-spacing: -2px;
+}
+
+.bfe-template6 .bfe-writeup {
+  padding: 20px 25px;
+}
+
+.bfe-template6 .bfe-quote {
+  padding: 30px 40px;
+  background: var(--bf-gradient-reverse);
+  color: rgb(var(--text1));
+  font: 800 23px/1.5 var(--bf-sans);
+  text-transform: uppercase;
+  clip-path: polygon(3% 0,100% 0,97% 100%,0 100%);
+  text-shadow: 0 1px 5px rgba(0,0,0,.5);
+}
+
+.bfe-template6 .bfe-image {
+  height: 270px;
+  clip-path: polygon(0 0,100% 0,96% 100%,4% 100%);
+}
+
+/* ==========================================================
+   TEMPLATE 07 | THE RELIQUARY
+   ========================================================== */
+
+.bfe-template7 {
+  border: 1px solid rgba(var(--ug2),.35);
+}
+
+.bfe-template7 .bfe-hero {
+  padding: 70px 65px 60px;
+  text-align: center;
+}
+
+.bfe-template7 .bfe-title {
+  font-family: var(--bf-serif);
+  font-weight: 700;
+}
+
+.bfe-template7 .bfe-hero::after {
+  content: "";
+  display: block;
+  width: 160px;
+  height: 3px;
+  margin: 35px auto 0;
+  background: var(--bf-gradient);
+}
+
+.bfe-template7 .bfe-content {
+  padding: 25px 75px 75px;
+}
+
+.bfe-template7 .bfe-section {
+  padding-bottom: 45px;
+  border-bottom: 1px solid rgba(var(--ug2),.35);
+}
+
+.bfe-template7 .bfe-section > .bfe-image {
+  height: 320px;
+  margin: 0 auto 35px;
+  padding: 12px;
+  background: var(--bf-gradient);
+  box-shadow: 0 15px 35px rgba(0,0,0,.20);
+}
+
+.bfe-template7 .bfe-section > .bfe-image img {
+  border: 7px solid var(--bf-bg);
+}
+
+.bfe-template7 .bfe-chapter {
+  text-align: center;
+}
+
+.bfe-template7 .bfe-heading {
+  font-family: var(--bf-serif);
+  font-weight: 700;
+}
+
+.bfe-template7 .bfe-deck {
+  letter-spacing: 1px;
+}
+
+.bfe-template7 .bfe-quote {
+  margin: 40px auto;
+  max-width: 650px;
+  text-align: center;
+  font-size: 24px;
+}
+
+.bfe-template7 .bfe-quote::before {
+  content: "â€œ";
+  display: block;
+  font: 90px/.7 var(--bf-serif);
+  color: rgb(var(--text2));
+  text-shadow: 0 0 15px rgba(var(--ug2),.4);
+}
+
+/* ==========================================================
+   TEMPLATE 08 | THE MOURNING BOOK
+   ========================================================== */
+
+.bfe-template8 {
+  background: var(--bf-bg);
+  border-top: 2px solid var(--bf-2);
+}
+
+.bfe-template8 .bfe-hero {
+  padding: 110px 100px 90px;
+  text-align: center;
+}
+
+.bfe-template8 .bfe-eyebrow {
+  letter-spacing: 8px;
+}
+
+.bfe-template8 .bfe-title {
+  font: italic 400 clamp(46px,7vw,85px)/1.15 var(--bf-serif);
+}
+
+.bfe-template8 .bfe-subtitle {
+  max-width: 500px;
+  margin: 25px auto 0;
+}
+
+.bfe-template8 .bfe-content {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px 65px 100px;
+}
+
+.bfe-template8 .bfe-section {
+  margin-bottom: 95px;
+}
+
+.bfe-template8 .bfe-chapter {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.bfe-template8 .bfe-number {
+  letter-spacing: 7px;
+}
+
+.bfe-template8 .bfe-heading {
+  font: italic 400 39px/1.3 var(--bf-serif);
+}
+
+.bfe-template8 .bfe-writeup {
+  font-size: 16px;
+  line-height: 2.3;
+}
+
+.bfe-template8 .bfe-quote {
+  padding: 55px 15px;
+  text-align: center;
+  font: italic 28px/1.7 var(--bf-serif);
+  border-top: 1px solid rgba(var(--ug2),.4);
+  border-bottom: 1px solid rgba(var(--ug4),.4);
+}
+
+.bfe-template8 .bfe-image {
+  height: 250px;
+  filter: grayscale(1);
+}
+
+.bfe-template8 .bfe-rule {
+  width: 70px;
+  height: 3px;
+  margin: 55px auto;
+}
+
+/* ==========================================================
+   TEMPLATE 09 | THE WAR CHRONICLE
+   ========================================================== */
+
+.bfe-template9 {
+  border: 3px solid var(--bf-2);
+}
+
+.bfe-template9 .bfe-hero {
+  padding: 65px 65px 55px;
+  background: var(--bf-gradient-soft);
+}
+
+.bfe-template9 .bfe-title {
+  font: 900 clamp(48px,7vw,88px)/.98 var(--bf-sans);
+  text-transform: uppercase;
+  letter-spacing: -4px;
+}
+
+.bfe-template9 .bfe-hero .bfe-image {
+  height: 190px;
+  margin: 35px 0 0;
+  border-bottom: 8px solid var(--bf-2);
+}
+
+.bfe-template9 .bfe-content {
+  padding: 55px 65px 75px;
+}
+
+.bfe-template9 .bfe-section {
+  padding-bottom: 45px;
+  border-bottom: 5px solid var(--bf-3);
+}
+
+.bfe-template9 .bfe-chapter {
+  display: grid;
+  grid-template-columns: 100px minmax(0,1fr);
+  gap: 0 25px;
+  align-items: center;
+}
+
+.bfe-template9 .bfe-number {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  font: 900 60px/1 var(--bf-sans);
+  letter-spacing: -4px;
+  color: rgb(var(--text2));
+  text-shadow: 0 0 15px rgba(var(--ug2),.3);
+}
+
+.bfe-template9 .bfe-heading {
+  grid-column: 2;
+  font: 900 clamp(30px,4vw,48px)/1.05 var(--bf-sans);
+  text-transform: uppercase;
+}
+
+.bfe-template9 .bfe-deck {
+  grid-column: 2;
+}
+
+.bfe-template9 .bfe-quote {
+  background: var(--bf-gradient);
+  color: rgb(var(--text1));
+  font: 800 20px/1.6 var(--bf-sans);
+  text-transform: uppercase;
+  text-shadow: 0 1px 5px rgba(0,0,0,.5);
+}
+
+.bfe-template9 .bfe-image {
+  height: 260px;
+  border: 4px solid var(--bf-3);
+}
+
+/* ==========================================================
+   TEMPLATE 10 | THE PALIMPSEST
+   ========================================================== */
+
+.bfe-template10 {
+  padding: 45px;
+  background: var(--bf-gradient-soft);
+}
+
+.bfe-template10::before {
+  content: "";
+  position: absolute;
+  inset: 25px 30px 30px 35px;
+  z-index: 0;
+  background: var(--bf-panel);
+  transform: rotate(-1deg);
+  box-shadow: 0 15px 35px rgba(0,0,0,.20);
+}
+
+.bfe-template10 .bfe-hero,
+.bfe-template10 .bfe-content {
+  background: var(--bf-bg);
+  box-shadow: 0 10px 35px rgba(0,0,0,.15);
+}
+
+.bfe-template10 .bfe-hero {
+  padding: 70px 65px 55px;
+  border-top: 6px solid transparent;
+  border-image: var(--bf-gradient) 1;
+}
+
+.bfe-template10 .bfe-title {
+  font: 700 clamp(42px,6vw,72px)/1.15 var(--bf-serif);
+}
+
+.bfe-template10 .bfe-content {
+  padding: 30px 65px 70px;
+}
+
+.bfe-template10 .bfe-section {
+  padding: 25px 0 40px 30px;
+  border-left: 2px solid rgba(var(--ug2),.45);
+}
+
+.bfe-template10 .bfe-number {
+  display: inline-block;
+  margin-left: -46px;
+  padding: 5px 12px;
+  background: var(--bf-gradient);
+  color: rgb(var(--text1));
+  text-shadow: 0 1px 4px rgba(0,0,0,.5);
+  transform: rotate(-4deg);
+}
+
+.bfe-template10 .bfe-heading {
+  font-family: var(--bf-serif);
+  font-weight: 700;
+}
+
+.bfe-template10 .bfe-writeup {
+  padding: 0 10px;
+}
+
+.bfe-template10 .bfe-quote {
+  padding: 35px 40px;
+  background: var(--bf-panel);
+  border-left: 5px solid var(--bf-2);
+  transform: rotate(-1deg);
+  box-shadow: 5px 8px 20px rgba(0,0,0,.12);
+}
+
+.bfe-template10 .bfe-image {
+  height: 240px;
+  padding: 7px;
+  background: var(--bf-gradient);
+  transform: rotate(1.5deg);
+  box-shadow: 0 12px 25px rgba(0,0,0,.20);
+}
+
+/* ==========================================================
+   RESPONSIVE LAYOUTS
+   ========================================================== */
+
+@media (max-width: 760px) {
+
+  :is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) {
+    margin: 20px auto;
+  }
+
+  :is(.bfe-template1,.bfe-template2,.bfe-template3,.bfe-template4,.bfe-template5,.bfe-template6,.bfe-template7,.bfe-template8,.bfe-template9,.bfe-template10) .bfe-writeup {
+    font-size: 13px;
+    text-align: left;
+  }
+
+  .bfe-template1 .bfe-hero {
+    min-height: 340px;
+    padding: 50px 30px 70px;
+  }
+
+  .bfe-template1 .bfe-content {
+    width: calc(100% - 30px);
+    padding: 35px 25px;
+  }
+
+  .bfe-template2 {
+    grid-template-columns: 1fr;
+  }
+
+  .bfe-template2 .bfe-hero,
+  .bfe-template2 .bfe-content {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .bfe-template2 .bfe-hero {
+    min-height: 0;
+    padding: 30px;
+    border-right: 0;
+    border-bottom: 3px solid var(--bf-2);
+  }
+
+  .bfe-template2 .bfe-hero > .bfe-image {
+    height: 220px;
+    margin: -30px -30px 25px;
+  }
+
+  .bfe-template2 .bfe-content {
+    padding: 35px 30px;
+  }
+
+  .bfe-template3 .bfe-hero {
+    padding: 55px 25px;
+  }
+
+  .bfe-template3 .bfe-content {
+    padding: 45px 25px 45px 65px;
+  }
+
+  .bfe-template3 .bfe-content::before {
+    left: 38px;
+  }
+
+  .bfe-template3 .bfe-section {
+    padding-left: 15px;
+  }
+
+  .bfe-template3 .bfe-section::before {
+    left: -38px;
+  }
+
+  .bfe-template4 .bfe-hero {
+    padding: 65px 35px 40px;
+  }
+
+  .bfe-template4 .bfe-content {
+    padding: 20px 30px 55px;
+  }
+
+  .bfe-template4 .bfe-section {
+    padding: 25px 18px;
+  }
+
+  .bfe-template5 .bfe-hero {
+    grid-template-columns: minmax(0,1fr) 110px;
+    padding: 30px;
+  }
+
+  .bfe-template5 .bfe-hero .bfe-image {
+    height: 140px;
+  }
+
+  .bfe-template5 .bfe-content {
+    padding: 30px;
+  }
+
+  .bfe-template5 .bfe-section {
+    padding: 25px;
+  }
+
+  .bfe-template6 .bfe-hero {
+    padding: 65px 30px 80px;
+  }
+
+  .bfe-template6 .bfe-content {
+    padding: 30px;
+  }
+
+  .bfe-template7 .bfe-hero {
+    padding: 55px 30px;
+  }
+
+  .bfe-template7 .bfe-content {
+    padding: 25px 30px 55px;
+  }
+
+  .bfe-template8 .bfe-hero {
+    padding: 75px 30px 55px;
+  }
+
+  .bfe-template8 .bfe-content {
+    padding: 20px 35px 65px;
+  }
+
+  .bfe-template9 .bfe-hero,
+  .bfe-template9 .bfe-content {
+    padding: 40px 30px;
+  }
+
+  .bfe-template9 .bfe-chapter {
+    grid-template-columns: 70px minmax(0,1fr);
+    gap: 0 15px;
+  }
+
+  .bfe-template9 .bfe-number {
+    font-size: 43px;
+  }
+
+  .bfe-template10 {
+    padding: 20px;
+  }
+
+  .bfe-template10 .bfe-hero,
+  .bfe-template10 .bfe-content {
+    padding: 35px 25px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .bfe-template5 .bfe-hero {
+    display: block;
+  }
+
+  .bfe-template5 .bfe-hero .bfe-image {
+    width: 100%;
+    height: 160px;
+    margin: 20px 0 0;
+  }
+
+  .bfe-template9 .bfe-chapter {
+    display: block;
+  }
+
+  .bfe-template9 .bfe-number {
+    margin-bottom: 15px;
+  }
+
+  .bfe-template6 .bfe-title,
+  .bfe-template9 .bfe-title {
+    letter-spacing: -2px;
+  }
+
+  .bfe-template10 .bfe-section {
+    padding-left: 18px;
+  }
+
+}
+
+
+/* ==========================================================
+   BLIGHTED HISTORY TEMPLATES 11â€“20
+   COMPLETE REPLACEMENT STYLESHEET
+   KEEP TEMPLATES 1â€“10 CSS UNCHANGED
+   ========================================================== */
+
+/* ==========================================================
+   SHARED FOUNDATION
+   ========================================================== */
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) {
+  --bfe-gradient: linear-gradient(120deg,rgb(var(--ug1)) 0%,rgb(var(--ug2)) 33%,rgb(var(--ug3)) 66%,rgb(var(--ug4)) 100%);
+  --bfe-gradient-reverse: linear-gradient(120deg,rgb(var(--ug4)),rgb(var(--ug3)),rgb(var(--ug2)),rgb(var(--ug1)));
+  --bfe-wash: linear-gradient(130deg,rgba(var(--ug1),.18),rgba(var(--ug2),.06),rgba(var(--ug3),.15),rgba(var(--ug4),.08));
+  --bfe-ink: rgb(var(--text1));
+  --bfe-secondary: rgb(var(--text2));
+  --bfe-base: rgb(var(--layc));
+  --bfe-panel: rgb(var(--layb));
+  --bfe-serif: var(--font-body2,'Noto Serif',serif);
+  --bfe-sans: var(--font-body1,'Lexend',sans-serif);
+  --bfe-display: var(--font-title2,'Pirata One',serif);
+  --bfe-gothic: var(--font-title1,'UnifrakturMaguntia',serif);
+  position: relative;
+  display: block;
+  isolation: isolate;
+  width: 100%;
+  max-width: 980px;
+  margin: 35px auto;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  background: var(--bfe-base);
+  color: var(--bfe-ink);
+  font: 14px/1.95 var(--bfe-serif);
+  box-sizing: border-box;
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) *,
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) *::before,
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) *::after {
+  box-sizing: border-box;
+}
+
+/* AUTO BR TAGS ONLY DISPLAY INSIDE WRITEUPS */
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) br {
+  display: none !important;
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-writeup br {
+  display: block !important;
+  content: "" !important;
+}
+
+/* SHARED TYPOGRAPHY */
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-eyebrow {
+  display: block;
+  color: var(--bfe-secondary);
+  font: 700 10px/1.6 var(--bfe-sans);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-title {
+  display: block;
+  margin: 10px 0 15px;
+  font: 400 clamp(40px,6vw,75px)/1.12 var(--bfe-display);
+  background: var(--bfe-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-subtitle {
+  display: block;
+  color: var(--bfe-secondary);
+  font: italic 13px/1.8 var(--bfe-serif);
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-hero,
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-content {
+  position: relative;
+  z-index: 1;
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-section {
+  position: relative;
+  margin-bottom: 45px;
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-chapter {
+  display: block;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-heading {
+  display: block;
+  margin: 5px 0 8px;
+  font: 400 clamp(29px,4vw,46px)/1.2 var(--bfe-display);
+  background: var(--bfe-gradient-reverse);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-deck {
+  display: block;
+  color: var(--bfe-secondary);
+  font: italic 12px/1.8 var(--bfe-serif);
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-writeup {
+  display: block;
+  margin: 18px 0;
+  color: var(--bfe-ink);
+  font: 14px/2.1 var(--bfe-serif);
+  text-align: justify;
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-writeup p {
+  margin: 0 0 18px;
+  color: var(--bfe-ink);
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-writeup p:last-child {
+  margin-bottom: 0;
+}
+
+/* FORMATTING TAGS */
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-writeup :is(b,strong) {
+  color: var(--bfe-ink);
+  font-weight: 800;
+  text-shadow: 0 0 12px rgba(var(--ug2),.3);
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-writeup :is(i,em) {
+  color: var(--bfe-ink);
+  font-style: italic;
+  text-shadow: 0 0 10px rgba(var(--ug3),.25);
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-writeup u {
+  color: var(--bfe-ink);
+  text-decoration-color: rgb(var(--ug2));
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-writeup :is(s,strike) {
+  color: var(--bfe-ink);
+  text-decoration-color: rgb(var(--ug4));
+  text-decoration-thickness: 2px;
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-writeup a {
+  color: var(--bfe-ink);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 2px solid rgb(var(--ug2));
+  background: linear-gradient(0deg,rgba(var(--ug2),.12),transparent);
+  transition: background .2s ease;
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-writeup a:hover {
+  background: rgba(var(--ug2),.28);
+}
+
+/* SHARED QUOTES AND IMAGES */
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-quote {
+  display: block;
+  position: relative;
+  margin: 25px 0;
+  padding: 24px 30px;
+  color: var(--bfe-ink);
+  font: italic 21px/1.75 var(--bfe-serif);
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-image {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  margin: 25px 0;
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 150px;
+  object-fit: cover;
+  border: 0;
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-rule {
+  display: block;
+  height: 2px;
+  margin: 35px 0;
+  background: var(--bfe-gradient);
+}
+
+:is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-end {
+  display: block;
+  height: 5px;
+  background: var(--bfe-gradient-reverse);
+}
+
+/* ==========================================================
+   11 | THE ORBITAL PORTRAIT
+   LARGE CIRCULAR IMAGE / FLOATING TITLE / CLEAN NARRATIVE
+   ========================================================== */
+
+.bfe-template11 {
+  background: radial-gradient(circle at 50% 10%,rgba(var(--ug2),.18),transparent 48%),var(--bfe-base);
+  border-top: 7px solid rgb(var(--ug2));
+}
+
+.bfe-template11 .bfe-hero {
+  padding: 70px 60px 45px;
+  text-align: center;
+}
+
+.bfe-template11 .bfe-hero > .bfe-image {
+  width: min(340px,75%);
+  aspect-ratio: 1;
+  margin: 0 auto 35px;
+  padding: 10px;
+  border-radius: 50%;
+  background: var(--bfe-gradient);
+  box-shadow: 0 0 0 12px rgba(var(--ug2),.09),0 0 50px rgba(var(--ug3),.2);
+}
+
+.bfe-template11 .bfe-hero > .bfe-image img {
+  min-height: 0;
+  border-radius: 50%;
+}
+
+.bfe-template11 .bfe-title {
+  font: 700 clamp(45px,7vw,85px)/1.05 var(--bfe-serif);
+}
+
+.bfe-template11 .bfe-content {
+  padding: 30px 85px 75px;
+}
+
+.bfe-template11 .bfe-section {
+  padding: 30px 0;
+  border-top: 1px solid rgba(var(--ug2),.35);
+}
+
+.bfe-template11 .bfe-chapter {
+  text-align: center;
+}
+
+.bfe-template11 .bfe-heading {
+  font-family: var(--bfe-serif);
+  font-weight: 700;
+}
+
+.bfe-template11 .bfe-quote {
+  max-width: 660px;
+  margin: 35px auto;
+  text-align: center;
+  background: var(--bfe-wash);
+  border-radius: 80px 0 80px 0;
+}
+
+.bfe-template11 .bfe-section > .bfe-image {
+  width: 65%;
+  height: 240px;
+  margin: 30px auto;
+  border-radius: 50% 50% 8px 8px;
+  border: 4px solid rgb(var(--ug3));
+}
+
+/* ==========================================================
+   12 | THE VERTICAL SIGNATURE
+   LEFT TITLE RAIL / RIGHT HISTORY / EDGE-TO-EDGE PANELS
+   ========================================================== */
+
+.bfe-template12 {
+  display: grid;
+  grid-template-columns: 135px minmax(0,1fr);
+  background: var(--bfe-panel);
+}
+
+.bfe-template12 .bfe-hero {
+  grid-column: 1;
+  grid-row: 1;
+  background: var(--bfe-gradient);
+  padding: 40px 20px;
+  border-right: 5px solid rgb(var(--ug4));
+}
+
+.bfe-template12 .bfe-title {
+  position: sticky;
+  top: 30px;
+  margin: 0 auto;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font: 800 clamp(38px,5vw,65px)/1 var(--bfe-sans);
+  letter-spacing: -2px;
+  text-transform: uppercase;
+  background: none;
+  color: var(--bfe-ink);
+  -webkit-text-fill-color: var(--bfe-ink);
+  text-shadow: 0 1px 5px rgba(0,0,0,.35);
+}
+
+.bfe-template12 .bfe-eyebrow,
+.bfe-template12 .bfe-subtitle {
+  display: none;
+}
+
+.bfe-template12 .bfe-content {
+  grid-column: 2;
+  grid-row: 1;
+  padding: 65px 55px;
+}
+
+.bfe-template12 .bfe-section {
+  padding-bottom: 40px;
+  border-bottom: 3px solid rgb(var(--ug2));
+}
+
+.bfe-template12 .bfe-heading {
+  font: 800 clamp(32px,5vw,55px)/1.05 var(--bfe-sans);
+  text-transform: uppercase;
+}
+
+.bfe-template12 .bfe-quote {
+  padding: 25px 0 25px 30px;
+  border-left: 7px solid rgb(var(--ug3));
+}
+
+.bfe-template12 .bfe-image {
+  height: 260px;
+  margin: 30px 0;
+  clip-path: polygon(0 0,100% 0,100% 85%,0 100%);
+}
+
+.bfe-template12 .bfe-end {
+  grid-column: 1 / -1;
+}
+
+/* ==========================================================
+   13 | THE BROADSHEET
+   NEWSPAPER MASTHEAD / MULTICOLUMN BODY / PULL QUOTES
+   ========================================================== */
+
+.bfe-template13 {
+  background: var(--bfe-base);
+  border-top: 12px solid rgb(var(--ug3));
+}
+
+.bfe-template13 .bfe-hero {
+  padding: 50px 65px 35px;
+  text-align: center;
+  border-bottom: 5px double rgb(var(--ug2));
+}
+
+.bfe-template13 .bfe-eyebrow {
+  letter-spacing: 6px;
+}
+
+.bfe-template13 .bfe-title {
+  font: 900 clamp(48px,8vw,95px)/1 var(--bfe-serif);
+  letter-spacing: -4px;
+}
+
+.bfe-template13 .bfe-subtitle {
+  padding-top: 18px;
+  border-top: 1px solid rgba(var(--ug2),.45);
+}
+
+.bfe-template13 .bfe-content {
+  padding: 45px 65px 70px;
+}
+
+.bfe-template13 .bfe-section {
+  padding-bottom: 40px;
+  border-bottom: 4px double rgba(var(--ug2),.6);
+}
+
+.bfe-template13 .bfe-chapter {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.bfe-template13 .bfe-heading {
+  font: 800 clamp(32px,5vw,56px)/1.1 var(--bfe-serif);
+}
+
+.bfe-template13 .bfe-writeup {
+  column-count: 2;
+  column-gap: 38px;
+  column-rule: 1px solid rgba(var(--ug2),.3);
+  text-align: left;
+}
+
+.bfe-template13 .bfe-quote {
+  text-align: center;
+  padding: 35px 45px;
+  border-top: 4px solid rgb(var(--ug3));
+  border-bottom: 4px solid rgb(var(--ug4));
+  font: 700 italic 26px/1.5 var(--bfe-serif);
+}
+
+.bfe-template13 .bfe-image {
+  height: 300px;
+  border: 1px solid rgba(var(--ug2),.5);
+}
+
+/* ==========================================================
+   14 | THE CHAPTER ATLAS
+   HORIZONTAL CHAPTER INDEX / STACKED FULL-WIDTH CONTENT
+   ========================================================== */
+
+.bfe-template14 {
+  background: var(--bfe-panel);
+}
+
+.bfe-template14 .bfe-hero {
+  padding: 75px 65px;
+  background: var(--bfe-wash);
+}
+
+.bfe-template14 .bfe-title {
+  font: 900 clamp(45px,7vw,85px)/1 var(--bfe-sans);
+  text-transform: uppercase;
+  letter-spacing: -3px;
+}
+
+.bfe-template14 .bfe-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 20px 65px;
+  background: var(--bfe-base);
+  border-top: 4px solid rgb(var(--ug2));
+  border-bottom: 4px solid rgb(var(--ug4));
+}
+
+.bfe-template14 .bfe-index a {
+  display: inline-block;
+  padding: 10px 17px;
+  color: var(--bfe-ink);
+  font: 700 11px/1.4 var(--bfe-sans);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: 1px solid rgba(var(--ug2),.5);
+  background: var(--bfe-wash);
+}
+
+.bfe-template14 .bfe-index a:hover {
+  background: rgba(var(--ug2),.25);
+}
+
+.bfe-template14 .bfe-content {
+  padding: 60px 65px;
+}
+
+.bfe-template14 .bfe-section {
+  scroll-margin-top: 30px;
+  padding: 45px;
+  background: var(--bfe-base);
+  border-left: 8px solid rgb(var(--ug3));
+}
+
+.bfe-template14 .bfe-section:nth-child(even) {
+  border-left-color: rgb(var(--ug1));
+}
+
+.bfe-template14 .bfe-heading {
+  font: 800 clamp(34px,5vw,60px)/1.1 var(--bfe-sans);
+  text-transform: uppercase;
+}
+
+.bfe-template14 .bfe-quote {
+  padding: 25px 30px;
+  background: var(--bfe-wash);
+  border-left: 5px solid rgb(var(--ug2));
+}
+
+.bfe-template14 .bfe-image {
+  height: 270px;
+  border-bottom: 5px solid rgb(var(--ug4));
+}
+
+/* ==========================================================
+   15 | THE COLLAGE
+   ASYMMETRIC IMAGE MOSAIC / TEXT PANELS
+   ========================================================== */
+
+.bfe-template15 {
+  background: var(--bfe-base);
+}
+
+.bfe-template15 .bfe-hero {
+  padding: 65px 70px;
+  background: var(--bfe-wash);
+  border-bottom: 6px solid rgb(var(--ug2));
+}
+
+.bfe-template15 .bfe-title {
+  font: 900 clamp(45px,7vw,90px)/1 var(--bfe-sans);
+  text-transform: uppercase;
+  letter-spacing: -4px;
+}
+
+.bfe-template15 .bfe-content {
+  padding: 55px 65px 70px;
+}
+
+.bfe-template15 .bfe-section {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  gap: 25px 35px;
+  align-items: start;
+  padding: 35px;
+  background: var(--bfe-panel);
+  border-top: 5px solid rgb(var(--ug3));
+}
+
+.bfe-template15 .bfe-chapter {
+  grid-column: 1 / -1;
+}
+
+.bfe-template15 .bfe-heading {
+  font: 900 clamp(34px,5vw,60px)/1 var(--bfe-sans);
+  text-transform: uppercase;
+}
+
+.bfe-template15 .bfe-writeup {
+  grid-column: 1;
+  margin: 0;
+}
+
+.bfe-template15 .bfe-quote {
+  grid-column: 2;
+  margin: 0;
+  padding: 30px;
+  background: var(--bfe-wash);
+  border-left: 5px solid rgb(var(--ug2));
+}
+
+.bfe-template15 .bfe-mosaic {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1.3fr .7fr;
+  grid-template-rows: 145px 145px;
+  gap: 12px;
+  transform: rotate(-1deg);
+}
+
+.bfe-template15 .bfe-mosaic .bfe-image {
+  margin: 0;
+  border: 4px solid rgb(var(--ug3));
+}
+
+.bfe-template15 .bfe-mosaic .bfe-image:first-child {
+  grid-row: 1 / 3;
+}
+
+.bfe-template15 .bfe-mosaic .bfe-image:nth-child(2) {
+  border-color: rgb(var(--ug2));
+}
+
+.bfe-template15 .bfe-mosaic .bfe-image:nth-child(3) {
+  border-color: rgb(var(--ug4));
+}
+
+/* ==========================================================
+   16 | THE CINEMATIC STRIP
+   EDGE-TO-EDGE PANORAMIC IMAGES / SCENE CAPTIONS
+   ========================================================== */
+
+.bfe-template16 {
+  background: var(--bfe-base);
+}
+
+.bfe-template16 .bfe-hero {
+  padding: 90px 65px 70px;
+  text-align: center;
+}
+
+.bfe-template16 .bfe-title {
+  font: 900 clamp(50px,8vw,100px)/.95 var(--bfe-sans);
+  text-transform: uppercase;
+  letter-spacing: -4px;
+}
+
+.bfe-template16 .bfe-content {
+  padding-bottom: 55px;
+}
+
+.bfe-template16 .bfe-section {
+  margin-bottom: 80px;
+}
+
+.bfe-template16 .bfe-section > .bfe-image {
+  height: 360px;
+  margin: 0;
+  border-top: 7px solid rgb(var(--ug2));
+  border-bottom: 7px solid rgb(var(--ug4));
+}
+
+.bfe-template16 .bfe-section > .bfe-image img {
+  height: 100%;
+}
+
+.bfe-template16 .bfe-chapter {
+  width: calc(100% - 130px);
+  margin: -45px auto 35px;
+  padding: 30px 40px;
+  background: var(--bfe-panel);
+  border-left: 6px solid rgb(var(--ug3));
+  box-shadow: 0 15px 35px rgba(0,0,0,.18);
+  z-index: 2;
+}
+
+.bfe-template16 .bfe-heading {
+  font: 800 clamp(32px,5vw,55px)/1.1 var(--bfe-sans);
+  text-transform: uppercase;
+}
+
+.bfe-template16 .bfe-writeup {
+  max-width: 760px;
+  margin: 25px auto;
+  padding: 0 30px;
+}
+
+.bfe-template16 .bfe-quote {
+  max-width: 700px;
+  margin: 35px auto;
+  text-align: center;
+  border-top: 2px solid rgb(var(--ug2));
+  border-bottom: 2px solid rgb(var(--ug4));
+}
+
+/* ==========================================================
+   17 | THE MARGINALIA
+   WIDE NARRATIVE / NARROW SIDENOTE COLUMN
+   ========================================================== */
+
+.bfe-template17 {
+  background: var(--bfe-panel);
+  border-top: 8px solid rgb(var(--ug2));
+}
+
+.bfe-template17 .bfe-hero {
+  padding: 75px 75px 55px;
+}
+
+.bfe-template17 .bfe-title {
+  font: italic 700 clamp(45px,7vw,85px)/1.1 var(--bfe-serif);
+}
+
+.bfe-template17 .bfe-content {
+  padding: 20px 70px 75px;
+}
+
+.bfe-template17 .bfe-section {
+  display: grid;
+  grid-template-columns: minmax(0,2.2fr) minmax(150px,.8fr);
+  gap: 15px 35px;
+  padding: 35px 0;
+  border-top: 1px solid rgba(var(--ug2),.4);
+}
+
+.bfe-template17 .bfe-chapter {
+  grid-column: 1 / -1;
+}
+
+.bfe-template17 .bfe-heading {
+  font: 700 clamp(34px,5vw,55px)/1.15 var(--bfe-serif);
+}
+
+.bfe-template17 .bfe-writeup {
+  grid-column: 1;
+  margin: 0;
+  font-size: 15px;
+}
+
+.bfe-template17 .bfe-sidenote {
+  grid-column: 2;
+  padding: 25px 20px;
+  background: var(--bfe-wash);
+  border-top: 5px solid rgb(var(--ug2));
+  color: var(--bfe-secondary);
+  font: italic 13px/1.9 var(--bfe-serif);
+}
+
+.bfe-template17 .bfe-sidenote strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--bfe-ink);
+  font: 800 11px/1.5 var(--bfe-sans);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.bfe-template17 .bfe-quote {
+  grid-column: 1 / -1;
+  padding: 30px 40px;
+  background: var(--bfe-base);
+  border-left: 5px solid rgb(var(--ug3));
+}
+
+.bfe-template17 .bfe-image {
+  grid-column: 1 / -1;
+  height: 240px;
+  border-bottom: 5px solid rgb(var(--ug4));
+}
+
+/* ==========================================================
+   18 | THE FLOATING CARDS
+   OFFSET STORY CARDS / ALTERNATING ALIGNMENT
+   ========================================================== */
+
+.bfe-template18 {
+  background: radial-gradient(circle at top left,rgba(var(--ug2),.2),transparent 40%),var(--bfe-base);
+}
+
+.bfe-template18 .bfe-hero {
+  padding: 75px 65px;
+  text-align: center;
+}
+
+.bfe-template18 .bfe-title {
+  font: 700 clamp(45px,7vw,85px)/1.1 var(--bfe-serif);
+}
+
+.bfe-template18 .bfe-content {
+  padding: 20px 65px 80px;
+}
+
+.bfe-template18 .bfe-section {
+  width: 82%;
+  margin: 0 auto 55px 0;
+  padding: 40px;
+  background: var(--bfe-panel);
+  border-top: 6px solid rgb(var(--ug2));
+  box-shadow: 15px 20px 0 rgba(var(--ug3),.12);
+  transform: rotate(-1deg);
+}
+
+.bfe-template18 .bfe-section:nth-child(even) {
+  margin-left: auto;
+  margin-right: 0;
+  border-top-color: rgb(var(--ug4));
+  box-shadow: -15px 20px 0 rgba(var(--ug1),.12);
+  transform: rotate(1deg);
+}
+
+.bfe-template18 .bfe-heading {
+  font-family: var(--bfe-serif);
+  font-weight: 700;
+}
+
+.bfe-template18 .bfe-quote {
+  padding: 25px;
+  background: var(--bfe-wash);
+  border-left: 4px solid rgb(var(--ug3));
+}
+
+.bfe-template18 .bfe-image {
+  height: 230px;
+  padding: 6px;
+  background: var(--bfe-gradient);
+}
+
+/* ==========================================================
+   19 | THE DOUBLE EXPOSURE
+   IMAGE AND GRADIENT TITLE OVERLAYS / TEXT BELOW
+   ========================================================== */
+
+.bfe-template19 {
+  background: var(--bfe-base);
+}
+
+.bfe-template19 .bfe-hero {
+  padding: 75px 65px 55px;
+  background: var(--bfe-wash);
+}
+
+.bfe-template19 .bfe-title {
+  font: 900 clamp(48px,7vw,90px)/1 var(--bfe-sans);
+  text-transform: uppercase;
+  letter-spacing: -3px;
+}
+
+.bfe-template19 .bfe-content {
+  padding: 55px 65px 75px;
+}
+
+.bfe-template19 .bfe-section {
+  padding-bottom: 45px;
+  border-bottom: 1px solid rgba(var(--ug2),.4);
+}
+
+.bfe-template19 .bfe-feature {
+  position: relative;
+  height: 350px;
+  margin-bottom: 35px;
+  overflow: hidden;
+  background: var(--bfe-panel);
+}
+
+.bfe-template19 .bfe-feature .bfe-image {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+}
+
+.bfe-template19 .bfe-feature .bfe-image img {
+  height: 100%;
+}
+
+.bfe-template19 .bfe-feature::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg,rgba(var(--layc),.94),rgba(var(--ug2),.23),rgba(var(--layc),.15));
+  pointer-events: none;
+}
+
+.bfe-template19 .bfe-feature .bfe-chapter {
+  position: absolute;
+  z-index: 2;
+  left: 40px;
+  bottom: 35px;
+  width: calc(100% - 80px);
+  margin: 0;
+}
+
+.bfe-template19 .bfe-feature .bfe-heading {
+  font: 900 clamp(36px,6vw,75px)/1 var(--bfe-sans);
+  text-transform: uppercase;
+  text-shadow: 0 2px 10px rgba(0,0,0,.5);
+}
+
+.bfe-template19 .bfe-feature .bfe-deck {
+  color: var(--bfe-ink);
+  text-shadow: 0 1px 5px rgba(0,0,0,.5);
+}
+
+.bfe-template19 .bfe-writeup {
+  padding: 0 20px;
+}
+
+.bfe-template19 .bfe-quote {
+  margin: 35px 20px;
+  border-left: 5px solid rgb(var(--ug3));
+  background: var(--bfe-wash);
+}
+
+/* ==========================================================
+   20 | THE CONSTELLATION
+   DECORATIVE STARFIELD / DIAMOND SECTION PANELS
+   ========================================================== */
+
+.bfe-template20 {
+  background: radial-gradient(circle at 20% 15%,rgba(var(--ug2),.18),transparent 30%),radial-gradient(circle at 85% 70%,rgba(var(--ug4),.16),transparent 35%),var(--bfe-base);
+  border: 1px solid rgba(var(--ug2),.4);
+}
+
+.bfe-template20 .bfe-hero {
+  padding: 85px 70px 65px;
+  text-align: center;
+}
+
+.bfe-template20 .bfe-hero::before {
+  content: "âœ¦  âœ§  âœ¦";
+  display: block;
+  margin-bottom: 25px;
+  font: 45px/1 var(--bfe-serif);
+  letter-spacing: 15px;
+  color: var(--bfe-secondary);
+  text-shadow: 0 0 20px rgba(var(--ug2),.5);
+}
+
+.bfe-template20 .bfe-title {
+  font-family: var(--bfe-gothic);
+  font-size: clamp(50px,7vw,90px);
+}
+
+.bfe-template20 .bfe-content {
+  padding: 30px 70px 75px;
+}
+
+.bfe-template20 .bfe-section {
+  padding: 45px;
+  margin-bottom: 65px;
+  background: var(--bfe-panel);
+  border: 1px solid rgba(var(--ug2),.4);
+  clip-path: polygon(0 25px,25px 0,calc(100% - 25px) 0,100% 25px,100% calc(100% - 25px),calc(100% - 25px) 100%,25px 100%,0 calc(100% - 25px));
+}
+
+.bfe-template20 .bfe-chapter {
+  text-align: center;
+}
+
+.bfe-template20 .bfe-chapter::before {
+  content: "âœ§";
+  display: block;
+  margin-bottom: 15px;
+  font: 45px/1 var(--bfe-serif);
+  color: var(--bfe-secondary);
+  text-shadow: 0 0 15px rgba(var(--ug3),.5);
+}
+
+.bfe-template20 .bfe-heading {
+  font-family: var(--bfe-gothic);
+  font-size: 48px;
+}
+
+.bfe-template20 .bfe-quote {
+  text-align: center;
+  padding: 35px 20px;
+  border-top: 2px solid rgb(var(--ug2));
+  border-bottom: 2px solid rgb(var(--ug4));
+}
+
+.bfe-template20 .bfe-image {
+  height: 250px;
+  padding: 5px;
+  background: var(--bfe-gradient);
+}
+
+/* ==========================================================
+   RESPONSIVE
+   ========================================================== */
+
+@media (max-width: 760px) {
+  :is(.bfe-template11,.bfe-template12,.bfe-template13,.bfe-template14,.bfe-template15,.bfe-template16,.bfe-template17,.bfe-template18,.bfe-template19,.bfe-template20) .bfe-writeup {
+    font-size: 13px;
+    text-align: left;
+  }
+
+  .bfe-template11 .bfe-hero {
+    padding: 50px 25px 35px;
+  }
+
+  .bfe-template11 .bfe-content {
+    padding: 25px 35px 55px;
+  }
+
+  .bfe-template12 {
+    grid-template-columns: 75px minmax(0,1fr);
+  }
+
+  .bfe-template12 .bfe-hero {
+    padding: 30px 10px;
+  }
+
+  .bfe-template12 .bfe-title {
+    font-size: 36px;
+  }
+
+  .bfe-template12 .bfe-content {
+    padding: 40px 25px;
+  }
+
+  .bfe-template13 .bfe-hero,
+  .bfe-template14 .bfe-hero,
+  .bfe-template15 .bfe-hero,
+  .bfe-template16 .bfe-hero,
+  .bfe-template17 .bfe-hero,
+  .bfe-template18 .bfe-hero,
+  .bfe-template19 .bfe-hero,
+  .bfe-template20 .bfe-hero {
+    padding: 55px 30px 45px;
+  }
+
+  .bfe-template13 .bfe-content,
+  .bfe-template14 .bfe-content,
+  .bfe-template15 .bfe-content,
+  .bfe-template17 .bfe-content,
+  .bfe-template18 .bfe-content,
+  .bfe-template19 .bfe-content,
+  .bfe-template20 .bfe-content {
+    padding: 35px 25px 55px;
+  }
+
+  .bfe-template13 .bfe-writeup {
+    column-count: 1;
+  }
+
+  .bfe-template14 .bfe-index {
+    padding: 20px 25px;
+  }
+
+  .bfe-template14 .bfe-section {
+    padding: 25px;
+  }
+
+  .bfe-template15 .bfe-section {
+    display: block;
+    padding: 25px;
+  }
+
+  .bfe-template15 .bfe-quote,
+  .bfe-template15 .bfe-mosaic {
+    margin-top: 25px;
+  }
+
+  .bfe-template16 .bfe-section > .bfe-image {
+    height: 260px;
+  }
+
+  .bfe-template16 .bfe-chapter {
+    width: calc(100% - 50px);
+    padding: 25px;
+  }
+
+  .bfe-template17 .bfe-section {
+    display: block;
+  }
+
+  .bfe-template17 .bfe-sidenote {
+    margin: 25px 0;
+  }
+
+  .bfe-template18 .bfe-section {
+    width: 94%;
+    padding: 30px;
+  }
+
+  .bfe-template19 .bfe-feature {
+    height: 260px;
+  }
+
+  .bfe-template19 .bfe-feature .bfe-chapter {
+    left: 25px;
+    bottom: 25px;
+    width: calc(100% - 50px);
+  }
+
+  .bfe-template20 .bfe-section {
+    padding: 30px 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bfe-template11 .bfe-section > .bfe-image {
+    width: 100%;
+  }
+
+  .bfe-template12 {
+    grid-template-columns: 55px minmax(0,1fr);
+  }
+
+  .bfe-template12 .bfe-title {
+    font-size: 28px;
+  }
+
+  .bfe-template12 .bfe-content {
+    padding: 30px 18px;
+  }
+
+  .bfe-template13 .bfe-title,
+  .bfe-template15 .bfe-title,
+  .bfe-template16 .bfe-title,
+  .bfe-template19 .bfe-title {
+    letter-spacing: -2px;
+  }
+
+  .bfe-template15 .bfe-mosaic {
+    grid-template-rows: 100px 100px;
+    gap: 6px;
+  }
+
+  .bfe-template16 .bfe-writeup {
+    padding: 0 25px;
+  }
+
+  .bfe-template18 .bfe-section {
+    width: 100%;
+    transform: none !important;
+    box-shadow: none;
+  }
+
+  .bfe-template20 .bfe-content {
+    padding: 25px 15px 45px;
+  }
+}
+
+
+/* ==========================================================
+   BLIGHTED HISTORY COLLECTION
+   MEDIEVAL FANTASY / D&D EDITION
+   TEMPLATES 21 THROUGH 25
+   ========================================================== */
+
+/* SHARED FOUNDATION */
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) {
+  --med-g: linear-gradient(125deg,rgb(var(--ug1)),rgb(var(--ug2)) 34%,rgb(var(--ug3)) 68%,rgb(var(--ug4)));
+  --med-gr: linear-gradient(125deg,rgb(var(--ug4)),rgb(var(--ug3)),rgb(var(--ug2)),rgb(var(--ug1)));
+  --med-wash: linear-gradient(135deg,rgba(var(--ug1),.2),rgba(var(--ug2),.06),rgba(var(--ug3),.14),rgba(var(--ug4),.1));
+  --med-text: rgb(var(--text1));
+  --med-sub: rgb(var(--text2));
+  --med-bg: rgb(var(--layc));
+  --med-panel: rgb(var(--layb));
+  --med-serif: var(--font-body2,'Noto Serif',serif);
+  --med-sans: var(--font-body1,'Lexend',sans-serif);
+  --med-display: var(--font-title2,'Pirata One',serif);
+  --med-gothic: var(--font-title1,'UnifrakturMaguntia',serif);
+  position: relative;
+  isolation: isolate;
+  display: block;
+  width: 100%;
+  max-width: 980px;
+  margin: 35px auto;
+  background: var(--med-bg);
+  color: var(--med-text);
+  font: 14px/2 var(--med-serif);
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  box-sizing: border-box;
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) *,
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) *::before,
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) *::after {
+  box-sizing: border-box;
+}
+
+/* AUTO BR TAGS ONLY INSIDE NARRATIVE TEXT */
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) br {
+  display: none !important;
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-writeup br {
+  display: block !important;
+  content: "" !important;
+}
+
+/* SHARED TYPOGRAPHY */
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-hero,
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-content {
+  position: relative;
+  z-index: 1;
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-eyebrow {
+  display: block;
+  color: var(--med-sub);
+  font: 700 10px/1.6 var(--med-sans);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-title {
+  display: block;
+  margin: 12px 0;
+  font: 400 clamp(44px,7vw,82px)/1.1 var(--med-display);
+  background: var(--med-g);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-subtitle {
+  display: block;
+  color: var(--med-sub);
+  font: italic 13px/1.9 var(--med-serif);
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-section {
+  position: relative;
+  margin-bottom: 55px;
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-chapter {
+  display: block;
+  position: relative;
+  margin-bottom: 22px;
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-heading {
+  display: block;
+  margin: 8px 0;
+  font: 400 clamp(31px,5vw,52px)/1.2 var(--med-display);
+  background: var(--med-gr);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-deck {
+  display: block;
+  color: var(--med-sub);
+  font: italic 12px/1.8 var(--med-serif);
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-writeup {
+  display: block;
+  margin: 20px 0;
+  color: var(--med-text);
+  font: 14px/2.1 var(--med-serif);
+  text-align: justify;
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-writeup p {
+  margin: 0 0 18px;
+  color: var(--med-text);
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-writeup p:last-child {
+  margin-bottom: 0;
+}
+
+/* B / I / U / S / A */
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-writeup :is(b,strong) {
+  color: var(--med-text);
+  font-weight: 800;
+  text-shadow: 0 0 12px rgba(var(--ug2),.3);
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-writeup :is(i,em) {
+  color: var(--med-text);
+  font-style: italic;
+  text-shadow: 0 0 10px rgba(var(--ug3),.25);
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-writeup u {
+  color: var(--med-text);
+  text-decoration-color: rgb(var(--ug2));
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-writeup :is(s,strike) {
+  color: var(--med-text);
+  text-decoration-color: rgb(var(--ug4));
+  text-decoration-thickness: 2px;
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-writeup a {
+  color: var(--med-text);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 2px solid rgb(var(--ug2));
+  background: linear-gradient(0deg,rgba(var(--ug2),.14),transparent);
+  transition: background .2s ease;
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-writeup a:hover {
+  background: rgba(var(--ug2),.3);
+}
+
+/* SHARED MEDIA AND QUOTES */
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-image {
+  display: block;
+  position: relative;
+  margin: 25px 0;
+  overflow: hidden;
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 150px;
+  object-fit: cover;
+  border: 0;
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-quote {
+  display: block;
+  position: relative;
+  margin: 30px 0;
+  padding: 25px 30px;
+  color: var(--med-text);
+  font: italic 21px/1.75 var(--med-serif);
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-rule {
+  display: block;
+  height: 3px;
+  margin: 35px 0;
+  background: var(--med-g);
+}
+
+:is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-end {
+  display: block;
+  height: 6px;
+  background: var(--med-gr);
+}
+
+/* ==========================================================
+   21 | THE ROYAL CHRONICLE
+   HERALDRY / SHIELD PORTRAIT / PROCLAMATION PANELS
+   ========================================================== */
+
+.bfe-template21 {
+  border: 2px solid rgba(var(--ug2),.5);
+  background: radial-gradient(circle at 50% 0%,rgba(var(--ug2),.2),transparent 50%),var(--med-bg);
+}
+
+.bfe-template21 .bfe-hero {
+  padding: 70px 70px 60px;
+  text-align: center;
+}
+
+.bfe-template21 .bfe-crest {
+  width: 230px;
+  height: 270px;
+  margin: 0 auto 35px;
+  padding: 7px;
+  background: var(--med-g);
+  clip-path: polygon(50% 0,95% 12%,95% 67%,78% 87%,50% 100%,22% 87%,5% 67%,5% 12%);
+}
+
+.bfe-template21 .bfe-crest .bfe-image {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  clip-path: polygon(50% 0,95% 12%,95% 67%,78% 87%,50% 100%,22% 87%,5% 67%,5% 12%);
+}
+
+.bfe-template21 .bfe-crest img {
+  height: 100%;
+}
+
+.bfe-template21 .bfe-title {
+  font-family: var(--med-gothic);
+  font-size: clamp(50px,8vw,95px);
+}
+
+.bfe-template21 .bfe-hero::after {
+  content: "âœ¦  â–  âœ¦";
+  display: block;
+  margin-top: 30px;
+  color: var(--med-sub);
+  font: 25px/1 var(--med-serif);
+  letter-spacing: 12px;
+  text-shadow: 0 0 15px rgba(var(--ug2),.4);
+}
+
+.bfe-template21 .bfe-content {
+  padding: 20px 75px 80px;
+}
+
+.bfe-template21 .bfe-section {
+  padding: 40px 45px;
+  background: var(--med-panel);
+  border: 1px solid rgba(var(--ug2),.5);
+  box-shadow: inset 0 0 0 7px var(--med-panel),inset 0 0 0 8px rgba(var(--ug3),.4);
+}
+
+.bfe-template21 .bfe-chapter {
+  text-align: center;
+  padding-bottom: 20px;
+  border-bottom: 2px solid rgb(var(--ug2));
+}
+
+.bfe-template21 .bfe-heading {
+  font-family: var(--med-gothic);
+  font-size: 53px;
+}
+
+.bfe-template21 .bfe-quote {
+  text-align: center;
+  border-top: 2px solid rgb(var(--ug2));
+  border-bottom: 2px solid rgb(var(--ug4));
+  background: var(--med-wash);
+}
+
+.bfe-template21 .bfe-section > .bfe-image {
+  height: 270px;
+  padding: 7px;
+  background: var(--med-g);
+}
+
+/* ==========================================================
+   22 | THE ADVENTURER'S JOURNAL
+   QUEST LOG / MARGIN LABELS / FIELD NOTES
+   ========================================================== */
+
+.bfe-template22 {
+  background: var(--med-panel);
+  border-left: 12px solid rgb(var(--ug3));
+}
+
+.bfe-template22 .bfe-hero {
+  padding: 70px 70px 55px;
+  background: var(--med-wash);
+  border-bottom: 3px dashed rgba(var(--ug2),.55);
+}
+
+.bfe-template22 .bfe-title {
+  font: italic 700 clamp(45px,7vw,85px)/1.1 var(--med-serif);
+}
+
+.bfe-template22 .bfe-content {
+  padding: 55px 65px 75px;
+}
+
+.bfe-template22 .bfe-section {
+  padding: 35px 35px 35px 55px;
+  background: var(--med-bg);
+  border-left: 4px solid rgb(var(--ug2));
+}
+
+.bfe-template22 .bfe-section::before {
+  content: "âœ§";
+  position: absolute;
+  top: 35px;
+  left: 12px;
+  color: var(--med-sub);
+  font-size: 25px;
+}
+
+.bfe-template22 .bfe-heading {
+  font-family: var(--med-serif);
+  font-style: italic;
+  font-weight: 700;
+}
+
+.bfe-template22 .bfe-note {
+  display: block;
+  margin: 25px 0;
+  padding: 20px 25px;
+  background: var(--med-wash);
+  border-left: 3px solid rgb(var(--ug3));
+  color: var(--med-sub);
+  font: italic 13px/1.9 var(--med-serif);
+}
+
+.bfe-template22 .bfe-note strong {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--med-text);
+  font: 800 10px/1.5 var(--med-sans);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.bfe-template22 .bfe-quote {
+  border-bottom: 2px dashed rgb(var(--ug2));
+  padding-left: 0;
+}
+
+.bfe-template22 .bfe-image {
+  width: 75%;
+  height: 240px;
+  margin: 30px auto;
+  padding: 7px 7px 28px;
+  background: var(--med-panel);
+  border: 1px solid rgba(var(--ug2),.5);
+  transform: rotate(-2deg);
+}
+
+/* ==========================================================
+   23 | THE ARCANE GRIMOIRE
+   SPELLBOOK / RUNE CIRCLES / MAGIC CHAPTERS
+   ========================================================== */
+
+.bfe-template23 {
+  padding: 15px;
+  background: var(--med-g);
+}
+
+.bfe-template23::before {
+  content: "";
+  position: absolute;
+  inset: 15px;
+  z-index: 0;
+  background: var(--med-bg);
+}
+
+.bfe-template23 .bfe-hero {
+  padding: 80px 65px 60px;
+  text-align: center;
+}
+
+.bfe-template23 .bfe-sigil {
+  display: grid;
+  place-items: center;
+  width: 175px;
+  height: 175px;
+  margin: 0 auto 35px;
+  border: 3px solid rgb(var(--ug2));
+  border-radius: 50%;
+  box-shadow: 0 0 0 10px rgba(var(--ug2),.08),inset 0 0 30px rgba(var(--ug3),.2),0 0 35px rgba(var(--ug4),.2);
+}
+
+.bfe-template23 .bfe-sigil::before {
+  content: "âœ§";
+  font: 100px/1 var(--med-serif);
+  color: var(--med-sub);
+  text-shadow: 0 0 25px rgba(var(--ug2),.65);
+}
+
+.bfe-template23 .bfe-title {
+  font-family: var(--med-gothic);
+}
+
+.bfe-template23 .bfe-content {
+  padding: 20px 70px 75px;
+}
+
+.bfe-template23 .bfe-section {
+  padding: 40px;
+  border: 1px solid rgba(var(--ug2),.5);
+  background: var(--med-wash);
+}
+
+.bfe-template23 .bfe-chapter {
+  text-align: center;
+}
+
+.bfe-template23 .bfe-chapter::before {
+  content: "âœ¦ âœ§ âœ¦";
+  display: block;
+  margin-bottom: 15px;
+  color: var(--med-sub);
+  font-size: 20px;
+  letter-spacing: 10px;
+}
+
+.bfe-template23 .bfe-heading {
+  font-family: var(--med-gothic);
+  font-size: 51px;
+}
+
+.bfe-template23 .bfe-quote {
+  text-align: center;
+  border: 2px solid rgba(var(--ug2),.55);
+  background: var(--med-bg);
+  box-shadow: inset 0 0 25px rgba(var(--ug3),.15);
+}
+
+.bfe-template23 .bfe-image {
+  height: 250px;
+  border: 5px solid rgb(var(--ug3));
+}
+
+/* ==========================================================
+   24 | THE TAVERN CHRONICLE
+   NOTICEBOARD / PINNED STORIES / QUEST NOTICES
+   ========================================================== */
+
+.bfe-template24 {
+  background: repeating-linear-gradient(0deg,rgba(var(--ug1),.055) 0,rgba(var(--ug1),.055) 3px,transparent 3px,transparent 100px),var(--med-panel);
+  border: 8px solid rgb(var(--ug4));
+}
+
+.bfe-template24 .bfe-hero {
+  padding: 70px 60px 55px;
+  text-align: center;
+}
+
+.bfe-template24 .bfe-title {
+  font: 700 clamp(48px,7vw,85px)/1.1 var(--med-display);
+}
+
+.bfe-template24 .bfe-content {
+  padding: 25px 65px 75px;
+}
+
+.bfe-template24 .bfe-section {
+  padding: 45px;
+  background: var(--med-bg);
+  border: 1px solid rgba(var(--ug2),.5);
+  box-shadow: 8px 12px 0 rgba(var(--ug3),.12),0 15px 30px rgba(0,0,0,.15);
+  transform: rotate(-1deg);
+}
+
+.bfe-template24 .bfe-section:nth-child(even) {
+  transform: rotate(1deg);
+  box-shadow: -8px 12px 0 rgba(var(--ug1),.12),0 15px 30px rgba(0,0,0,.15);
+}
+
+.bfe-template24 .bfe-section::before {
+  content: "";
+  position: absolute;
+  top: 15px;
+  left: calc(50% - 9px);
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--med-g);
+  box-shadow: 0 2px 6px rgba(0,0,0,.4);
+}
+
+.bfe-template24 .bfe-chapter {
+  text-align: center;
+  padding-top: 15px;
+}
+
+.bfe-template24 .bfe-heading {
+  font-family: var(--med-display);
+}
+
+.bfe-template24 .bfe-quote {
+  padding: 25px;
+  border: 2px dashed rgb(var(--ug2));
+  text-align: center;
+}
+
+.bfe-template24 .bfe-image {
+  height: 240px;
+  padding: 7px;
+  background: var(--med-g);
+}
+
+/* ==========================================================
+   25 | THE DRAGON'S CODEX
+   DRAGON-SCALE PATTERN / ILLUMINATED INITIALS
+   ========================================================== */
+
+.bfe-template25 {
+  background: radial-gradient(circle at 50% 0%,rgba(var(--ug3),.18),transparent 55%),var(--med-bg);
+  border-top: 10px solid rgb(var(--ug2));
+}
+
+.bfe-template25 .bfe-hero {
+  padding: 85px 70px 70px;
+  text-align: center;
+}
+
+.bfe-template25 .bfe-hero::before {
+  content: "â–";
+  display: block;
+  margin-bottom: 20px;
+  color: var(--med-sub);
+  font: 80px/1 var(--med-serif);
+  text-shadow: 0 0 25px rgba(var(--ug2),.55);
+}
+
+.bfe-template25 .bfe-title {
+  font-family: var(--med-gothic);
+  font-size: clamp(50px,8vw,95px);
+}
+
+.bfe-template25 .bfe-content {
+  padding: 30px 75px 85px;
+}
+
+.bfe-template25 .bfe-section {
+  padding: 45px;
+  background: var(--med-panel);
+  border: 1px solid rgba(var(--ug2),.45);
+  border-top: 7px solid rgb(var(--ug3));
+}
+
+.bfe-template25 .bfe-chapter {
+  padding-bottom: 20px;
+  border-bottom: 2px solid rgb(var(--ug2));
+}
+
+.bfe-template25 .bfe-heading {
+  font-family: var(--med-gothic);
+  font-size: 54px;
+}
+
+.bfe-template25 .bfe-writeup::first-letter {
+  float: left;
+  margin: 8px 12px 0 0;
+  font: 80px/.85 var(--med-gothic);
+  color: var(--med-text);
+  text-shadow: 0 0 18px rgba(var(--ug2),.5);
+}
+
+.bfe-template25 .bfe-quote {
+  text-align: center;
+  background: var(--med-wash);
+  border-left: 5px solid rgb(var(--ug2));
+  border-right: 5px solid rgb(var(--ug4));
+}
+
+.bfe-template25 .bfe-image {
+  height: 270px;
+  padding: 8px;
+  background: var(--med-g);
+}
+
+/* ==========================================================
+   RESPONSIVE
+   ========================================================== */
+
+@media (max-width: 760px) {
+  :is(.bfe-template21,.bfe-template22,.bfe-template23,.bfe-template24,.bfe-template25) .bfe-writeup {
+    font-size: 13px;
+    text-align: left;
+  }
+
+  .bfe-template21 .bfe-hero,
+  .bfe-template23 .bfe-hero,
+  .bfe-template24 .bfe-hero,
+  .bfe-template25 .bfe-hero {
+    padding: 55px 30px 45px;
+  }
+
+  .bfe-template21 .bfe-content,
+  .bfe-template23 .bfe-content,
+  .bfe-template24 .bfe-content,
+  .bfe-template25 .bfe-content {
+    padding: 25px 30px 55px;
+  }
+
+  .bfe-template21 .bfe-section,
+  .bfe-template23 .bfe-section,
+  .bfe-template24 .bfe-section,
+  .bfe-template25 .bfe-section {
+    padding: 30px 25px;
+  }
+
+  .bfe-template22 .bfe-hero {
+    padding: 55px 30px;
+  }
+
+  .bfe-template22 .bfe-content {
+    padding: 35px 25px;
+  }
+
+  .bfe-template22 .bfe-section {
+    padding: 30px 25px 30px 40px;
+  }
+
+  .bfe-template22 .bfe-image {
+    width: 95%;
+  }
+
+  .bfe-template24 .bfe-section {
+    transform: none !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .bfe-template21 .bfe-crest {
+    width: 170px;
+    height: 200px;
+  }
+
+  .bfe-template23 .bfe-sigil {
+    width: 130px;
+    height: 130px;
+  }
+
+  .bfe-template23 .bfe-sigil::before {
+    font-size: 75px;
+  }
+
+  .bfe-template25 .bfe-writeup::first-letter {
+    font-size: 60px;
+  }
+}
+
+
 /* responsive */
 
 @media (max-width: 980px){
