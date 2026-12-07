@@ -19199,3 +19199,212 @@ BLIGHTED FACT TEMPLATES 3-15
 
 
 
+/* Recovered original profile text wrappers 1-5 */
+
+.prof-tx-wrap4 {  
+  width: 85%;
+  margin: 3rem auto;
+  background: linear-gradient(to right, rgba(var(--layc), 0.65), rgba(var(--layc), 0.65), rgba(var(--layc), 0.65)), var(--ugpic);
+overflow: hidden;
+  background-size: cover !important;
+  background-position: center !important;
+  background-attachment: fixed !important; 
+  border-radius: 10px;
+  text-align: center;
+  font-family: var(--font1);
+  color: rgba(var(--text2), 1);
+  box-shadow: 0 0 10px rgba(var(--ug1), 0.7);
+ }
+
+.prof-tx-wrap4 .text-inner {
+  padding: 25px 100px 25px 100px;
+background-color: rgba(var(--layc),.5);
+ text-align: justify;
+font-size: .85em;
+line-height: 1.5;
+color: rgba(var(--text2),.9);
+}
+
+.prof-tx-wrap5 {  
+  width: 85%;
+  margin: 3rem auto;
+  background: linear-gradient(to right, rgba(var(--ug1), 0.65), rgba(var(--ug2), 0.65), rgba(var(--ug3), 0.65)), var(--ugpic);
+overflow: hidden;
+ padding: 25px 25px 25px 25px;
+  background-size: cover !important;
+  background-position: center !important;
+  background-attachment: fixed !important; 
+  border-radius: 10px;
+  text-align: center;
+  font-family: var(--font1);
+  color: rgba(var(--text2), 1);
+  box-shadow: 0 0 10px rgba(var(--ug1), 0.2);
+ }
+
+.prof-tx-wrap5 .text-inner {
+  padding: 25px 80px 25px 80px;
+  background: linear-gradient(to right, rgba(var(--layb), 0.65), rgba(var(--layc), 0.65), rgba(var(--layb), 0.65)), var(--ugpic);
+  background-size: cover !important;
+  background-position: center !important;
+  background-attachment: fixed !important; 
+ text-align: justify;
+font-size: .85em;
+line-height: 1.5;
+color: rgba(var(--text2),.9);
+outline: 2px solid rgba(var(--layc),.5);
+}
+
+.prof-tx-wrap1 {
+  padding: 80px;
+  margin: 20px 20px 20px 20px;
+  border: 2px solid rgba(var(--ug2),1);
+  border-radius: 4px;
+  background: linear-gradient(
+    to bottom right,
+    rgba(var(--ug1), 0.8),
+    rgba(var(--ug2), 0.8),
+    rgba(var(--ug3), 0.8)
+  ), var(--ugpic);
+  background-size: cover;
+  background-attachment: fixed !important;
+  background-position: center;
+}
+
+.prof-tx-wrap1 .text-inner {
+  border: 1px solid rgb(var(--ug2));
+  background-color: rgba(var(--layc), 1);
+  padding: 30px;
+  text-align: justify;
+  font-family: 'font2';
+  font-size: 15px;
+  line-height: 1.5;
+  color: rgba(var(--text2), 1);
+  box-sizing: border-box;
+}
+
+.prof-tx-wrap1 .prf-tit {
+  font-family: 'title1';
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-bottom: 10px;
+  text-shadow:
+    1px 1px rgba(var(--ug1), 1),
+    -1px 1px rgba(var(--ug2), 1),
+    1px -1px rgba(var(--ug3), 1),
+    -1px -1px rgba(var(--ug1), 1),
+    0px 0px 5px rgba(var(--ug2), 0.6);
+  color: rgba(var(--layc),1);
+}
+
+.prof-tx-wrap1 .prf-tit2 {
+  font-family: 'font2';
+  font-style: italic;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: rgba(var(--contrast), 0.85);
+  margin-bottom: 20px;
+  display: block;
+
+}
+
+.prof-tx-wrap2 {
+  padding: 15px;
+  margin: 20px;
+  border-radius: 4px;
+  background: linear-gradient(
+    to bottom right,
+    rgba(var(--ug1), 1),
+    rgba(var(--ug2), 1),
+    rgba(var(--ug3), 1)
+  );
+  background-size: cover;
+  background-attachment: fixed !important;
+  background-position: center;
+  box-sizing: border-box;
+}
+
+.prof-tx-wrap2 .text-inner {
+  border-radius: 3px;
+  background-color: rgba(var(--layc), .8);
+  padding: 25px 100px;
+  text-align: justify;
+  font-family: 'font2';
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(var(--text2), 1);
+  box-sizing: border-box;
+}
+
+.prof-tx-wrap2 .prf-tit {
+  font-family: 'title1';
+  font-size: 26px;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-bottom: 10px;
+  text-shadow:
+    1px 1px rgba(var(--ug1), 1),
+    -1px 1px rgba(var(--ug2), 1),
+    1px -1px rgba(var(--ug3), 1),
+    -1px -1px rgba(var(--ug1), 1),
+    0px 0px 5px rgba(var(--ug2), 0.6);
+  color: rgba(var(--layc), 1);
+}
+
+.prof-tx-wrap2 .prf-tit2 {
+  font-family: 'font2';
+  font-style: italic;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: rgba(var(--contrast), 0.85);
+  margin-bottom: 20px;
+  display: block;
+}
+
+.prof-tx-wrap3 {
+  padding: 40px;
+  margin: 30px auto;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed !important;
+  border-radius: 2px;
+  box-sizing: border-box;
+  max-width: 1000px;
+}
+
+.prof-tx-wrap3 .text-inner {
+  background-color: rgba(var(--layc), 0.96);
+  padding: 35px;
+  font-family: 'font2';
+  font-size: 15px;
+  text-align: justify;
+  line-height: 1.6;
+  color: rgba(var(--text2), 1);
+  border-left: 3px solid rgba(var(--ug2), 1);
+  border-right: 3px solid rgba(var(--ug2), 1);
+  box-sizing: border-box;
+}
+
+.prof-tx-wrap3 .prf-tit {
+  font-family: 'title1';
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: rgba(var(--layb), 1);
+  text-shadow:
+    1px 1px rgba(var(--ug1), 1),
+    -1px 1px rgba(var(--ug2), 1),
+    1px -1px rgba(var(--ug3), 1),
+    -1px -1px rgba(var(--ug1), 1),
+    0px 0px 5px rgba(var(--ug2), 0.6);
+}
+
+.prof-tx-wrap3 .prf-tit2 {
+  font-family: 'font2';
+  font-style: italic;
+  font-size: 13.5px;
+  color: rgba(var(--contrast), 0.85);
+  letter-spacing: 1px;
+  margin-bottom: 22px;
+  display: block;
+}
