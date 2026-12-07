@@ -1,0 +1,7550 @@
+/* =========================================================
+   BLIGHTED RECKONING â€” POSTING TEMPLATE FOUNDATION
+   ========================================================= */
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) {
+    --brec-gradient: linear-gradient(135deg, rgb(var(--ug1)), rgb(var(--ug2)), rgb(var(--ug3)), rgb(var(--ug4)));
+    --brec-wash: linear-gradient(135deg, rgba(var(--ug1), .12), rgba(var(--ug2), .18), rgba(var(--ug3), .12));
+    --brec-line: rgba(var(--ug2), .35);
+    --brec-surface: rgba(var(--ug1), .045);
+    --brec-accent: rgb(var(--ug2));
+
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    max-width: 550px;
+    margin: 30px auto;
+    box-sizing: border-box;
+    color: inherit;
+    font-size: inherit;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) *,
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) *::before,
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) *::after {
+    box-sizing: border-box;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-header,
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-body,
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-footer {
+    position: relative;
+    min-width: 0;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: normal;
+    line-height: 1.15;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-subtitle {
+    font-family: var(--title3, Georgia);
+    font-size: .85em;
+    line-height: 1.6;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-body {
+    text-align: justify;
+    font-size: inherit;
+    line-height: 1.85;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-body p {
+    margin: 0 0 1.35em;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-body p:last-child {
+    margin-bottom: 0;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-image {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    font-size: .72em;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-icon {
+    display: grid;
+    place-items: center;
+    line-height: 1;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-tags a {
+    display: inline-block;
+    text-decoration: none;
+    color: inherit;
+    transition: background .3s, box-shadow .3s, transform .3s;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-notes,
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-warning,
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-credit {
+    font-size: .78em;
+    line-height: 1.65;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-body :is(b, strong) {
+    font-weight: 800;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-body :is(i, em):not(.mi) {
+    color: inherit;
+    background: var(--brec-wash);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    padding: 1px 4px;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-body u {
+    text-decoration-color: var(--brec-accent);
+    text-underline-offset: 4px;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-body :is(s, del, strike) {
+    text-decoration-color: var(--brec-accent);
+    text-decoration-thickness: 2px;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-body a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid var(--brec-accent);
+    transition: background .3s;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-body a:hover {
+    background: var(--brec-wash);
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-body blockquote {
+    margin: 20px 0;
+    padding: 15px 20px;
+    border-left: 2px solid var(--brec-accent);
+    background: var(--brec-wash);
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-body hr {
+    height: 1px;
+    border: 0;
+    background: var(--brec-gradient);
+    margin: 30px auto;
+    width: 50%;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) :is(.brec-details, .brec-location, .brec-date, .brec-notes, .brec-warning, .brec-credit, .brec-tags, .brec-footer):empty {
+    display: none;
+}
+
+:where([class^="b-rec-temp"], [class*=" b-rec-temp"]) a:focus-visible {
+    outline: 2px solid var(--brec-accent);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    :where([class^="b-rec-temp"], [class*=" b-rec-temp"]),
+    :where([class^="b-rec-temp"], [class*=" b-rec-temp"]) *,
+    :where([class^="b-rec-temp"], [class*=" b-rec-temp"]) *::before,
+    :where([class^="b-rec-temp"], [class*=" b-rec-temp"]) *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+@media (forced-colors: active) {
+    :where([class^="b-rec-temp"], [class*=" b-rec-temp"]) .brec-body :is(b, strong) {
+        background: none;
+        color: inherit;
+    }
+}
+
+/* =========================================================
+   01 â€” THE GRIMOIRE
+   ========================================================= */
+
+.b-rec-temp1 {
+    padding: 8px;
+    border: 1px solid var(--brec-line);
+    background: var(--brec-surface);
+}
+
+.b-rec-temp1 .brec-frame {
+    position: relative;
+    padding: 38px clamp(20px, 6%, 38px) 25px;
+    border: 1px solid var(--brec-line);
+}
+
+.b-rec-temp1 .brec-corner {
+    position: absolute;
+    width: 29px;
+    height: 29px;
+    border-top: 2px solid var(--brec-accent);
+    border-left: 2px solid var(--brec-accent);
+    pointer-events: none;
+}
+
+.b-rec-temp1 .brec-corner::after {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    border-top: 1px solid var(--brec-accent);
+    border-left: 1px solid var(--brec-accent);
+}
+
+.b-rec-temp1 .brec-corner:nth-child(1) {
+    top: -9px;
+    left: -9px;
+}
+
+.b-rec-temp1 .brec-corner:nth-child(2) {
+    top: -9px;
+    right: -9px;
+    transform: rotate(90deg);
+}
+
+.b-rec-temp1 .brec-corner:nth-child(3) {
+    bottom: -9px;
+    right: -9px;
+    transform: rotate(180deg);
+}
+
+.b-rec-temp1 .brec-corner:nth-child(4) {
+    bottom: -9px;
+    left: -9px;
+    transform: rotate(270deg);
+}
+
+.b-rec-temp1 .brec-header {
+    text-align: center;
+}
+
+.b-rec-temp1 .brec-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+    border: 1px solid var(--brec-line);
+    border-radius: 50%;
+    font-size: 32px;
+    color: var(--brec-accent);
+    animation: brec1-illuminate 5s ease-in-out infinite;
+}
+
+.b-rec-temp1 .brec-title {
+    font-size: clamp(30px, 5vw, 44px);
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp1 .brec-subtitle {
+    margin: 10px 0 20px;
+    font-style: italic;
+}
+
+.b-rec-temp1 .brec-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: var(--brec-accent);
+    font-size: 15px;
+}
+
+.b-rec-temp1 .brec-divider::before,
+.b-rec-temp1 .brec-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--brec-gradient);
+}
+
+.b-rec-temp1 .brec-details {
+    justify-content: center;
+    margin: 15px 0 28px;
+}
+
+.b-rec-temp1 .brec-body :is(b, strong) {
+    font-family: var(--title3, inherit);
+    font-size: 1.08em;
+}
+
+.b-rec-temp1 .brec-body :is(i, em):not(.mi) {
+    border-bottom: 1px solid var(--brec-line);
+    border-radius: 2px;
+}
+
+.b-rec-temp1 .brec-body u {
+    text-decoration-style: double;
+}
+
+.b-rec-temp1 .brec-body :is(s, del, strike) {
+    text-decoration-style: wavy;
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp1 .brec-body a {
+    border-bottom: 3px double var(--brec-accent);
+}
+
+.b-rec-temp1 .brec-footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid var(--brec-line);
+    text-align: center;
+}
+
+.b-rec-temp1 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp1 .brec-tags a {
+    padding: 5px 15px;
+    border: 3px double var(--brec-line);
+    background: var(--brec-wash);
+    font-size: .75em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.b-rec-temp1 .brec-tags a:hover {
+    box-shadow: 0 0 15px rgba(var(--ug2), .25);
+}
+
+.b-rec-temp1 .brec-notes {
+    margin-top: 12px;
+    font-style: italic;
+}
+
+@keyframes brec1-illuminate {
+    0%, 100% { box-shadow: 0 0 5px rgba(var(--ug2), .08); }
+    50% { box-shadow: 0 0 24px rgba(var(--ug2), .3), inset 0 0 15px rgba(var(--ug1), .15); }
+}
+
+/* =========================================================
+   02 â€” THE VEIL
+   ========================================================= */
+
+.b-rec-temp2 {
+    max-width: 570px;
+    background: var(--brec-surface);
+    border-bottom: 3px solid var(--brec-line);
+}
+
+.b-rec-temp2 .brec-image {
+    width: 100%;
+    aspect-ratio: 2.1 / 1;
+    min-height: 140px;
+    filter: grayscale(1);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 48%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 48%, transparent 100%);
+}
+
+.b-rec-temp2 .brec-header {
+    padding: 0 clamp(22px, 7%, 42px) 25px;
+    margin-top: -25px;
+}
+
+.b-rec-temp2 .brec-header::before {
+    content: "";
+    position: absolute;
+    width: 80%;
+    height: 180px;
+    left: 0;
+    top: -100px;
+    background: radial-gradient(ellipse, rgba(var(--ug2), .22), transparent 70%);
+    pointer-events: none;
+    z-index: -1;
+    animation: brec2-atmosphere 8s ease-in-out infinite;
+}
+
+.b-rec-temp2 .brec-details {
+    margin-bottom: 15px;
+}
+
+.b-rec-temp2 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(35px, 6vw, 54px);
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp2 .brec-subtitle {
+    margin-top: 8px;
+    font-style: italic;
+    letter-spacing: .5px;
+}
+
+.b-rec-temp2 .brec-divider {
+    height: 1px;
+    margin-top: 22px;
+    background: linear-gradient(to right, var(--brec-accent), transparent);
+}
+
+.b-rec-temp2 .brec-icon {
+    position: absolute;
+    right: 25px;
+    top: -35px;
+    font-size: 35px;
+    color: var(--brec-accent);
+    filter: drop-shadow(0 0 10px rgba(var(--ug2), .35));
+}
+
+.b-rec-temp2 .brec-body {
+    margin: 0 clamp(22px, 7%, 42px);
+    padding: 5px 0 5px 20px;
+    border-left: 1px solid var(--brec-line);
+}
+
+.b-rec-temp2 .brec-body :is(b, strong) {
+    letter-spacing: .5px;
+}
+
+.b-rec-temp2 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(90deg, rgba(var(--ug1), .22), rgba(var(--ug4), .06));
+    padding: 2px 5px;
+}
+
+.b-rec-temp2 .brec-body u {
+    text-decoration-style: dotted;
+    text-decoration-thickness: 2px;
+}
+
+.b-rec-temp2 .brec-body :is(s, del, strike) {
+    text-decoration-style: double;
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp2 .brec-body a {
+    border-bottom: 1px dashed var(--brec-accent);
+    padding-bottom: 2px;
+}
+
+.b-rec-temp2 .brec-footer {
+    padding: 25px clamp(22px, 7%, 42px);
+    text-align: right;
+}
+
+.b-rec-temp2 .brec-tags {
+    justify-content: flex-end;
+}
+
+.b-rec-temp2 .brec-tags a {
+    padding: 5px 10px;
+    border-right: 3px solid var(--brec-accent);
+    background: linear-gradient(to left, rgba(var(--ug2), .18), transparent);
+    font-size: .75em;
+    letter-spacing: 1px;
+}
+
+.b-rec-temp2 .brec-tags a:hover {
+    transform: translateX(-4px);
+    background: var(--brec-wash);
+}
+
+.b-rec-temp2 .brec-notes {
+    margin-top: 10px;
+}
+
+@keyframes brec2-atmosphere {
+    0%, 100% { opacity: .35; transform: translateX(0); }
+    50% { opacity: .9; transform: translateX(12%); }
+}
+
+/* =========================================================
+   03 â€” ASTRAL GEOMETRY
+   ========================================================= */
+
+.b-rec-temp3 {
+    max-width: 530px;
+    padding: 30px clamp(20px, 6%, 35px);
+    background: radial-gradient(ellipse at 50% 0%, rgba(var(--ug2), .12), transparent 300px);
+}
+
+.b-rec-temp3 .brec-header {
+    text-align: center;
+}
+
+.b-rec-temp3 .brec-seal {
+    position: relative;
+    width: 155px;
+    height: 155px;
+    margin: 0 auto 25px;
+    display: grid;
+    place-items: center;
+}
+
+.b-rec-temp3 .brec-seal::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 1px dashed var(--brec-accent);
+    border-radius: 50%;
+    animation: brec3-orbit 50s linear infinite;
+}
+
+.b-rec-temp3 .brec-seal::after {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 1px solid var(--brec-line);
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(var(--ug2), .1), inset 0 0 20px rgba(var(--ug2), .1);
+}
+
+.b-rec-temp3 .brec-orbit {
+    position: absolute;
+    inset: 20px;
+    border: 1px solid var(--brec-line);
+    transform: rotate(45deg);
+    animation: brec3-geometry 35s linear infinite;
+}
+
+.b-rec-temp3 .brec-orbit::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 1px solid var(--brec-line);
+    transform: rotate(45deg);
+}
+
+.b-rec-temp3 .brec-icon {
+    position: relative;
+    z-index: 2;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    border: 1px solid var(--brec-line);
+    font-size: 36px;
+    color: var(--brec-accent);
+    text-shadow: 0 0 18px rgba(var(--ug2), .45);
+}
+
+.b-rec-temp3 .brec-title {
+    font-size: clamp(32px, 5vw, 46px);
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp3 .brec-subtitle {
+    margin: 12px 0 25px;
+    font-size: .75em;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.b-rec-temp3 .brec-divider {
+    height: 5px;
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+    margin-bottom: 25px;
+}
+
+.b-rec-temp3 .brec-body :is(b, strong) {
+    background-image: linear-gradient(90deg, rgb(var(--ug4)), rgb(var(--ug2)), rgb(var(--ug1)));
+}
+
+.b-rec-temp3 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(120deg, rgba(var(--ug4), .2), rgba(var(--ug1), .15));
+    border-radius: 8px 0 8px 0;
+    padding: 2px 6px;
+}
+
+.b-rec-temp3 .brec-body u {
+    text-decoration-style: wavy;
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp3 .brec-body :is(s, del, strike) {
+    text-decoration-style: dashed;
+}
+
+.b-rec-temp3 .brec-body a {
+    padding: 1px 3px;
+    border-bottom: 1px dotted var(--brec-accent);
+    border-top: 1px dotted var(--brec-line);
+}
+
+.b-rec-temp3 .brec-footer {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.b-rec-temp3 .brec-details {
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp3 .brec-details .mi {
+    color: var(--brec-accent);
+}
+
+.b-rec-temp3 .brec-tags {
+    justify-content: center;
+    margin-top: 18px;
+}
+
+.b-rec-temp3 .brec-tags a {
+    padding: 5px 18px;
+    border: 1px solid var(--brec-line);
+    border-radius: 30px;
+    background: var(--brec-wash);
+    font-size: .8em;
+    letter-spacing: 1px;
+}
+
+.b-rec-temp3 .brec-tags a:hover {
+    box-shadow: 0 0 18px rgba(var(--ug2), .3);
+}
+
+.b-rec-temp3 .brec-notes {
+    margin-top: 15px;
+}
+
+@keyframes brec3-orbit {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes brec3-geometry {
+    from { transform: rotate(45deg); }
+    to { transform: rotate(-315deg); }
+}
+
+/* =========================================================
+   04 â€” FORGOTTEN SCRIPTURE
+   ========================================================= */
+
+.b-rec-temp4 {
+    max-width: 550px;
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    background: var(--brec-surface);
+}
+
+.b-rec-temp4 .brec-spine {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 20px 8px;
+    border-right: 2px solid var(--brec-line);
+    background: var(--brec-wash);
+}
+
+.b-rec-temp4 .brec-spine .brec-icon {
+    font-size: 23px;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp4 .brec-inscription {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-family: var(--title3, Georgia);
+    font-size: .75em;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.b-rec-temp4 .brec-frame {
+    min-width: 0;
+    padding: 30px clamp(18px, 6%, 35px);
+}
+
+.b-rec-temp4 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(32px, 6vw, 52px);
+    line-height: 1.05;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp4 .brec-subtitle {
+    margin-top: 12px;
+    font-style: italic;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp4 .brec-details {
+    margin: 15px 0 25px;
+    font-size: .7em;
+    letter-spacing: 1px;
+}
+
+.b-rec-temp4 .brec-body > p:first-child::first-letter {
+    float: left;
+    font-family: var(--title1, Georgia);
+    font-size: 3.8em;
+    line-height: .85;
+    padding: 7px 10px 3px 0;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp4 .brec-body :is(b, strong) {
+    font-family: var(--title3, inherit);
+    background-image: linear-gradient(to bottom, rgb(var(--ug1)), rgb(var(--ug3)));
+}
+
+.b-rec-temp4 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(to top, rgba(var(--ug2), .25), rgba(var(--ug1), .04));
+    padding: 0 3px 2px;
+}
+
+.b-rec-temp4 .brec-body u {
+    text-decoration: none;
+    border-bottom: 3px double var(--brec-accent);
+}
+
+.b-rec-temp4 .brec-body :is(s, del, strike) {
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp4 .brec-body a {
+    border-bottom: 0;
+    box-shadow: inset 0 -2px 0 var(--brec-line);
+    padding: 0 2px;
+}
+
+.b-rec-temp4 .brec-body a:hover {
+    box-shadow: inset 0 -1.3em 0 rgba(var(--ug2), .15);
+}
+
+.b-rec-temp4 .brec-footer {
+    margin-top: 25px;
+}
+
+.b-rec-temp4 .brec-tags a {
+    padding: 6px 14px;
+    border-left: 3px solid var(--brec-accent);
+    background: var(--brec-wash);
+    font-family: var(--title3, inherit);
+    font-size: .85em;
+}
+
+.b-rec-temp4 .brec-tags a:hover {
+    transform: translateX(3px);
+}
+
+.b-rec-temp4 .brec-notes {
+    margin-top: 12px;
+    padding-left: 12px;
+    border-left: 1px solid var(--brec-line);
+}
+
+@media (max-width: 480px) {
+    .b-rec-temp4 {
+        grid-template-columns: 29px minmax(0, 1fr);
+    }
+
+    .b-rec-temp4 .brec-spine {
+        padding: 15px 4px;
+    }
+
+    .b-rec-temp4 .brec-inscription {
+        letter-spacing: 1.5px;
+    }
+
+    .b-rec-temp4 .brec-spine .brec-icon {
+        font-size: 17px;
+    }
+}
+/* =========================================================
+   05 â€” THE ORACLE
+   ========================================================= */
+
+.b-rec-temp5 {
+    max-width: 560px;
+    padding: 25px clamp(18px, 5%, 30px);
+    background: linear-gradient(145deg, rgba(var(--ug1), .07), transparent 45%, rgba(var(--ug4), .06));
+}
+
+.b-rec-temp5 .brec-header {
+    display: grid;
+    grid-template-columns: minmax(100px, 35%) minmax(0, 1fr);
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.b-rec-temp5 .brec-portrait {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1;
+    padding: 9px;
+    border: 1px solid var(--brec-line);
+    border-radius: 50%;
+}
+
+.b-rec-temp5 .brec-portrait::before {
+    content: "";
+    position: absolute;
+    inset: -5px;
+    border: 1px dashed var(--brec-accent);
+    border-radius: 50%;
+    pointer-events: none;
+    animation: brec5-pulse 5s ease-in-out infinite;
+}
+
+.b-rec-temp5 .brec-image {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    filter: grayscale(1);
+    border: 1px solid var(--brec-line);
+    transition: filter .5s;
+}
+
+.b-rec-temp5 .brec-portrait:hover .brec-image {
+    filter: grayscale(0);
+}
+
+.b-rec-temp5 .brec-icon {
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 30px;
+    height: 30px;
+    border: 1px solid var(--brec-accent);
+    border-radius: 50%;
+    background: var(--brec-gradient);
+    color: inherit;
+    font-size: 17px;
+}
+
+.b-rec-temp5 .brec-heading {
+    min-width: 0;
+}
+
+.b-rec-temp5 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(28px, 5vw, 42px);
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp5 .brec-subtitle {
+    margin-top: 10px;
+    padding-top: 12px;
+    border-top: 1px solid var(--brec-line);
+    font-style: italic;
+}
+
+.b-rec-temp5 .brec-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 120px), 1fr));
+    gap: 8px;
+    margin: 20px 0 12px;
+    text-transform: none;
+    letter-spacing: .5px;
+    font-size: .8em;
+}
+
+.b-rec-temp5 .brec-location,
+.b-rec-temp5 .brec-date {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid var(--brec-line);
+    background: var(--brec-wash);
+}
+
+.b-rec-temp5 .brec-label {
+    display: block;
+    font-size: .8em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 3px;
+}
+
+.b-rec-temp5 .brec-body {
+    padding: clamp(18px, 5%, 30px);
+    border: 1px solid var(--brec-line);
+}
+
+.b-rec-temp5 .brec-body::before,
+.b-rec-temp5 .brec-body::after {
+    content: "";
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    border: 1px solid var(--brec-accent);
+    transform: rotate(45deg);
+    pointer-events: none;
+}
+
+.b-rec-temp5 .brec-body::before {
+    top: -7px;
+    left: -7px;
+}
+
+.b-rec-temp5 .brec-body::after {
+    bottom: -7px;
+    right: -7px;
+}
+
+.b-rec-temp5 .brec-body :is(b, strong) {
+    background-image: linear-gradient(45deg, rgb(var(--ug3)), rgb(var(--ug1)), rgb(var(--ug4)));
+    font-size: 1.04em;
+}
+
+.b-rec-temp5 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(90deg, rgba(var(--ug1), .15), rgba(var(--ug3), .23), rgba(var(--ug4), .12));
+    padding: 2px 6px;
+    border-radius: 12px;
+}
+
+.b-rec-temp5 .brec-body u {
+    text-decoration: none;
+    background: linear-gradient(to right, rgb(var(--ug1)), rgb(var(--ug4))) bottom / 100% 1px no-repeat;
+    padding-bottom: 3px;
+}
+
+.b-rec-temp5 .brec-body :is(s, del, strike) {
+    text-decoration-style: solid;
+    text-decoration-thickness: 2px;
+}
+
+.b-rec-temp5 .brec-body a {
+    border-bottom: 1px solid var(--brec-line);
+    border-radius: 3px;
+    padding: 1px 4px;
+    background: rgba(var(--ug2), .07);
+}
+
+.b-rec-temp5 .brec-body a:hover {
+    box-shadow: 0 0 10px rgba(var(--ug2), .2);
+}
+
+.b-rec-temp5 .brec-footer {
+    margin-top: 22px;
+    text-align: center;
+}
+
+.b-rec-temp5 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp5 .brec-tags a {
+    padding: 6px 20px;
+    border-radius: 50px;
+    border: 1px solid var(--brec-line);
+    background: var(--brec-wash);
+    font-family: var(--title3, inherit);
+    font-size: .85em;
+}
+
+.b-rec-temp5 .brec-tags a::before,
+.b-rec-temp5 .brec-tags a::after {
+    content: "â—‡";
+    margin: 0 8px;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp5 .brec-tags a:hover {
+    box-shadow: 0 0 15px rgba(var(--ug2), .25);
+    transform: translateY(-2px);
+}
+
+.b-rec-temp5 .brec-notes {
+    margin-top: 12px;
+}
+
+@keyframes brec5-pulse {
+    0%, 100% { opacity: .5; box-shadow: 0 0 5px rgba(var(--ug2), .1); }
+    50% { opacity: 1; box-shadow: 0 0 25px rgba(var(--ug2), .3); }
+}
+
+@media (max-width: 480px) {
+    .b-rec-temp5 .brec-header {
+        grid-template-columns: minmax(0, 1fr);
+        text-align: center;
+    }
+
+    .b-rec-temp5 .brec-portrait {
+        width: 130px;
+        margin: 0 auto;
+    }
+}
+
+/* =========================================================
+   05 â€” THE ORACLE
+   ========================================================= */
+
+.b-rec-temp5 {
+    max-width: 560px;
+    padding: 25px clamp(18px, 5%, 30px);
+    background: linear-gradient(145deg, rgba(var(--ug1), .07), transparent 45%, rgba(var(--ug4), .06));
+}
+
+.b-rec-temp5 .brec-header {
+    display: grid;
+    grid-template-columns: minmax(100px, 35%) minmax(0, 1fr);
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.b-rec-temp5 .brec-portrait {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1;
+    padding: 9px;
+    border: 1px solid var(--brec-line);
+    border-radius: 50%;
+}
+
+.b-rec-temp5 .brec-portrait::before {
+    content: "";
+    position: absolute;
+    inset: -5px;
+    border: 1px dashed var(--brec-accent);
+    border-radius: 50%;
+    pointer-events: none;
+    animation: brec5-pulse 5s ease-in-out infinite;
+}
+
+.b-rec-temp5 .brec-image {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    filter: grayscale(1);
+    border: 1px solid var(--brec-line);
+    transition: filter .5s;
+}
+
+.b-rec-temp5 .brec-portrait:hover .brec-image {
+    filter: grayscale(0);
+}
+
+.b-rec-temp5 .brec-icon {
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 30px;
+    height: 30px;
+    border: 1px solid var(--brec-accent);
+    border-radius: 50%;
+    background: var(--brec-gradient);
+    color: inherit;
+    font-size: 17px;
+}
+
+.b-rec-temp5 .brec-heading {
+    min-width: 0;
+}
+
+.b-rec-temp5 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(28px, 5vw, 42px);
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp5 .brec-subtitle {
+    margin-top: 10px;
+    padding-top: 12px;
+    border-top: 1px solid var(--brec-line);
+    font-style: italic;
+}
+
+.b-rec-temp5 .brec-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 120px), 1fr));
+    gap: 8px;
+    margin: 20px 0 12px;
+    text-transform: none;
+    letter-spacing: .5px;
+    font-size: .8em;
+}
+
+.b-rec-temp5 .brec-location,
+.b-rec-temp5 .brec-date {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid var(--brec-line);
+    background: var(--brec-wash);
+}
+
+.b-rec-temp5 .brec-label {
+    display: block;
+    font-size: .8em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 3px;
+}
+
+.b-rec-temp5 .brec-body {
+    padding: clamp(18px, 5%, 30px);
+    border: 1px solid var(--brec-line);
+}
+
+.b-rec-temp5 .brec-body::before,
+.b-rec-temp5 .brec-body::after {
+    content: "";
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    border: 1px solid var(--brec-accent);
+    transform: rotate(45deg);
+    pointer-events: none;
+}
+
+.b-rec-temp5 .brec-body::before {
+    top: -7px;
+    left: -7px;
+}
+
+.b-rec-temp5 .brec-body::after {
+    bottom: -7px;
+    right: -7px;
+}
+
+.b-rec-temp5 .brec-body :is(b, strong) {
+    background-image: linear-gradient(45deg, rgb(var(--ug3)), rgb(var(--ug1)), rgb(var(--ug4)));
+    font-size: 1.04em;
+}
+
+.b-rec-temp5 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(90deg, rgba(var(--ug1), .15), rgba(var(--ug3), .23), rgba(var(--ug4), .12));
+    padding: 2px 6px;
+    border-radius: 12px;
+}
+
+.b-rec-temp5 .brec-body u {
+    text-decoration: none;
+    background: linear-gradient(to right, rgb(var(--ug1)), rgb(var(--ug4))) bottom / 100% 1px no-repeat;
+    padding-bottom: 3px;
+}
+
+.b-rec-temp5 .brec-body :is(s, del, strike) {
+    text-decoration-style: solid;
+    text-decoration-thickness: 2px;
+}
+
+.b-rec-temp5 .brec-body a {
+    border-bottom: 1px solid var(--brec-line);
+    border-radius: 3px;
+    padding: 1px 4px;
+    background: rgba(var(--ug2), .07);
+}
+
+.b-rec-temp5 .brec-body a:hover {
+    box-shadow: 0 0 10px rgba(var(--ug2), .2);
+}
+
+.b-rec-temp5 .brec-footer {
+    margin-top: 22px;
+    text-align: center;
+}
+
+.b-rec-temp5 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp5 .brec-tags a {
+    padding: 6px 20px;
+    border-radius: 50px;
+    border: 1px solid var(--brec-line);
+    background: var(--brec-wash);
+    font-family: var(--title3, inherit);
+    font-size: .85em;
+}
+
+.b-rec-temp5 .brec-tags a::before,
+.b-rec-temp5 .brec-tags a::after {
+    content: "â—‡";
+    margin: 0 8px;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp5 .brec-tags a:hover {
+    box-shadow: 0 0 15px rgba(var(--ug2), .25);
+    transform: translateY(-2px);
+}
+
+.b-rec-temp5 .brec-notes {
+    margin-top: 12px;
+}
+
+@keyframes brec5-pulse {
+    0%, 100% { opacity: .5; box-shadow: 0 0 5px rgba(var(--ug2), .1); }
+    50% { opacity: 1; box-shadow: 0 0 25px rgba(var(--ug2), .3); }
+}
+
+@media (max-width: 480px) {
+    .b-rec-temp5 .brec-header {
+        grid-template-columns: minmax(0, 1fr);
+        text-align: center;
+    }
+
+    .b-rec-temp5 .brec-portrait {
+        width: 130px;
+        margin: 0 auto;
+    }
+}
+
+
+
+/* =========================================================
+   BLIGHTED RECKONING POSTING COLLECTION
+   MEDIEVAL & HERALDIC â€” TEMPLATES 06â€“10
+   ========================================================= */
+
+
+/* =========================================================
+   06 â€” THE SOVEREIGN
+   ========================================================= */
+
+.b-rec-temp6 {
+    max-width: 550px;
+    padding: 0 clamp(18px, 5%, 30px) 25px;
+    border-left: 1px solid var(--brec-line);
+    border-right: 1px solid var(--brec-line);
+    background: linear-gradient(180deg, rgba(var(--ug1), .12), transparent 350px);
+}
+
+.b-rec-temp6::before,
+.b-rec-temp6::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: var(--brec-gradient);
+    pointer-events: none;
+}
+
+.b-rec-temp6::before {
+    top: 0;
+}
+
+.b-rec-temp6::after {
+    bottom: 0;
+}
+
+.b-rec-temp6 .brec-header {
+    padding: 30px 0 25px;
+    text-align: center;
+}
+
+.b-rec-temp6 .brec-crest {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin: 0 auto 25px;
+}
+
+.b-rec-temp6 .brec-crest::before,
+.b-rec-temp6 .brec-crest::after {
+    content: "";
+    flex: 1;
+    height: 24px;
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp6 .brec-icon {
+    position: relative;
+    width: 85px;
+    height: 105px;
+    flex-shrink: 0;
+    font-size: 40px;
+    color: var(--brec-accent);
+    background: var(--brec-gradient);
+    clip-path: polygon(0 0, 100% 0, 100% 65%, 50% 100%, 0 65%);
+    isolation: isolate;
+}
+
+.b-rec-temp6 .brec-icon::before {
+    content: "";
+    position: absolute;
+    inset: 2px;
+    background: var(--brec-surface);
+    clip-path: polygon(0 0, 100% 0, 100% 65%, 50% 100%, 0 65%);
+    z-index: -1;
+}
+
+.b-rec-temp6 .brec-icon .mi {
+    color: inherit;
+    filter: drop-shadow(0 0 5px rgba(var(--ug4), .5));
+    transform: translateY(-8px);
+}
+
+.b-rec-temp6 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(34px, 6vw, 52px);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    line-height: 1.05;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp6 .brec-subtitle {
+    max-width: 85%;
+    margin: 14px auto 0;
+    font-family: var(--title3, Georgia);
+    font-style: italic;
+}
+
+.b-rec-temp6 .brec-details {
+    justify-content: center;
+    margin-top: 24px;
+    padding: 12px 5px;
+    border-top: 3px double var(--brec-line);
+    border-bottom: 3px double var(--brec-line);
+}
+
+.b-rec-temp6 .brec-body {
+    padding: 10px clamp(4px, 3%, 18px) 20px;
+}
+
+.b-rec-temp6 .brec-body :is(b, strong) {
+    background-image: linear-gradient(90deg, rgb(var(--ug1)), rgb(var(--ug3)), rgb(var(--ug2)));
+    font-weight: 900;
+    letter-spacing: .25px;
+}
+
+.b-rec-temp6 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(90deg, rgba(var(--ug1), .18), rgba(var(--ug3), .24));
+    border-left: 2px solid var(--brec-accent);
+    padding: 1px 5px;
+}
+
+.b-rec-temp6 .brec-body u {
+    text-decoration-style: double;
+    text-underline-offset: 5px;
+}
+
+.b-rec-temp6 .brec-body :is(s, del, strike) {
+    text-decoration-thickness: 2px;
+    text-decoration-color: rgb(var(--ug3));
+}
+
+.b-rec-temp6 .brec-body a {
+    font-weight: 600;
+    border-bottom: 3px double var(--brec-accent);
+}
+
+.b-rec-temp6 .brec-body blockquote {
+    border-left: 3px double var(--brec-accent);
+    border-right: 3px double var(--brec-accent);
+    text-align: center;
+}
+
+.b-rec-temp6 .brec-footer {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.b-rec-temp6 .brec-divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: var(--brec-accent);
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.b-rec-temp6 .brec-divider::before,
+.b-rec-temp6 .brec-divider::after {
+    content: "";
+    flex: 1;
+    height: 3px;
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp6 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp6 .brec-tags a {
+    padding: 7px 24px;
+    border: 3px double var(--brec-line);
+    background: var(--brec-wash);
+    font-family: var(--title3, Georgia);
+    font-size: .85em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.b-rec-temp6 .brec-tags a:hover {
+    box-shadow: inset 0 0 20px rgba(var(--ug2), .18);
+}
+
+.b-rec-temp6 .brec-notes {
+    margin-top: 14px;
+    font-style: italic;
+}
+
+
+/* =========================================================
+   07 â€” OATHBOUND
+   ========================================================= */
+
+.b-rec-temp7 {
+    max-width: 580px;
+    padding: 20px;
+    border: 1px solid var(--brec-line);
+    background: var(--brec-surface);
+}
+
+.b-rec-temp7 .brec-header {
+    display: grid;
+    grid-template-columns: minmax(90px, 32%) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(15px, 5%, 30px);
+    margin-bottom: 30px;
+}
+
+.b-rec-temp7 .brec-banner {
+    position: relative;
+    padding: 4px 4px 7px;
+    background: var(--brec-gradient);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 88%, 0 100%);
+}
+
+.b-rec-temp7 .brec-image {
+    width: 100%;
+    aspect-ratio: 2 / 3.4;
+    min-height: 170px;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 88%, 0 100%);
+    filter: grayscale(1);
+    transition: filter .6s;
+}
+
+.b-rec-temp7 .brec-banner:hover .brec-image {
+    filter: grayscale(0);
+}
+
+.b-rec-temp7 .brec-banner::after {
+    content: "";
+    position: absolute;
+    inset: 4px;
+    background: linear-gradient(180deg, transparent 35%, rgba(var(--ug2), .5));
+    pointer-events: none;
+}
+
+.b-rec-temp7 .brec-heading {
+    min-width: 0;
+    padding: 15px 0;
+}
+
+.b-rec-temp7 .brec-icon {
+    justify-content: start;
+    font-size: 30px;
+    color: var(--brec-accent);
+    margin-bottom: 15px;
+}
+
+.b-rec-temp7 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(30px, 6vw, 49px);
+    line-height: 1;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp7 .brec-subtitle {
+    margin-top: 14px;
+    padding-left: 12px;
+    border-left: 2px solid var(--brec-accent);
+    font-style: italic;
+}
+
+.b-rec-temp7 .brec-details {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 20px;
+    letter-spacing: 1px;
+}
+
+.b-rec-temp7 .brec-location::before,
+.b-rec-temp7 .brec-date::before {
+    content: "â—†";
+    font-size: .65em;
+    color: var(--brec-accent);
+    margin-right: 8px;
+}
+
+.b-rec-temp7 .brec-body {
+    padding: 24px clamp(8px, 4%, 25px);
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp7 .brec-body :is(b, strong) {
+    background-image: linear-gradient(120deg, rgb(var(--ug2)), rgb(var(--ug4)), rgb(var(--ug1)));
+    font-size: 1.04em;
+}
+
+.b-rec-temp7 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(90deg, rgba(var(--ug4), .23), rgba(var(--ug1), .08));
+    padding: 2px 6px;
+    border-right: 2px solid var(--brec-line);
+}
+
+.b-rec-temp7 .brec-body u {
+    text-decoration-style: dashed;
+    text-underline-offset: 4px;
+}
+
+.b-rec-temp7 .brec-body :is(s, del, strike) {
+    text-decoration-color: rgb(var(--ug4));
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp7 .brec-body a {
+    border-bottom: 1px solid var(--brec-accent);
+    padding: 0 3px;
+    background: rgba(var(--ug2), .08);
+}
+
+.b-rec-temp7 .brec-body a:hover {
+    background: rgba(var(--ug2), .22);
+}
+
+.b-rec-temp7 .brec-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 5px 0;
+}
+
+.b-rec-temp7 .brec-tags {
+    flex: 1 1 160px;
+}
+
+.b-rec-temp7 .brec-tags a {
+    padding: 7px 18px 7px 12px;
+    background: var(--brec-wash);
+    border-left: 3px solid var(--brec-accent);
+    clip-path: polygon(0 0, calc(100% - 9px) 0, 100% 50%, calc(100% - 9px) 100%, 0 100%);
+    font-size: .8em;
+    font-weight: 600;
+}
+
+.b-rec-temp7 .brec-tags a:hover {
+    background: rgba(var(--ug2), .25);
+}
+
+.b-rec-temp7 .brec-notes {
+    flex: 1 1 150px;
+    text-align: right;
+}
+
+@media (max-width: 480px) {
+    .b-rec-temp7 {
+        padding: 14px;
+    }
+
+    .b-rec-temp7 .brec-header {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .b-rec-temp7 .brec-banner {
+        width: min(45%, 145px);
+        margin: 0 auto;
+    }
+
+    .b-rec-temp7 .brec-heading {
+        text-align: center;
+    }
+
+    .b-rec-temp7 .brec-icon {
+        justify-content: center;
+    }
+
+    .b-rec-temp7 .brec-subtitle {
+        border-left: 0;
+        padding-left: 0;
+    }
+
+    .b-rec-temp7 .brec-notes {
+        text-align: left;
+    }
+}
+
+
+/* =========================================================
+   08 â€” THE CATHEDRAL
+   ========================================================= */
+
+.b-rec-temp8 {
+    max-width: 540px;
+    padding: 15px;
+    background: linear-gradient(90deg, rgba(var(--ug1), .06), transparent 20%, transparent 80%, rgba(var(--ug4), .06));
+}
+
+.b-rec-temp8 .brec-header {
+    text-align: center;
+    padding: 15px 0 30px;
+}
+
+.b-rec-temp8 .brec-arch {
+    position: relative;
+    width: min(75%, 265px);
+    margin: 0 auto 28px;
+    padding: 7px;
+    border: 3px double var(--brec-line);
+    border-radius: 50% 50% 0 0 / 34% 34% 0 0;
+}
+
+.b-rec-temp8 .brec-arch::before {
+    content: "";
+    position: absolute;
+    inset: -9px;
+    border: 1px solid var(--brec-line);
+    border-radius: inherit;
+    pointer-events: none;
+}
+
+.b-rec-temp8 .brec-image {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: 50% 50% 0 0 / 34% 34% 0 0;
+    filter: grayscale(1);
+    overflow: hidden;
+}
+
+.b-rec-temp8 .brec-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(var(--ug1), .12), transparent 40%, rgba(var(--ug3), .35));
+    pointer-events: none;
+}
+
+.b-rec-temp8 .brec-arch::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 1px;
+    background: rgba(var(--ug2), .35);
+    pointer-events: none;
+}
+
+.b-rec-temp8 .brec-icon {
+    position: absolute;
+    bottom: -17px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 45px;
+    height: 45px;
+    font-size: 25px;
+    color: var(--brec-accent);
+    filter: drop-shadow(0 0 8px rgba(var(--ug2), .5));
+    z-index: 2;
+}
+
+.b-rec-temp8 .brec-title {
+    font-family: var(--title3, Georgia);
+    font-size: clamp(32px, 6vw, 48px);
+    font-weight: normal;
+    line-height: 1.1;
+    letter-spacing: 1px;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp8 .brec-subtitle {
+    max-width: 85%;
+    margin: 14px auto 0;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+.b-rec-temp8 .brec-divider {
+    position: relative;
+    height: 9px;
+    width: 70%;
+    margin: 22px auto 0;
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp8 .brec-divider::before {
+    content: "";
+    position: absolute;
+    left: calc(50% - 5px);
+    top: -1px;
+    width: 10px;
+    height: 10px;
+    transform: rotate(45deg);
+    background: var(--brec-gradient);
+}
+
+.b-rec-temp8 .brec-frame {
+    position: relative;
+    padding: 0 clamp(18px, 7%, 38px);
+    border-left: 3px double var(--brec-line);
+    border-right: 3px double var(--brec-line);
+}
+
+.b-rec-temp8 .brec-body {
+    padding: 8px 0 20px;
+}
+
+.b-rec-temp8 .brec-body :is(b, strong) {
+    font-family: var(--title3, Georgia);
+    background-image: linear-gradient(180deg, rgb(var(--ug1)), rgb(var(--ug3)));
+    font-size: 1.08em;
+}
+
+.b-rec-temp8 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(180deg, rgba(var(--ug1), .06), rgba(var(--ug3), .25));
+    border-bottom: 1px solid var(--brec-accent);
+    padding: 1px 5px;
+}
+
+.b-rec-temp8 .brec-body u {
+    text-decoration: none;
+    border-bottom: 3px double var(--brec-line);
+    padding-bottom: 2px;
+}
+
+.b-rec-temp8 .brec-body :is(s, del, strike) {
+    text-decoration-style: double;
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp8 .brec-body a {
+    border-bottom: 1px dotted var(--brec-accent);
+    letter-spacing: .25px;
+}
+
+.b-rec-temp8 .brec-body blockquote {
+    border-left: 3px double var(--brec-line);
+    border-right: 3px double var(--brec-line);
+    font-family: var(--title3, Georgia);
+}
+
+.b-rec-temp8 .brec-footer {
+    padding: 20px 0 10px;
+    text-align: center;
+}
+
+.b-rec-temp8 .brec-details {
+    justify-content: center;
+    padding: 10px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp8 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp8 .brec-tags a {
+    padding: 7px 20px;
+    border: 1px solid var(--brec-line);
+    border-radius: 30px 30px 0 0;
+    background: var(--brec-wash);
+    font-family: var(--title3, Georgia);
+    font-size: .85em;
+}
+
+.b-rec-temp8 .brec-tags a:hover {
+    box-shadow: 0 -5px 18px rgba(var(--ug2), .15);
+}
+
+.b-rec-temp8 .brec-notes {
+    margin-top: 15px;
+    font-style: italic;
+}
+
+
+/* =========================================================
+   09 â€” IRON & BLOOD
+   ========================================================= */
+
+.b-rec-temp9 {
+    max-width: 590px;
+    border: 1px solid var(--brec-line);
+    background: var(--brec-surface);
+}
+
+.b-rec-temp9 .brec-header {
+    position: relative;
+    padding: 30px clamp(20px, 6%, 38px);
+    border-bottom: 4px solid var(--brec-accent);
+    background: linear-gradient(115deg, rgba(var(--ug1), .2), rgba(var(--ug3), .05) 70%);
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.b-rec-temp9 .brec-header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 38%;
+    height: 100%;
+    background: var(--brec-wash);
+    clip-path: polygon(65% 0, 100% 0, 100% 100%, 0 100%);
+    z-index: -1;
+}
+
+.b-rec-temp9 .brec-icon {
+    position: absolute;
+    right: 12px;
+    bottom: -20px;
+    font-size: 145px;
+    color: var(--brec-accent);
+    opacity: .12;
+    transform: rotate(-15deg);
+    pointer-events: none;
+    z-index: -1;
+}
+
+.b-rec-temp9 .brec-details {
+    font-size: .68em;
+    margin-bottom: 18px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.b-rec-temp9 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(35px, 7vw, 58px);
+    font-weight: 800;
+    line-height: .98;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp9 .brec-subtitle {
+    max-width: 85%;
+    margin-top: 18px;
+    font-family: inherit;
+    font-size: .8em;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.b-rec-temp9 .brec-divider {
+    display: flex;
+    gap: 5px;
+    height: 12px;
+    margin: 20px 0 0;
+}
+
+.b-rec-temp9 .brec-divider span {
+    width: 30px;
+    background: var(--brec-gradient);
+    transform: skewX(-25deg);
+}
+
+.b-rec-temp9 .brec-divider span:nth-child(2) {
+    opacity: .7;
+}
+
+.b-rec-temp9 .brec-divider span:nth-child(3) {
+    opacity: .4;
+}
+
+.b-rec-temp9 .brec-body {
+    padding: 30px clamp(20px, 7%, 42px);
+}
+
+.b-rec-temp9 .brec-body :is(b, strong) {
+    font-weight: 900;
+    background-image: linear-gradient(90deg, rgb(var(--ug3)), rgb(var(--ug1)));
+}
+
+.b-rec-temp9 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(110deg, rgba(var(--ug3), .25), rgba(var(--ug1), .1));
+    border-left: 3px solid var(--brec-accent);
+    padding: 2px 6px;
+}
+
+.b-rec-temp9 .brec-body u {
+    text-decoration-thickness: 3px;
+    text-underline-offset: 3px;
+}
+
+.b-rec-temp9 .brec-body :is(s, del, strike) {
+    text-decoration-thickness: 3px;
+    text-decoration-color: rgb(var(--ug3));
+}
+
+.b-rec-temp9 .brec-body a {
+    border-bottom: 2px solid var(--brec-accent);
+    font-weight: 700;
+}
+
+.b-rec-temp9 .brec-body a:hover {
+    background: var(--brec-wash);
+}
+
+.b-rec-temp9 .brec-body hr {
+    height: 5px;
+    width: 35%;
+    transform: skewX(-25deg);
+}
+
+.b-rec-temp9 .brec-footer {
+    padding: 18px clamp(20px, 6%, 38px);
+    border-top: 1px solid var(--brec-line);
+    background: var(--brec-wash);
+}
+
+.b-rec-temp9 .brec-tags {
+    justify-content: flex-start;
+}
+
+.b-rec-temp9 .brec-tags a {
+    position: relative;
+    padding: 6px 15px 6px 23px;
+    border: 1px solid var(--brec-line);
+    font-size: .75em;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.b-rec-temp9 .brec-tags a::before {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: calc(50% - 4px);
+    width: 8px;
+    height: 8px;
+    background: var(--brec-gradient);
+    transform: rotate(45deg);
+}
+
+.b-rec-temp9 .brec-tags a:hover {
+    background: rgba(var(--ug2), .2);
+    transform: translateX(3px);
+}
+
+.b-rec-temp9 .brec-notes {
+    margin-top: 12px;
+    padding-left: 10px;
+    border-left: 2px solid var(--brec-line);
+}
+
+
+/* =========================================================
+   10 â€” THE RELIQUARY
+   ========================================================= */
+
+.b-rec-temp10 {
+    max-width: 540px;
+    padding: 12px;
+    background: var(--brec-wash);
+    border: 1px solid var(--brec-line);
+}
+
+.b-rec-temp10 .brec-frame {
+    position: relative;
+    padding: 30px clamp(18px, 6%, 35px) 25px;
+    border: 1px solid var(--brec-line);
+    background: var(--brec-surface);
+}
+
+.b-rec-temp10 .brec-header {
+    text-align: center;
+}
+
+.b-rec-temp10 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(32px, 6vw, 49px);
+    line-height: 1.1;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp10 .brec-subtitle {
+    margin: 12px auto 25px;
+    max-width: 90%;
+    font-style: italic;
+}
+
+.b-rec-temp10 .brec-relic {
+    position: relative;
+    width: min(75%, 230px);
+    margin: 0 auto 25px;
+    padding: 10px;
+    border: 3px double var(--brec-line);
+    transform: rotate(-3deg);
+    transition: transform .5s;
+}
+
+.b-rec-temp10 .brec-relic:hover {
+    transform: rotate(0deg);
+}
+
+.b-rec-temp10 .brec-relic::before {
+    content: "";
+    position: absolute;
+    inset: -6px;
+    border: 1px solid var(--brec-line);
+    pointer-events: none;
+}
+
+.b-rec-temp10 .brec-image {
+    width: 100%;
+    aspect-ratio: 5 / 3.6;
+    filter: grayscale(1);
+    border: 1px solid var(--brec-line);
+    transition: filter .5s;
+}
+
+.b-rec-temp10 .brec-relic:hover .brec-image {
+    filter: grayscale(0);
+}
+
+.b-rec-temp10 .brec-icon {
+    position: absolute;
+    top: -19px;
+    right: -19px;
+    width: 45px;
+    height: 45px;
+    border: 1px solid var(--brec-accent);
+    background: var(--brec-wash);
+    transform: rotate(45deg);
+    color: var(--brec-accent);
+    font-size: 24px;
+    animation: brec10-relic-glow 6s ease-in-out infinite;
+}
+
+.b-rec-temp10 .brec-icon .mi {
+    transform: rotate(-42deg);
+}
+
+.b-rec-temp10 .brec-ornament {
+    position: absolute;
+    bottom: -8px;
+    left: -8px;
+    width: 28px;
+    height: 28px;
+    border-left: 3px double var(--brec-accent);
+    border-bottom: 3px double var(--brec-accent);
+    pointer-events: none;
+}
+
+.b-rec-temp10 .brec-details {
+    justify-content: center;
+    gap: 10px 20px;
+    margin-bottom: 20px;
+    padding: 12px 0;
+    border-bottom: 3px double var(--brec-line);
+    letter-spacing: 1px;
+}
+
+.b-rec-temp10 .brec-body {
+    padding: 5px 0 20px;
+}
+
+.b-rec-temp10 .brec-body :is(b, strong) {
+    background-image: linear-gradient(135deg, rgb(var(--ug4)), rgb(var(--ug2)), rgb(var(--ug1)));
+    font-family: var(--title3, Georgia);
+    font-size: 1.07em;
+}
+
+.b-rec-temp10 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(135deg, rgba(var(--ug4), .2), rgba(var(--ug1), .12));
+    padding: 2px 6px;
+    border-radius: 0 7px 0 7px;
+}
+
+.b-rec-temp10 .brec-body u {
+    text-decoration-style: dotted;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+}
+
+.b-rec-temp10 .brec-body :is(s, del, strike) {
+    text-decoration-color: rgb(var(--ug4));
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp10 .brec-body a {
+    border-bottom: 0;
+    box-shadow: inset 0 -1px 0 var(--brec-accent);
+    padding: 0 3px;
+}
+
+.b-rec-temp10 .brec-body a:hover {
+    box-shadow: inset 0 -1.4em 0 rgba(var(--ug2), .18);
+}
+
+.b-rec-temp10 .brec-footer {
+    position: relative;
+    padding-top: 25px;
+    text-align: center;
+    border-top: 3px double var(--brec-line);
+}
+
+.b-rec-temp10 .brec-footer::before {
+    content: "";
+    position: absolute;
+    top: -6px;
+    left: calc(50% - 5px);
+    width: 10px;
+    height: 10px;
+    transform: rotate(45deg);
+    background: var(--brec-gradient);
+}
+
+.b-rec-temp10 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp10 .brec-tags a {
+    position: relative;
+    padding: 6px 18px;
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+    background: var(--brec-wash);
+    font-family: var(--title3, Georgia);
+    font-size: .85em;
+}
+
+.b-rec-temp10 .brec-tags a::before,
+.b-rec-temp10 .brec-tags a::after {
+    content: "â—†";
+    font-size: .65em;
+    color: var(--brec-accent);
+    margin: 0 8px;
+}
+
+.b-rec-temp10 .brec-tags a:hover {
+    box-shadow: 0 0 15px rgba(var(--ug2), .18);
+}
+
+.b-rec-temp10 .brec-notes {
+    margin-top: 15px;
+    font-style: italic;
+}
+
+@keyframes brec10-relic-glow {
+    0%, 100% {
+        box-shadow: 0 0 5px rgba(var(--ug2), .08);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(var(--ug2), .35), inset 0 0 10px rgba(var(--ug1), .15);
+    }
+}
+
+
+/* =========================================================
+   COLLECTION 06â€“10 â€” ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .b-rec-temp6 *,
+    .b-rec-temp7 *,
+    .b-rec-temp8 *,
+    .b-rec-temp9 *,
+    .b-rec-temp10 * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+@media (forced-colors: active) {
+    :is(.b-rec-temp6, .b-rec-temp7, .b-rec-temp8, .b-rec-temp9, .b-rec-temp10) .brec-title {
+        background: none;
+        color: inherit;
+    }
+}
+
+
+/* =========================================================
+   BLIGHTED RECKONING POSTING COLLECTION
+   CINEMATIC & ATMOSPHERIC â€” TEMPLATES 11â€“15
+   ========================================================= */
+
+
+/* =========================================================
+   11 â€” THE HORIZON
+   ========================================================= */
+
+.b-rec-temp11 {
+    max-width: 620px;
+    background: var(--brec-surface);
+    border-bottom: 4px solid var(--brec-line);
+}
+
+.b-rec-temp11 .brec-header {
+    position: relative;
+    isolation: isolate;
+}
+
+.b-rec-temp11 .brec-image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    filter: grayscale(1);
+    mask-image: linear-gradient(to bottom, #000 45%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 45%, transparent 100%);
+}
+
+.b-rec-temp11 .brec-heading {
+    position: relative;
+    margin-top: -45px;
+    padding: 0 clamp(20px, 7%, 45px) 25px;
+}
+
+.b-rec-temp11 .brec-icon {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 65px;
+    height: 65px;
+    border: 1px solid rgba(var(--ug2), .65);
+    border-radius: 50%;
+    background: rgba(0, 0, 0, .45);
+    color: #fff;
+    font-size: 35px;
+    backdrop-filter: blur(8px);
+    animation: brec11-emblem 6s ease-in-out infinite;
+}
+
+.b-rec-temp11 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(35px, 7vw, 65px);
+    line-height: .95;
+    letter-spacing: -1px;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp11 .brec-subtitle {
+    margin-top: 15px;
+    font-family: var(--title3, Georgia);
+    font-style: italic;
+    letter-spacing: .5px;
+}
+
+.b-rec-temp11 .brec-details {
+    margin-top: 20px;
+    gap: 10px 20px;
+}
+
+.b-rec-temp11 .brec-details .mi {
+    font-size: 18px;
+    vertical-align: middle;
+    margin-right: 6px;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp11 .brec-divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 clamp(20px, 7%, 45px) 25px;
+    color: var(--brec-accent);
+    font-size: 22px;
+}
+
+.b-rec-temp11 .brec-divider::before,
+.b-rec-temp11 .brec-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--brec-gradient);
+}
+
+.b-rec-temp11 .brec-divider .mi:nth-child(3) {
+    font-size: 32px;
+}
+
+.b-rec-temp11 .brec-body {
+    padding: 0 clamp(20px, 7%, 45px) 30px;
+}
+
+.b-rec-temp11 .brec-body :is(b, strong) {
+    background-image: linear-gradient(90deg, rgb(var(--ug1)), rgb(var(--ug4)));
+    font-weight: 800;
+    letter-spacing: .4px;
+}
+
+.b-rec-temp11 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(90deg, rgba(var(--ug1), .23), rgba(var(--ug4), .08));
+    padding: 2px 5px;
+    border-radius: 0 6px 6px 0;
+}
+
+.b-rec-temp11 .brec-body u {
+    text-decoration-style: solid;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+}
+
+.b-rec-temp11 .brec-body :is(s, del, strike) {
+    text-decoration-color: rgb(var(--ug4));
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp11 .brec-body a {
+    border-bottom: 1px solid var(--brec-accent);
+    padding: 1px 3px;
+    background: rgba(var(--ug2), .08);
+}
+
+.b-rec-temp11 .brec-footer {
+    display: grid;
+    grid-template-columns: 45px minmax(0, 1fr);
+    align-items: center;
+    gap: 15px;
+    padding: 20px clamp(20px, 7%, 45px);
+    border-top: 1px solid var(--brec-line);
+    background: var(--brec-wash);
+}
+
+.b-rec-temp11 .brec-footer .brec-emblem {
+    font-size: 35px;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp11 .brec-tags a {
+    padding: 5px 14px;
+    border-bottom: 2px solid var(--brec-accent);
+    font-family: var(--title3, Georgia);
+    font-size: .85em;
+}
+
+.b-rec-temp11 .brec-tags a:hover {
+    background: var(--brec-wash);
+}
+
+.b-rec-temp11 .brec-notes {
+    margin-top: 8px;
+}
+
+@keyframes brec11-emblem {
+    0%, 100% { box-shadow: 0 0 8px rgba(var(--ug2), .15); }
+    50% { box-shadow: 0 0 30px rgba(var(--ug2), .5); }
+}
+
+
+/* =========================================================
+   12 â€” THE WANDERER
+   ========================================================= */
+
+.b-rec-temp12 {
+    max-width: 560px;
+    padding: 20px 0;
+}
+
+.b-rec-temp12 .brec-header {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(90px, 34%);
+    align-items: end;
+    isolation: isolate;
+    margin-bottom: 25px;
+}
+
+.b-rec-temp12 .brec-heading {
+    position: relative;
+    padding: 25px 10px 25px 20px;
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp12 .brec-watermark {
+    position: absolute;
+    top: -25px;
+    left: 0;
+    font-size: 180px;
+    line-height: 1;
+    color: var(--brec-accent);
+    opacity: .09;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.b-rec-temp12 .brec-image {
+    width: 100%;
+    aspect-ratio: 3 / 4.5;
+    filter: grayscale(1);
+    border: 1px solid var(--brec-line);
+    transition: filter .5s;
+}
+
+.b-rec-temp12 .brec-image:hover {
+    filter: grayscale(0);
+}
+
+.b-rec-temp12 .brec-portrait {
+    position: relative;
+    padding: 5px;
+    border: 1px solid var(--brec-line);
+    transform: translateY(-10px);
+}
+
+.b-rec-temp12 .brec-portrait .brec-icon {
+    position: absolute;
+    bottom: -15px;
+    right: -5px;
+    font-size: 42px;
+    color: var(--brec-accent);
+    filter: drop-shadow(0 0 8px rgba(var(--ug2), .4));
+}
+
+.b-rec-temp12 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(32px, 6vw, 51px);
+    line-height: 1;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp12 .brec-subtitle {
+    margin-top: 12px;
+    font-style: italic;
+    font-size: .85em;
+}
+
+.b-rec-temp12 .brec-details {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 18px;
+}
+
+.b-rec-temp12 .brec-details .mi {
+    font-size: 15px;
+    margin-right: 6px;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp12 .brec-frame {
+    display: grid;
+    grid-template-columns: 35px minmax(0, 1fr);
+    gap: 18px;
+}
+
+.b-rec-temp12 .brec-rail {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    color: var(--brec-accent);
+    font-size: 23px;
+}
+
+.b-rec-temp12 .brec-rail::after {
+    content: "";
+    width: 1px;
+    flex: 1;
+    background: linear-gradient(to bottom, var(--brec-accent), transparent);
+}
+
+.b-rec-temp12 .brec-body {
+    padding: 5px 20px 20px 0;
+}
+
+.b-rec-temp12 .brec-body :is(b, strong) {
+    background-image: linear-gradient(120deg, rgb(var(--ug4)), rgb(var(--ug1)));
+    font-size: 1.05em;
+}
+
+.b-rec-temp12 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(90deg, rgba(var(--ug4), .2), rgba(var(--ug2), .06));
+    border-bottom: 1px dashed var(--brec-line);
+    padding: 1px 4px;
+}
+
+.b-rec-temp12 .brec-body u {
+    text-decoration-style: dashed;
+    text-underline-offset: 4px;
+}
+
+.b-rec-temp12 .brec-body :is(s, del, strike) {
+    text-decoration-style: wavy;
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp12 .brec-body a {
+    border-bottom: 1px dotted var(--brec-accent);
+    font-weight: 600;
+}
+
+.b-rec-temp12 .brec-footer {
+    margin: 15px 20px 0 53px;
+    padding-top: 15px;
+    border-top: 1px solid var(--brec-line);
+}
+
+.b-rec-temp12 .brec-tags a {
+    padding: 4px 15px;
+    background: var(--brec-wash);
+    border-left: 2px solid var(--brec-accent);
+    font-size: .8em;
+    letter-spacing: .5px;
+}
+
+.b-rec-temp12 .brec-tags a:hover {
+    transform: translateX(4px);
+}
+
+.b-rec-temp12 .brec-notes {
+    margin-top: 10px;
+}
+
+@media (max-width: 480px) {
+    .b-rec-temp12 .brec-frame {
+        grid-template-columns: 22px minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .b-rec-temp12 .brec-rail {
+        font-size: 17px;
+    }
+
+    .b-rec-temp12 .brec-footer {
+        margin-left: 32px;
+    }
+
+    .b-rec-temp12 .brec-watermark {
+        font-size: 110px;
+    }
+}
+
+
+/* =========================================================
+   13 â€” ECHOES
+   ========================================================= */
+
+.b-rec-temp13 {
+    max-width: 530px;
+    padding: 25px clamp(18px, 6%, 35px);
+    background: radial-gradient(ellipse at 50% 100px, rgba(var(--ug2), .13), transparent 300px);
+}
+
+.b-rec-temp13 .brec-header {
+    position: relative;
+    text-align: center;
+    isolation: isolate;
+}
+
+.b-rec-temp13 .brec-effects {
+    position: relative;
+    height: 175px;
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto 15px;
+}
+
+.b-rec-temp13 .brec-effects .mi {
+    position: absolute;
+    line-height: 1;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp13 .brec-effects .mi:nth-child(1) {
+    font-size: 150px;
+    left: 50%;
+    top: 10px;
+    transform: translateX(-50%);
+    opacity: .15;
+}
+
+.b-rec-temp13 .brec-effects .mi:nth-child(2) {
+    font-size: 85px;
+    left: 50%;
+    top: 43px;
+    transform: translateX(-50%);
+    animation: brec13-breathe 6s ease-in-out infinite;
+}
+
+.b-rec-temp13 .brec-effects .mi:nth-child(3) {
+    font-size: 32px;
+    left: 8%;
+    top: 70px;
+    opacity: .55;
+    transform: rotate(-20deg);
+}
+
+.b-rec-temp13 .brec-effects .mi:nth-child(4) {
+    font-size: 32px;
+    right: 8%;
+    top: 70px;
+    opacity: .55;
+    transform: rotate(20deg);
+}
+
+.b-rec-temp13 .brec-effects .mi:nth-child(5) {
+    font-size: 24px;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+}
+
+.b-rec-temp13 .brec-effects::before,
+.b-rec-temp13 .brec-effects::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    border: 1px solid var(--brec-line);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+.b-rec-temp13 .brec-effects::before {
+    width: 160px;
+    height: 160px;
+}
+
+.b-rec-temp13 .brec-effects::after {
+    width: 185px;
+    height: 185px;
+    border-style: dashed;
+    animation: brec13-orbit 65s linear infinite;
+}
+
+.b-rec-temp13 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(40px, 8vw, 68px);
+    line-height: .95;
+    letter-spacing: -2px;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp13 .brec-subtitle {
+    margin: 20px auto 30px;
+    max-width: 85%;
+    font-family: var(--title3, Georgia);
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+.b-rec-temp13 .brec-body {
+    position: relative;
+    padding: 20px 0;
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp13 .brec-body :is(b, strong) {
+    background-image: linear-gradient(135deg, rgb(var(--ug3)), rgb(var(--ug1)), rgb(var(--ug4)));
+    font-weight: 800;
+}
+
+.b-rec-temp13 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(90deg, transparent, rgba(var(--ug2), .25), transparent);
+    padding: 2px 7px;
+}
+
+.b-rec-temp13 .brec-body u {
+    text-decoration: none;
+    background: linear-gradient(90deg, transparent, rgb(var(--ug2)), transparent) bottom / 100% 2px no-repeat;
+    padding-bottom: 3px;
+}
+
+.b-rec-temp13 .brec-body :is(s, del, strike) {
+    text-decoration-style: dotted;
+    text-decoration-thickness: 2px;
+}
+
+.b-rec-temp13 .brec-body a {
+    border-bottom: 1px solid var(--brec-line);
+    text-shadow: 0 0 8px rgba(var(--ug2), .3);
+}
+
+.b-rec-temp13 .brec-footer {
+    text-align: center;
+    padding-top: 25px;
+}
+
+.b-rec-temp13 .brec-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: var(--brec-accent);
+    font-size: 25px;
+}
+
+.b-rec-temp13 .brec-divider .mi:first-child,
+.b-rec-temp13 .brec-divider .mi:last-child {
+    font-size: 14px;
+    opacity: .6;
+}
+
+.b-rec-temp13 .brec-details {
+    justify-content: center;
+    margin: 15px 0;
+}
+
+.b-rec-temp13 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp13 .brec-tags a {
+    padding: 5px 18px;
+    border-radius: 30px;
+    background: radial-gradient(ellipse, rgba(var(--ug2), .2), transparent);
+    border: 1px solid var(--brec-line);
+    font-size: .8em;
+    letter-spacing: 1px;
+}
+
+.b-rec-temp13 .brec-tags a:hover {
+    box-shadow: 0 0 25px rgba(var(--ug2), .25);
+}
+
+.b-rec-temp13 .brec-notes {
+    margin-top: 12px;
+    font-style: italic;
+}
+
+@keyframes brec13-breathe {
+    0%, 100% { filter: drop-shadow(0 0 5px rgba(var(--ug2), .2)); opacity: .7; }
+    50% { filter: drop-shadow(0 0 22px rgba(var(--ug2), .65)); opacity: 1; }
+}
+
+@keyframes brec13-orbit {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+
+/* =========================================================
+   14 â€” THE STILLNESS
+   ========================================================= */
+
+.b-rec-temp14 {
+    max-width: 550px;
+    padding: 25px clamp(20px, 6%, 35px);
+    border-radius: 180px 180px 0 0 / 80px 80px 0 0;
+    background: linear-gradient(180deg, rgba(var(--ug1), .09), transparent 400px);
+}
+
+.b-rec-temp14 .brec-header {
+    text-align: center;
+}
+
+.b-rec-temp14 .brec-portrait {
+    position: relative;
+    width: min(70%, 240px);
+    margin: 0 auto 25px;
+    padding: 12px;
+    border: 1px solid var(--brec-line);
+    border-radius: 50%;
+}
+
+.b-rec-temp14 .brec-image {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: 50%;
+    filter: grayscale(1);
+    mask-image: radial-gradient(ellipse, #000 45%, transparent 95%);
+    -webkit-mask-image: radial-gradient(ellipse, #000 45%, transparent 95%);
+}
+
+.b-rec-temp14 .brec-portrait::before {
+    content: "";
+    position: absolute;
+    inset: -7px;
+    border: 1px dashed var(--brec-line);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.b-rec-temp14 .brec-portrait .mi {
+    position: absolute;
+    color: var(--brec-accent);
+    filter: drop-shadow(0 0 6px rgba(var(--ug2), .25));
+}
+
+.b-rec-temp14 .brec-portrait .mi:nth-of-type(1) {
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 30px;
+}
+
+.b-rec-temp14 .brec-portrait .mi:nth-of-type(2) {
+    top: 35%;
+    left: -16px;
+    font-size: 28px;
+}
+
+.b-rec-temp14 .brec-portrait .mi:nth-of-type(3) {
+    top: 35%;
+    right: -16px;
+    font-size: 28px;
+}
+
+.b-rec-temp14 .brec-portrait .mi:nth-of-type(4) {
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 35px;
+}
+
+.b-rec-temp14 .brec-title {
+    font-family: var(--title3, Georgia);
+    font-size: clamp(30px, 6vw, 48px);
+    font-weight: normal;
+    line-height: 1.15;
+    letter-spacing: 1px;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp14 .brec-subtitle {
+    margin: 12px auto 20px;
+    max-width: 90%;
+    font-style: italic;
+}
+
+.b-rec-temp14 .brec-divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    color: var(--brec-accent);
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.b-rec-temp14 .brec-divider::before,
+.b-rec-temp14 .brec-divider::after {
+    content: "";
+    height: 1px;
+    width: 25%;
+    background: var(--brec-gradient);
+}
+
+.b-rec-temp14 .brec-body {
+    padding: 0 5px;
+}
+
+.b-rec-temp14 .brec-body :is(b, strong) {
+    background-image: linear-gradient(90deg, rgb(var(--ug1)), rgb(var(--ug2)), rgb(var(--ug4)));
+    font-family: var(--title3, Georgia);
+    font-size: 1.06em;
+}
+
+.b-rec-temp14 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(120deg, rgba(var(--ug1), .1), rgba(var(--ug4), .2));
+    padding: 2px 6px;
+    border-radius: 12px;
+}
+
+.b-rec-temp14 .brec-body u {
+    text-decoration-style: dotted;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+}
+
+.b-rec-temp14 .brec-body :is(s, del, strike) {
+    text-decoration-thickness: 1px;
+    text-decoration-color: rgba(var(--ug3), .7);
+}
+
+.b-rec-temp14 .brec-body a {
+    border-bottom: 1px solid var(--brec-line);
+    padding: 0 2px;
+}
+
+.b-rec-temp14 .brec-body a:hover {
+    background: var(--brec-wash);
+    border-radius: 5px;
+}
+
+.b-rec-temp14 .brec-footer {
+    text-align: center;
+    padding-top: 25px;
+    margin-top: 25px;
+    border-top: 1px solid var(--brec-line);
+}
+
+.b-rec-temp14 .brec-details {
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.b-rec-temp14 .brec-details .mi {
+    margin-right: 5px;
+    color: var(--brec-accent);
+    font-size: 16px;
+}
+
+.b-rec-temp14 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp14 .brec-tags a {
+    padding: 5px 20px;
+    border-bottom: 1px solid var(--brec-line);
+    border-radius: 50%;
+    background: var(--brec-wash);
+    font-family: var(--title3, Georgia);
+    font-size: .85em;
+}
+
+.b-rec-temp14 .brec-tags a:hover {
+    box-shadow: 0 5px 15px rgba(var(--ug2), .15);
+}
+
+.b-rec-temp14 .brec-notes {
+    margin-top: 15px;
+    font-style: italic;
+}
+
+
+/* =========================================================
+   15 â€” FRACTURED MEMORY
+   ========================================================= */
+
+.b-rec-temp15 {
+    max-width: 600px;
+    padding: 15px;
+    background: var(--brec-surface);
+}
+
+.b-rec-temp15 .brec-header {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.b-rec-temp15 .brec-gallery {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1.3fr .75fr;
+    gap: 5px;
+    align-items: center;
+    isolation: isolate;
+    margin-bottom: 20px;
+}
+
+.b-rec-temp15 .brec-image {
+    width: 100%;
+    height: clamp(140px, 30vw, 220px);
+    filter: grayscale(1);
+    transition: filter .5s, transform .5s;
+}
+
+.b-rec-temp15 .brec-image:nth-child(1) {
+    clip-path: polygon(0 8%, 100% 0, 85% 100%, 0 85%);
+    background-position: 25% center;
+}
+
+.b-rec-temp15 .brec-image:nth-child(2) {
+    clip-path: polygon(12% 0, 100% 12%, 90% 100%, 0 88%);
+    background-position: center;
+    transform: translateY(10px);
+}
+
+.b-rec-temp15 .brec-image:nth-child(3) {
+    clip-path: polygon(12% 0, 100% 15%, 100% 85%, 0 100%);
+    background-position: 75% center;
+}
+
+.b-rec-temp15 .brec-gallery:hover .brec-image {
+    filter: grayscale(0);
+    transform: translateY(0);
+}
+
+.b-rec-temp15 .brec-gallery::before {
+    content: "";
+    position: absolute;
+    inset: 20px -5px;
+    background: var(--brec-gradient);
+    clip-path: polygon(0 12%, 100% 0, 100% 88%, 0 100%);
+    opacity: .35;
+    z-index: -1;
+}
+
+.b-rec-temp15 .brec-emblem {
+    position: absolute;
+    bottom: -5px;
+    right: 10px;
+    width: 60px;
+    height: 60px;
+    display: grid;
+    place-items: center;
+    background: rgba(0, 0, 0, .65);
+    border: 1px solid var(--brec-accent);
+    color: #fff;
+    transform: rotate(45deg);
+    z-index: 2;
+}
+
+.b-rec-temp15 .brec-emblem .mi {
+    font-size: 35px;
+    transform: rotate(-45deg);
+}
+
+.b-rec-temp15 .brec-heading {
+    padding: 15px clamp(8px, 4%, 25px);
+}
+
+.b-rec-temp15 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(34px, 7vw, 58px);
+    line-height: .98;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp15 .brec-subtitle {
+    margin-top: 15px;
+    font-family: var(--title3, Georgia);
+    font-style: italic;
+    padding-left: 12px;
+    border-left: 3px solid var(--brec-line);
+}
+
+.b-rec-temp15 .brec-details {
+    margin-top: 20px;
+}
+
+.b-rec-temp15 .brec-details .mi {
+    color: var(--brec-accent);
+    margin-right: 5px;
+    font-size: 17px;
+}
+
+.b-rec-temp15 .brec-divider {
+    display: grid;
+    grid-template-columns: 1fr 45px 60px 45px 1fr;
+    gap: 5px;
+    align-items: center;
+    margin: 0 10px 25px;
+}
+
+.b-rec-temp15 .brec-divider::before,
+.b-rec-temp15 .brec-divider::after {
+    content: "";
+    height: 1px;
+    background: var(--brec-gradient);
+}
+
+.b-rec-temp15 .brec-divider .mi {
+    display: grid;
+    place-items: center;
+    height: 45px;
+    background: var(--brec-wash);
+    color: var(--brec-accent);
+    font-size: 25px;
+    clip-path: polygon(15% 0, 100% 0, 85% 100%, 0 100%);
+}
+
+.b-rec-temp15 .brec-divider .mi:nth-child(2) {
+    height: 55px;
+    font-size: 32px;
+}
+
+.b-rec-temp15 .brec-body {
+    position: relative;
+    padding: 20px clamp(10px, 5%, 30px);
+    border-left: 1px solid var(--brec-line);
+    border-right: 1px solid var(--brec-line);
+}
+
+.b-rec-temp15 .brec-body::before,
+.b-rec-temp15 .brec-body::after {
+    content: "";
+    position: absolute;
+    width: 45%;
+    height: 3px;
+    background: var(--brec-gradient);
+    transform: skewX(-35deg);
+    pointer-events: none;
+}
+
+.b-rec-temp15 .brec-body::before {
+    top: 0;
+    left: 0;
+}
+
+.b-rec-temp15 .brec-body::after {
+    bottom: 0;
+    right: 0;
+}
+
+.b-rec-temp15 .brec-body :is(b, strong) {
+    background-image: linear-gradient(115deg, rgb(var(--ug4)), rgb(var(--ug1)), rgb(var(--ug3)));
+    font-weight: 900;
+    letter-spacing: .2px;
+}
+
+.b-rec-temp15 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(115deg, rgba(var(--ug1), .25), rgba(var(--ug4), .08));
+    border-left: 2px solid var(--brec-line);
+    padding: 2px 6px;
+}
+
+.b-rec-temp15 .brec-body u {
+    text-decoration-style: dashed;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
+.b-rec-temp15 .brec-body :is(s, del, strike) {
+    text-decoration-style: double;
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp15 .brec-body a {
+    border-bottom: 2px solid var(--brec-accent);
+    background: rgba(var(--ug2), .06);
+    padding: 0 3px;
+}
+
+.b-rec-temp15 .brec-body a:hover {
+    background: var(--brec-wash);
+}
+
+.b-rec-temp15 .brec-footer {
+    margin-top: 25px;
+    padding: 15px;
+    background: linear-gradient(115deg, rgba(var(--ug1), .12), transparent 80%);
+}
+
+.b-rec-temp15 .brec-tags a {
+    padding: 7px 20px;
+    background: var(--brec-wash);
+    border-left: 3px solid var(--brec-accent);
+    clip-path: polygon(0 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+    font-size: .8em;
+    font-weight: 600;
+    letter-spacing: .5px;
+}
+
+.b-rec-temp15 .brec-tags a:hover {
+    background: rgba(var(--ug2), .25);
+    transform: translateX(3px);
+}
+
+.b-rec-temp15 .brec-notes {
+    margin-top: 10px;
+}
+
+
+/* =========================================================
+   COLLECTION 11â€“15 â€” ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    :is(.b-rec-temp11, .b-rec-temp12, .b-rec-temp13, .b-rec-temp14, .b-rec-temp15),
+    :is(.b-rec-temp11, .b-rec-temp12, .b-rec-temp13, .b-rec-temp14, .b-rec-temp15) *,
+    :is(.b-rec-temp11, .b-rec-temp12, .b-rec-temp13, .b-rec-temp14, .b-rec-temp15) *::before,
+    :is(.b-rec-temp11, .b-rec-temp12, .b-rec-temp13, .b-rec-temp14, .b-rec-temp15) *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+@media (forced-colors: active) {
+    :is(.b-rec-temp11, .b-rec-temp12, .b-rec-temp13, .b-rec-temp14, .b-rec-temp15) .brec-title {
+        background: none;
+        color: inherit;
+    }
+}
+
+
+/* =========================================================
+   BLIGHTED RECKONING POSTING COLLECTION
+   VOID & ELDRITCH â€” TEMPLATES 16â€“20
+   ========================================================= */
+
+
+/* =========================================================
+   16 â€” THE GREAT DEEP
+   ========================================================= */
+
+.b-rec-temp16 {
+    --brec-x: 50%;
+    --brec-y: 15%;
+    max-width: 580px;
+    padding: 25px clamp(20px, 6%, 38px);
+    border: 1px solid var(--brec-line);
+    border-radius: 150px 150px 8px 8px / 80px 80px 8px 8px;
+    background: var(--brec-surface);
+    isolation: isolate;
+}
+
+.b-rec-temp16::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(300px circle at var(--brec-x) var(--brec-y), rgba(var(--ug2), .19), rgba(var(--ug4), .07) 45%, transparent 80%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+.b-rec-temp16 .brec-header {
+    text-align: center;
+    padding-bottom: 25px;
+}
+
+.b-rec-temp16 .brec-effects {
+    position: relative;
+    width: min(100%, 350px);
+    height: 230px;
+    margin: 0 auto 15px;
+    isolation: isolate;
+}
+
+.b-rec-temp16 .brec-effects::before {
+    content: "";
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 1px solid var(--brec-line);
+    border-radius: 50%;
+    box-shadow: 0 0 35px rgba(var(--ug2), .15), inset 0 0 45px rgba(var(--ug4), .12);
+}
+
+.b-rec-temp16 .brec-effects::after {
+    content: "";
+    position: absolute;
+    width: 215px;
+    height: 215px;
+    top: 8px;
+    left: 50%;
+    border: 1px dashed var(--brec-line);
+    border-radius: 50%;
+    animation: brec16-abyss-orbit 80s linear infinite;
+}
+
+.b-rec-temp16 .brec-effects .mi {
+    position: absolute;
+    display: block;
+    line-height: 1;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp16 .brec-effects .mi:nth-child(1) {
+    top: 20px;
+    left: 50%;
+    font-size: 185px;
+    transform: translateX(-50%);
+    opacity: .12;
+    z-index: -1;
+}
+
+.b-rec-temp16 .brec-effects .mi:nth-child(2) {
+    top: 60px;
+    left: 50%;
+    font-size: 105px;
+    transform: translateX(-50%);
+    animation: brec16-abyss-pulse 7s ease-in-out infinite;
+}
+
+.b-rec-temp16 .brec-effects .mi:nth-child(3) {
+    top: 85px;
+    left: 0;
+    font-size: 48px;
+    transform: rotate(-35deg);
+    opacity: .7;
+}
+
+.b-rec-temp16 .brec-effects .mi:nth-child(4) {
+    top: 85px;
+    right: 0;
+    font-size: 48px;
+    transform: rotate(35deg) scaleX(-1);
+    opacity: .7;
+}
+
+.b-rec-temp16 .brec-effects .mi:nth-child(5) {
+    top: 0;
+    left: 50%;
+    font-size: 28px;
+    transform: translateX(-50%);
+}
+
+.b-rec-temp16 .brec-effects .mi:nth-child(6) {
+    bottom: 0;
+    left: 50%;
+    font-size: 28px;
+    transform: translateX(-50%) rotate(180deg);
+}
+
+.b-rec-temp16 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(36px, 7vw, 62px);
+    line-height: 1;
+    letter-spacing: -1px;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp16 .brec-subtitle {
+    max-width: 90%;
+    margin: 15px auto 0;
+    font-style: italic;
+    letter-spacing: .5px;
+}
+
+.b-rec-temp16 .brec-details {
+    justify-content: center;
+    margin-top: 20px;
+    padding: 12px 0;
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp16 .brec-details .mi {
+    font-size: 17px;
+    margin-right: 5px;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp16 .brec-body {
+    padding: 5px 0 20px;
+}
+
+.b-rec-temp16 .brec-body :is(b, strong) {
+    background-image: linear-gradient(90deg, rgb(var(--ug4)), rgb(var(--ug2)), rgb(var(--ug1)), rgb(var(--ug3)));
+    font-weight: 800;
+    filter: drop-shadow(0 0 5px rgba(var(--ug2), .15));
+}
+
+.b-rec-temp16 .brec-body :is(i, em):not(.mi) {
+    background: radial-gradient(ellipse, rgba(var(--ug2), .23), rgba(var(--ug4), .08));
+    padding: 2px 6px;
+    border-radius: 10px 0;
+}
+
+.b-rec-temp16 .brec-body u {
+    text-decoration-style: wavy;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+}
+
+.b-rec-temp16 .brec-body :is(s, del, strike) {
+    text-decoration-style: double;
+    text-decoration-thickness: 1px;
+    text-decoration-color: rgb(var(--ug4));
+}
+
+.b-rec-temp16 .brec-body a {
+    border-bottom: 1px dashed var(--brec-accent);
+    text-shadow: 0 0 8px rgba(var(--ug2), .3);
+}
+
+.b-rec-temp16 .brec-body a:hover {
+    background: var(--brec-wash);
+}
+
+.b-rec-temp16 .brec-footer {
+    padding-top: 20px;
+    text-align: center;
+}
+
+.b-rec-temp16 .brec-divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    color: var(--brec-accent);
+    font-size: 23px;
+}
+
+.b-rec-temp16 .brec-divider::before,
+.b-rec-temp16 .brec-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--brec-gradient);
+}
+
+.b-rec-temp16 .brec-divider .mi:nth-child(2) {
+    font-size: 35px;
+}
+
+.b-rec-temp16 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp16 .brec-tags a {
+    padding: 6px 20px;
+    border: 1px solid var(--brec-line);
+    border-radius: 50px;
+    background: radial-gradient(ellipse, rgba(var(--ug2), .2), transparent);
+    font-family: var(--title3, Georgia);
+    font-size: .85em;
+    letter-spacing: 1px;
+}
+
+.b-rec-temp16 .brec-tags a:hover {
+    box-shadow: 0 0 25px rgba(var(--ug2), .3);
+}
+
+.b-rec-temp16 .brec-notes {
+    margin-top: 12px;
+    font-style: italic;
+}
+
+@keyframes brec16-abyss-orbit {
+    from { transform: translateX(-50%) rotate(0deg); }
+    to { transform: translateX(-50%) rotate(360deg); }
+}
+
+@keyframes brec16-abyss-pulse {
+    0%, 100% { filter: drop-shadow(0 0 5px rgba(var(--ug2), .2)); opacity: .7; }
+    50% { filter: drop-shadow(0 0 30px rgba(var(--ug2), .65)); opacity: 1; }
+}
+
+
+/* =========================================================
+   17 â€” THE RIFT
+   ========================================================= */
+
+.b-rec-temp17 {
+    max-width: 620px;
+    background: var(--brec-surface);
+    border-left: 1px solid var(--brec-line);
+    border-right: 1px solid var(--brec-line);
+}
+
+.b-rec-temp17 .brec-header {
+    isolation: isolate;
+}
+
+.b-rec-temp17 .brec-fracture {
+    position: relative;
+    height: clamp(190px, 38vw, 300px);
+    overflow: hidden;
+    background: var(--brec-gradient);
+}
+
+.b-rec-temp17 .brec-image {
+    position: absolute;
+    inset: 0;
+    filter: grayscale(1);
+}
+
+.b-rec-temp17 .brec-image:nth-child(1) {
+    clip-path: polygon(0 0, 62% 0, 48% 22%, 57% 42%, 39% 65%, 45% 82%, 29% 100%, 0 100%);
+    transform: translateX(-4px);
+}
+
+.b-rec-temp17 .brec-image:nth-child(2) {
+    clip-path: polygon(64% 0, 100% 0, 100% 100%, 31% 100%, 47% 82%, 41% 65%, 59% 42%, 50% 22%);
+    transform: translateX(4px);
+}
+
+.b-rec-temp17 .brec-crack {
+    position: absolute;
+    inset: 0;
+    background: var(--brec-gradient);
+    clip-path: polygon(62% 0, 65% 0, 51% 22%, 60% 42%, 42% 65%, 48% 82%, 32% 100%, 28% 100%, 44% 82%, 38% 65%, 56% 42%, 47% 22%);
+    animation: brec17-rift-light 5s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.b-rec-temp17 .brec-emblem {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    pointer-events: none;
+}
+
+.b-rec-temp17 .brec-emblem .mi {
+    font-size: clamp(70px, 14vw, 110px);
+    color: #fff;
+    filter: drop-shadow(0 0 8px #000) drop-shadow(0 0 18px rgb(var(--ug2)));
+    animation: brec17-rift-emblem 6s ease-in-out infinite;
+}
+
+.b-rec-temp17 .brec-heading {
+    position: relative;
+    padding: 25px clamp(20px, 7%, 42px);
+    background: linear-gradient(115deg, rgba(var(--ug1), .18), transparent 80%);
+}
+
+.b-rec-temp17 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(38px, 7vw, 65px);
+    line-height: .95;
+    text-transform: uppercase;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp17 .brec-subtitle {
+    margin-top: 15px;
+    font-style: italic;
+    padding-left: 15px;
+    border-left: 3px solid var(--brec-accent);
+}
+
+.b-rec-temp17 .brec-details {
+    margin-top: 20px;
+}
+
+.b-rec-temp17 .brec-details .mi {
+    color: var(--brec-accent);
+    font-size: 18px;
+    margin-right: 6px;
+}
+
+.b-rec-temp17 .brec-divider {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 20px;
+    background: var(--brec-wash);
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+    color: var(--brec-accent);
+    font-size: 25px;
+}
+
+.b-rec-temp17 .brec-divider .mi:nth-child(2),
+.b-rec-temp17 .brec-divider .mi:nth-child(4) {
+    font-size: 16px;
+    opacity: .6;
+}
+
+.b-rec-temp17 .brec-divider .mi:nth-child(3) {
+    font-size: 40px;
+}
+
+.b-rec-temp17 .brec-body {
+    padding: 30px clamp(20px, 7%, 42px);
+}
+
+.b-rec-temp17 .brec-body :is(b, strong) {
+    background-image: linear-gradient(115deg, rgb(var(--ug1)) 0%, rgb(var(--ug3)) 45%, rgb(var(--ug4)) 46%, rgb(var(--ug2)) 100%);
+    font-weight: 900;
+}
+
+.b-rec-temp17 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(115deg, rgba(var(--ug3), .25), rgba(var(--ug1), .08));
+    border-left: 2px solid var(--brec-accent);
+    padding: 2px 6px;
+}
+
+.b-rec-temp17 .brec-body u {
+    text-decoration-style: dashed;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+}
+
+.b-rec-temp17 .brec-body :is(s, del, strike) {
+    text-decoration-style: wavy;
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp17 .brec-body a {
+    border-bottom: 2px solid var(--brec-line);
+    padding: 0 3px;
+}
+
+.b-rec-temp17 .brec-body a:hover {
+    background: var(--brec-wash);
+}
+
+.b-rec-temp17 .brec-footer {
+    padding: 20px clamp(20px, 7%, 42px);
+    border-top: 3px solid var(--brec-line);
+    background: linear-gradient(115deg, transparent 30%, rgba(var(--ug4), .13));
+}
+
+.b-rec-temp17 .brec-tags {
+    justify-content: flex-end;
+}
+
+.b-rec-temp17 .brec-tags a {
+    padding: 6px 20px;
+    background: var(--brec-wash);
+    border-right: 3px solid var(--brec-accent);
+    clip-path: polygon(10px 0, 100% 0, 100% 100%, 0 100%);
+    font-weight: 700;
+    font-size: .8em;
+    letter-spacing: .5px;
+}
+
+.b-rec-temp17 .brec-tags a:hover {
+    transform: translateX(-4px);
+    background: rgba(var(--ug2), .25);
+}
+
+.b-rec-temp17 .brec-notes {
+    margin-top: 12px;
+    text-align: right;
+}
+
+@keyframes brec17-rift-light {
+    0%, 100% { filter: brightness(.8); opacity: .7; }
+    50% { filter: brightness(1.6); opacity: 1; }
+}
+
+@keyframes brec17-rift-emblem {
+    0%, 100% { transform: scale(.96) rotate(-3deg); }
+    50% { transform: scale(1.05) rotate(3deg); }
+}
+
+
+/* =========================================================
+   18 â€” THE HOLLOW EYE
+   ========================================================= */
+
+.b-rec-temp18 {
+    max-width: 540px;
+    padding: 25px clamp(18px, 6%, 35px);
+    background: radial-gradient(ellipse at 50% 80px, rgba(var(--ug2), .12), transparent 320px);
+}
+
+.b-rec-temp18 .brec-header {
+    text-align: center;
+}
+
+.b-rec-temp18 .brec-eye {
+    position: relative;
+    width: min(85%, 270px);
+    aspect-ratio: 1.65 / 1;
+    margin: 20px auto 40px;
+    display: grid;
+    place-items: center;
+    isolation: isolate;
+}
+
+.b-rec-temp18 .brec-eye::before {
+    content: "";
+    position: absolute;
+    width: 75%;
+    aspect-ratio: 1;
+    border: 1px solid var(--brec-accent);
+    border-radius: 75% 0 75% 0;
+    transform: rotate(45deg);
+    background: var(--brec-wash);
+    box-shadow: 0 0 25px rgba(var(--ug2), .12);
+    z-index: -1;
+}
+
+.b-rec-temp18 .brec-eye::after {
+    content: "";
+    position: absolute;
+    width: 52%;
+    aspect-ratio: 1;
+    border: 1px dashed var(--brec-line);
+    border-radius: 50%;
+    animation: brec18-eye-orbit 45s linear infinite;
+    pointer-events: none;
+}
+
+.b-rec-temp18 .brec-icon {
+    width: 40%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 3px double var(--brec-line);
+    background: radial-gradient(ellipse, rgba(var(--ug2), .2), transparent);
+    color: var(--brec-accent);
+    font-size: clamp(45px, 10vw, 75px);
+    animation: brec18-eye-glow 6s ease-in-out infinite;
+}
+
+.b-rec-temp18 .brec-eye > .mi {
+    position: absolute;
+    color: var(--brec-accent);
+    font-size: 26px;
+}
+
+.b-rec-temp18 .brec-eye > .mi:nth-of-type(1) {
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.b-rec-temp18 .brec-eye > .mi:nth-of-type(2) {
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%) rotate(180deg);
+}
+
+.b-rec-temp18 .brec-eye > .mi:nth-of-type(3) {
+    left: -15px;
+    top: 50%;
+    transform: translateY(-50%) rotate(-90deg);
+}
+
+.b-rec-temp18 .brec-eye > .mi:nth-of-type(4) {
+    right: -15px;
+    top: 50%;
+    transform: translateY(-50%) rotate(90deg);
+}
+
+.b-rec-temp18 .brec-title {
+    font-family: var(--title3, Georgia);
+    font-size: clamp(32px, 6vw, 50px);
+    font-weight: normal;
+    line-height: 1.1;
+    letter-spacing: 2px;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp18 .brec-subtitle {
+    max-width: 90%;
+    margin: 15px auto 25px;
+    font-size: .8em;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.b-rec-temp18 .brec-details {
+    justify-content: center;
+    margin-bottom: 20px;
+    padding: 12px 0;
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp18 .brec-frame {
+    position: relative;
+    display: grid;
+    grid-template-columns: 20px minmax(0, 1fr) 20px;
+    gap: 12px;
+}
+
+.b-rec-temp18 .brec-rail {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--brec-accent);
+    font-size: 17px;
+    gap: 15px;
+}
+
+.b-rec-temp18 .brec-rail::before {
+    content: "";
+    width: 1px;
+    flex: 1;
+    background: linear-gradient(to bottom, transparent, var(--brec-line));
+}
+
+.b-rec-temp18 .brec-rail::after {
+    content: "";
+    width: 1px;
+    flex: 1;
+    background: linear-gradient(to bottom, var(--brec-line), transparent);
+}
+
+.b-rec-temp18 .brec-body {
+    padding: 10px 0;
+}
+
+.b-rec-temp18 .brec-body :is(b, strong) {
+    background-image: linear-gradient(90deg, rgb(var(--ug4)), rgb(var(--ug1)), rgb(var(--ug4)));
+    font-weight: 800;
+    letter-spacing: .3px;
+}
+
+.b-rec-temp18 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(90deg, rgba(var(--ug1), .06), rgba(var(--ug2), .25), rgba(var(--ug1), .06));
+    border-radius: 50% 0;
+    padding: 2px 6px;
+}
+
+.b-rec-temp18 .brec-body u {
+    text-decoration: none;
+    border-bottom: 1px dotted var(--brec-accent);
+    padding-bottom: 3px;
+}
+
+.b-rec-temp18 .brec-body :is(s, del, strike) {
+    text-decoration-style: dotted;
+    text-decoration-thickness: 2px;
+}
+
+.b-rec-temp18 .brec-body a {
+    border-bottom: 3px double var(--brec-line);
+    font-weight: 600;
+}
+
+.b-rec-temp18 .brec-body a:hover {
+    text-shadow: 0 0 10px rgba(var(--ug2), .35);
+}
+
+.b-rec-temp18 .brec-footer {
+    padding-top: 25px;
+    text-align: center;
+}
+
+.b-rec-temp18 .brec-divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    color: var(--brec-accent);
+    margin-bottom: 18px;
+}
+
+.b-rec-temp18 .brec-divider .mi {
+    font-size: 22px;
+}
+
+.b-rec-temp18 .brec-divider .mi:nth-child(2) {
+    font-size: 38px;
+}
+
+.b-rec-temp18 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp18 .brec-tags a {
+    padding: 6px 22px;
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+    background: radial-gradient(ellipse, rgba(var(--ug2), .2), transparent);
+    font-size: .8em;
+    letter-spacing: 1px;
+}
+
+.b-rec-temp18 .brec-tags a:hover {
+    box-shadow: 0 0 20px rgba(var(--ug2), .18);
+}
+
+.b-rec-temp18 .brec-notes {
+    margin-top: 12px;
+}
+
+@keyframes brec18-eye-orbit {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes brec18-eye-glow {
+    0%, 100% { box-shadow: 0 0 8px rgba(var(--ug2), .1); }
+    50% { box-shadow: 0 0 25px rgba(var(--ug2), .35), inset 0 0 20px rgba(var(--ug4), .15); }
+}
+
+
+/* =========================================================
+   19 â€” BEYOND THE THRESHOLD
+   ========================================================= */
+
+.b-rec-temp19 {
+    max-width: 600px;
+    padding: 25px clamp(15px, 5%, 30px);
+    background: linear-gradient(180deg, rgba(var(--ug1), .08), transparent 450px);
+}
+
+.b-rec-temp19 .brec-header {
+    text-align: center;
+}
+
+.b-rec-temp19 .brec-portal {
+    position: relative;
+    width: min(78%, 260px);
+    aspect-ratio: 1;
+    margin: 15px auto 40px;
+    isolation: isolate;
+}
+
+.b-rec-temp19 .brec-image {
+    position: absolute;
+    inset: 15px;
+    border-radius: 50%;
+    filter: grayscale(1);
+    mask-image: radial-gradient(circle, #000 45%, transparent 95%);
+    -webkit-mask-image: radial-gradient(circle, #000 45%, transparent 95%);
+    transition: filter .6s;
+}
+
+.b-rec-temp19 .brec-portal:hover .brec-image {
+    filter: grayscale(0);
+}
+
+.b-rec-temp19 .brec-portal::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 2px solid var(--brec-line);
+    border-radius: 50%;
+    box-shadow: 0 0 30px rgba(var(--ug2), .25), inset 0 0 35px rgba(var(--ug4), .2);
+    animation: brec19-portal-glow 7s ease-in-out infinite;
+}
+
+.b-rec-temp19 .brec-portal::after {
+    content: "";
+    position: absolute;
+    inset: -10px;
+    border: 1px dashed var(--brec-accent);
+    border-radius: 50%;
+    animation: brec19-portal-orbit 70s linear infinite;
+    pointer-events: none;
+}
+
+.b-rec-temp19 .brec-orbit {
+    position: absolute;
+    inset: -20px;
+    border-radius: 50%;
+    animation: brec19-portal-orbit 55s linear infinite;
+    pointer-events: none;
+}
+
+.b-rec-temp19 .brec-orbit .mi {
+    position: absolute;
+    color: var(--brec-accent);
+    font-size: 32px;
+    filter: drop-shadow(0 0 7px rgba(var(--ug2), .4));
+}
+
+.b-rec-temp19 .brec-orbit .mi:nth-child(1) {
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.b-rec-temp19 .brec-orbit .mi:nth-child(2) {
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%) rotate(90deg);
+}
+
+.b-rec-temp19 .brec-orbit .mi:nth-child(3) {
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%) rotate(180deg);
+}
+
+.b-rec-temp19 .brec-orbit .mi:nth-child(4) {
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%) rotate(-90deg);
+}
+
+.b-rec-temp19 .brec-portal .brec-icon {
+    position: absolute;
+    inset: 0;
+    font-size: clamp(45px, 10vw, 75px);
+    color: #fff;
+    filter: drop-shadow(0 0 5px #000) drop-shadow(0 0 15px rgb(var(--ug2)));
+    pointer-events: none;
+}
+
+.b-rec-temp19 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(35px, 7vw, 60px);
+    line-height: 1;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.b-rec-temp19 .brec-subtitle {
+    margin: 15px auto 25px;
+    max-width: 85%;
+    font-style: italic;
+    letter-spacing: .5px;
+}
+
+.b-rec-temp19 .brec-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    color: var(--brec-accent);
+    font-size: 25px;
+}
+
+.b-rec-temp19 .brec-divider::before,
+.b-rec-temp19 .brec-divider::after {
+    content: "";
+    height: 5px;
+    flex: 1;
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp19 .brec-frame {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 45px;
+    gap: 15px;
+}
+
+.b-rec-temp19 .brec-body {
+    padding: 5px 10px;
+}
+
+.b-rec-temp19 .brec-rail {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-left: 1px solid var(--brec-line);
+    background: linear-gradient(to bottom, rgba(var(--ug2), .1), transparent);
+    color: var(--brec-accent);
+    font-size: 24px;
+}
+
+.b-rec-temp19 .brec-rail .mi:nth-child(even) {
+    font-size: 16px;
+    opacity: .6;
+}
+
+.b-rec-temp19 .brec-rail::after {
+    content: "";
+    width: 1px;
+    flex: 1;
+    background: linear-gradient(to bottom, var(--brec-line), transparent);
+}
+
+.b-rec-temp19 .brec-body :is(b, strong) {
+    background-image: linear-gradient(135deg, rgb(var(--ug1)), rgb(var(--ug3)), rgb(var(--ug4)));
+    font-family: var(--title3, Georgia);
+    font-size: 1.07em;
+}
+
+.b-rec-temp19 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(135deg, rgba(var(--ug4), .22), rgba(var(--ug1), .08));
+    padding: 2px 6px;
+    border-radius: 20px 0 20px 0;
+}
+
+.b-rec-temp19 .brec-body u {
+    text-decoration-style: double;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+
+.b-rec-temp19 .brec-body :is(s, del, strike) {
+    text-decoration-color: rgb(var(--ug3));
+    text-decoration-thickness: 2px;
+}
+
+.b-rec-temp19 .brec-body a {
+    border-bottom: 1px solid var(--brec-accent);
+    background: rgba(var(--ug1), .06);
+    padding: 1px 3px;
+}
+
+.b-rec-temp19 .brec-body a:hover {
+    background: var(--brec-wash);
+    box-shadow: 0 0 12px rgba(var(--ug2), .2);
+}
+
+.b-rec-temp19 .brec-footer {
+    margin-top: 25px;
+    padding: 20px 10px 0;
+    border-top: 1px solid var(--brec-line);
+}
+
+.b-rec-temp19 .brec-details {
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.b-rec-temp19 .brec-details .mi {
+    color: var(--brec-accent);
+    font-size: 17px;
+    margin-right: 5px;
+}
+
+.b-rec-temp19 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp19 .brec-tags a {
+    padding: 6px 20px;
+    border: 3px double var(--brec-line);
+    border-radius: 30px;
+    background: var(--brec-wash);
+    font-family: var(--title3, Georgia);
+    font-size: .85em;
+}
+
+.b-rec-temp19 .brec-tags a:hover {
+    box-shadow: 0 0 25px rgba(var(--ug2), .25);
+}
+
+.b-rec-temp19 .brec-notes {
+    margin-top: 12px;
+    text-align: center;
+    font-style: italic;
+}
+
+@keyframes brec19-portal-orbit {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes brec19-portal-glow {
+    0%, 100% { box-shadow: 0 0 15px rgba(var(--ug2), .12), inset 0 0 20px rgba(var(--ug4), .12); }
+    50% { box-shadow: 0 0 35px rgba(var(--ug2), .35), inset 0 0 45px rgba(var(--ug4), .25); }
+}
+
+
+/* =========================================================
+   20 â€” THE UNMAKING
+   ========================================================= */
+
+.b-rec-temp20 {
+    max-width: 590px;
+    padding: 0 15px 20px;
+}
+
+.b-rec-temp20 .brec-header {
+    position: relative;
+    padding: 35px 20px 25px;
+    isolation: isolate;
+}
+
+.b-rec-temp20 .brec-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--brec-wash);
+    clip-path: polygon(0 0, 100% 8%, 95% 85%, 30% 100%, 5% 87%);
+    z-index: -1;
+}
+
+.b-rec-temp20 .brec-effects {
+    position: relative;
+    height: 165px;
+    margin-bottom: 15px;
+    isolation: isolate;
+}
+
+.b-rec-temp20 .brec-effects .mi {
+    position: absolute;
+    line-height: 1;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp20 .brec-effects .mi:nth-child(1) {
+    font-size: 145px;
+    top: 5px;
+    left: 20px;
+    opacity: .15;
+    transform: rotate(-15deg);
+}
+
+.b-rec-temp20 .brec-effects .mi:nth-child(2) {
+    font-size: 100px;
+    top: 25px;
+    left: 45px;
+    animation: brec20-unmaking 9s ease-in-out infinite;
+}
+
+.b-rec-temp20 .brec-effects .mi:nth-child(3) {
+    font-size: 65px;
+    top: 5px;
+    left: 155px;
+    opacity: .6;
+    transform: rotate(25deg);
+}
+
+.b-rec-temp20 .brec-effects .mi:nth-child(4) {
+    font-size: 38px;
+    top: 95px;
+    left: 175px;
+    transform: rotate(-25deg);
+}
+
+.b-rec-temp20 .brec-effects .mi:nth-child(5) {
+    font-size: 24px;
+    top: 30px;
+    right: 10%;
+    opacity: .6;
+    transform: rotate(45deg);
+}
+
+.b-rec-temp20 .brec-effects::before,
+.b-rec-temp20 .brec-effects::after {
+    content: "";
+    position: absolute;
+    width: 70%;
+    height: 1px;
+    background: var(--brec-gradient);
+    transform-origin: left center;
+    opacity: .45;
+    z-index: -1;
+}
+
+.b-rec-temp20 .brec-effects::before {
+    left: 0;
+    top: 30%;
+    transform: rotate(15deg);
+}
+
+.b-rec-temp20 .brec-effects::after {
+    left: 10%;
+    bottom: 20%;
+    transform: rotate(-12deg);
+}
+
+.b-rec-temp20 .brec-title {
+    position: relative;
+    font-family: var(--title1, Georgia);
+    font-size: clamp(38px, 8vw, 65px);
+    font-weight: 800;
+    line-height: .95;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    filter: drop-shadow(3px 3px 0 rgba(var(--ug4), .15));
+}
+
+.b-rec-temp20 .brec-subtitle {
+    margin: 18px 0 20px;
+    padding-left: 15px;
+    border-left: 2px solid var(--brec-accent);
+    font-family: var(--title3, Georgia);
+    font-style: italic;
+}
+
+.b-rec-temp20 .brec-details {
+    gap: 10px;
+}
+
+.b-rec-temp20 .brec-location,
+.b-rec-temp20 .brec-date {
+    padding: 5px 12px;
+    background: var(--brec-wash);
+    border-left: 2px solid var(--brec-line);
+    letter-spacing: 1px;
+}
+
+.b-rec-temp20 .brec-details .mi {
+    font-size: 16px;
+    margin-right: 5px;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp20 .brec-divider {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: center;
+    gap: 5px;
+    margin: 20px 0 25px;
+}
+
+.b-rec-temp20 .brec-divider .mi {
+    display: grid;
+    place-items: center;
+    height: 55px;
+    color: var(--brec-accent);
+    background: var(--brec-wash);
+    font-size: 30px;
+    clip-path: polygon(10% 0, 100% 10%, 90% 100%, 0 90%);
+    transition: transform .4s, background .4s;
+}
+
+.b-rec-temp20 .brec-divider .mi:nth-child(even) {
+    height: 40px;
+    font-size: 22px;
+    transform: translateY(6px);
+}
+
+.b-rec-temp20 .brec-divider .mi:nth-child(3) {
+    height: 70px;
+    font-size: 40px;
+}
+
+.b-rec-temp20 .brec-divider .mi:hover {
+    transform: translateY(-5px);
+    background: rgba(var(--ug2), .2);
+}
+
+.b-rec-temp20 .brec-body {
+    position: relative;
+    padding: 25px clamp(15px, 5%, 30px);
+    border-left: 1px solid var(--brec-line);
+    background: linear-gradient(90deg, rgba(var(--ug1), .05), transparent 50%);
+}
+
+.b-rec-temp20 .brec-body::before,
+.b-rec-temp20 .brec-body::after {
+    content: "";
+    position: absolute;
+    height: 2px;
+    background: var(--brec-gradient);
+    pointer-events: none;
+}
+
+.b-rec-temp20 .brec-body::before {
+    top: 0;
+    left: 0;
+    width: 65%;
+    clip-path: polygon(0 0, 100% 0, 90% 100%, 0 100%);
+}
+
+.b-rec-temp20 .brec-body::after {
+    bottom: 0;
+    left: 0;
+    width: 30%;
+}
+
+.b-rec-temp20 .brec-body :is(b, strong) {
+    background-image: linear-gradient(120deg, rgb(var(--ug4)), rgb(var(--ug1)) 45%, rgb(var(--ug3)) 46%, rgb(var(--ug2)));
+    font-weight: 900;
+    letter-spacing: .5px;
+}
+
+.b-rec-temp20 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(120deg, rgba(var(--ug3), .25), rgba(var(--ug1), .08));
+    padding: 2px 6px;
+    border-bottom: 1px dashed var(--brec-accent);
+}
+
+.b-rec-temp20 .brec-body u {
+    text-decoration-style: wavy;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+
+.b-rec-temp20 .brec-body :is(s, del, strike) {
+    text-decoration-style: double;
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp20 .brec-body a {
+    border-bottom: 2px solid var(--brec-accent);
+    font-weight: 700;
+}
+
+.b-rec-temp20 .brec-body a:hover {
+    background: var(--brec-wash);
+}
+
+.b-rec-temp20 .brec-footer {
+    display: grid;
+    grid-template-columns: 65px minmax(0, 1fr);
+    gap: 15px;
+    align-items: center;
+    margin-top: 25px;
+    padding: 15px;
+    background: linear-gradient(115deg, rgba(var(--ug4), .15), transparent);
+}
+
+.b-rec-temp20 .brec-footer .brec-icon {
+    font-size: 48px;
+    color: var(--brec-accent);
+    transform: rotate(-10deg);
+}
+
+.b-rec-temp20 .brec-tags a {
+    padding: 6px 18px;
+    background: var(--brec-wash);
+    border-left: 3px solid var(--brec-accent);
+    clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+    font-size: .8em;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.b-rec-temp20 .brec-tags a:hover {
+    background: rgba(var(--ug2), .25);
+    transform: translateX(3px);
+}
+
+.b-rec-temp20 .brec-notes {
+    margin-top: 10px;
+}
+
+@keyframes brec20-unmaking {
+    0%, 40%, 60%, 100% {
+        transform: translate(0, 0) rotate(-5deg);
+        filter: drop-shadow(0 0 8px rgba(var(--ug2), .2));
+    }
+    45% {
+        transform: translate(4px, -3px) rotate(0deg) skewX(5deg);
+        filter: drop-shadow(-5px 0 0 rgba(var(--ug4), .3));
+    }
+    50% {
+        transform: translate(-3px, 2px) rotate(-8deg);
+        filter: drop-shadow(5px 0 0 rgba(var(--ug1), .3));
+    }
+    55% {
+        transform: translate(2px, 0) rotate(-3deg);
+        filter: drop-shadow(0 0 20px rgba(var(--ug2), .4));
+    }
+}
+
+
+/* =========================================================
+   COLLECTION 16â€“20 â€” RESPONSIVE & ACCESSIBILITY
+   ========================================================= */
+
+@media (max-width: 480px) {
+    .b-rec-temp16 .brec-effects .mi:nth-child(3),
+    .b-rec-temp16 .brec-effects .mi:nth-child(4) {
+        font-size: 30px;
+    }
+
+    .b-rec-temp17 .brec-divider {
+        padding: 8px 12px;
+        gap: 5px;
+        font-size: 18px;
+    }
+
+    .b-rec-temp18 .brec-frame {
+        grid-template-columns: 12px minmax(0, 1fr) 12px;
+        gap: 8px;
+    }
+
+    .b-rec-temp18 .brec-rail {
+        font-size: 12px;
+    }
+
+    .b-rec-temp19 .brec-frame {
+        grid-template-columns: minmax(0, 1fr) 25px;
+        gap: 8px;
+    }
+
+    .b-rec-temp19 .brec-rail {
+        font-size: 18px;
+    }
+
+    .b-rec-temp19 .brec-orbit .mi {
+        font-size: 24px;
+    }
+
+    .b-rec-temp20 .brec-effects .mi:nth-child(3) {
+        left: 125px;
+        font-size: 45px;
+    }
+
+    .b-rec-temp20 .brec-effects .mi:nth-child(4) {
+        left: 145px;
+        font-size: 30px;
+    }
+
+    .b-rec-temp20 .brec-divider .mi {
+        font-size: 22px;
+    }
+
+    .b-rec-temp20 .brec-divider .mi:nth-child(3) {
+        font-size: 30px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    :is(.b-rec-temp16, .b-rec-temp17, .b-rec-temp18, .b-rec-temp19, .b-rec-temp20),
+    :is(.b-rec-temp16, .b-rec-temp17, .b-rec-temp18, .b-rec-temp19, .b-rec-temp20) *,
+    :is(.b-rec-temp16, .b-rec-temp17, .b-rec-temp18, .b-rec-temp19, .b-rec-temp20) *::before,
+    :is(.b-rec-temp16, .b-rec-temp17, .b-rec-temp18, .b-rec-temp19, .b-rec-temp20) *::after,
+    .b-rec-temp16::before {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .b-rec-temp16::before {
+        background: radial-gradient(300px circle at 50% 15%, rgba(var(--ug2), .19), transparent 80%);
+    }
+}
+
+@media (forced-colors: active) {
+    :is(.b-rec-temp16, .b-rec-temp17, .b-rec-temp18, .b-rec-temp19, .b-rec-temp20) .brec-title {
+        background: none;
+        color: inherit;
+        filter: none;
+    }
+}
+
+
+/* =========================================================
+   BLIGHTED RECKONING POSTING COLLECTION
+   NATURE & PRIMAL â€” TEMPLATES 21â€“25
+   ========================================================= */
+
+
+/* =========================================================
+   21 â€” THORNBOUND
+   ========================================================= */
+
+.b-rec-temp21 {
+    position: relative;
+    max-width: 550px;
+    padding: 30px clamp(20px, 7%, 40px);
+    isolation: isolate;
+    background: linear-gradient(165deg, rgba(var(--ug1), .09), transparent 45%, rgba(var(--ug4), .06));
+}
+
+.b-rec-temp21::before,
+.b-rec-temp21::after {
+    content: "";
+    position: absolute;
+    width: 22%;
+    height: 70%;
+    border: 1px solid var(--brec-line);
+    pointer-events: none;
+    z-index: -1;
+}
+
+.b-rec-temp21::before {
+    top: 0;
+    left: 0;
+    border-right: 0;
+    border-bottom: 0;
+    border-radius: 65% 0 0 0;
+}
+
+.b-rec-temp21::after {
+    bottom: 0;
+    right: 0;
+    border-left: 0;
+    border-top: 0;
+    border-radius: 0 0 65% 0;
+}
+
+.b-rec-temp21 .brec-header {
+    position: relative;
+    text-align: center;
+}
+
+.b-rec-temp21 .brec-crown {
+    position: relative;
+    width: min(100%, 310px);
+    height: 135px;
+    margin: 0 auto 20px;
+    isolation: isolate;
+}
+
+.b-rec-temp21 .brec-crown .mi {
+    position: absolute;
+    line-height: 1;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp21 .brec-crown .mi:nth-child(1) {
+    left: 50%;
+    top: 10px;
+    font-size: 105px;
+    transform: translateX(-50%);
+    filter: drop-shadow(0 0 12px rgba(var(--ug2), .25));
+}
+
+.b-rec-temp21 .brec-crown .mi:nth-child(2) {
+    left: 10%;
+    top: 30px;
+    font-size: 65px;
+    transform: rotate(-40deg);
+    opacity: .65;
+}
+
+.b-rec-temp21 .brec-crown .mi:nth-child(3) {
+    right: 10%;
+    top: 30px;
+    font-size: 65px;
+    transform: rotate(40deg) scaleX(-1);
+    opacity: .65;
+}
+
+.b-rec-temp21 .brec-crown .mi:nth-child(4) {
+    left: 0;
+    bottom: 5px;
+    font-size: 28px;
+    transform: rotate(-60deg);
+}
+
+.b-rec-temp21 .brec-crown .mi:nth-child(5) {
+    right: 0;
+    bottom: 5px;
+    font-size: 28px;
+    transform: rotate(60deg);
+}
+
+.b-rec-temp21 .brec-crown .mi:nth-child(6) {
+    left: 50%;
+    bottom: 0;
+    font-size: 23px;
+    transform: translateX(-50%);
+}
+
+.b-rec-temp21 .brec-crown::before,
+.b-rec-temp21 .brec-crown::after {
+    content: "";
+    position: absolute;
+    bottom: 10px;
+    width: 45%;
+    height: 100px;
+    border-bottom: 1px solid var(--brec-accent);
+    border-radius: 0 0 50% 50%;
+    opacity: .4;
+    z-index: -1;
+}
+
+.b-rec-temp21 .brec-crown::before {
+    left: 5%;
+    transform: rotate(25deg);
+}
+
+.b-rec-temp21 .brec-crown::after {
+    right: 5%;
+    transform: rotate(-25deg);
+}
+
+.b-rec-temp21 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(35px, 7vw, 60px);
+    line-height: 1;
+    background: linear-gradient(145deg, rgb(var(--ug1)), rgb(var(--ug3)), rgb(var(--ug4)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    overflow-wrap: anywhere;
+}
+
+.b-rec-temp21 .brec-subtitle {
+    max-width: 90%;
+    margin: 15px auto 25px;
+    font-family: var(--title3, Georgia);
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.b-rec-temp21 .brec-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp21 .brec-divider::before,
+.b-rec-temp21 .brec-divider::after {
+    content: "";
+    flex: 1;
+    height: 8px;
+    border-top: 1px solid var(--brec-line);
+    border-radius: 50%;
+}
+
+.b-rec-temp21 .brec-divider .mi {
+    font-size: 19px;
+}
+
+.b-rec-temp21 .brec-divider .mi:nth-child(2) {
+    font-size: 32px;
+}
+
+.b-rec-temp21 .brec-body {
+    padding: 10px 0 20px;
+    text-align: justify;
+}
+
+.b-rec-temp21 .brec-body :is(b, strong) {
+    background: linear-gradient(110deg, rgb(var(--ug1)), rgb(var(--ug4)), rgb(var(--ug2)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: 800;
+}
+
+.b-rec-temp21 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(110deg, rgba(var(--ug1), .20), rgba(var(--ug4), .06));
+    color: inherit;
+    padding: 2px 6px;
+    border-radius: 12px 0 12px 0;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+
+.b-rec-temp21 .brec-body u {
+    text-decoration-style: wavy;
+    text-decoration-color: var(--brec-accent);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+}
+
+.b-rec-temp21 .brec-body :is(s, del, strike) {
+    text-decoration-color: rgb(var(--ug4));
+    text-decoration-thickness: 2px;
+}
+
+.b-rec-temp21 .brec-body a {
+    color: inherit;
+    font-weight: 700;
+    border-bottom: 1px solid var(--brec-accent);
+    padding: 1px 4px;
+    border-radius: 8px 0;
+    background: var(--brec-wash);
+}
+
+.b-rec-temp21 .brec-body a:hover {
+    box-shadow: 0 0 12px rgba(var(--ug2), .2);
+}
+
+.b-rec-temp21 .brec-footer {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid var(--brec-line);
+    border-radius: 40% 40% 0 0;
+}
+
+.b-rec-temp21 .brec-details {
+    justify-content: center;
+    gap: 12px 20px;
+    margin-bottom: 18px;
+}
+
+.b-rec-temp21 .brec-details .mi {
+    font-size: 18px;
+    margin-right: 5px;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp21 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp21 .brec-tags a {
+    color: inherit;
+    padding: 7px 20px;
+    background: var(--brec-wash);
+    border: 1px solid var(--brec-line);
+    border-radius: 25px 0 25px 0;
+    font-family: var(--title3, Georgia);
+    font-size: .85em;
+}
+
+.b-rec-temp21 .brec-tags a:hover {
+    border-radius: 0 25px 0 25px;
+    background: rgba(var(--ug2), .18);
+}
+
+.b-rec-temp21 .brec-notes {
+    margin-top: 12px;
+    font-style: italic;
+}
+
+
+/* =========================================================
+   22 â€” THE WILD HUNT
+   ========================================================= */
+
+.b-rec-temp22 {
+    position: relative;
+    max-width: 640px;
+    background: var(--brec-surface);
+    isolation: isolate;
+}
+
+.b-rec-temp22 .brec-header {
+    position: relative;
+    padding-bottom: 20px;
+}
+
+.b-rec-temp22 .brec-claws {
+    position: relative;
+    height: clamp(190px, 36vw, 290px);
+    background: linear-gradient(135deg, rgba(var(--ug1), .3), rgba(var(--ug4), .08));
+    overflow: hidden;
+}
+
+.b-rec-temp22 .brec-image {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: grayscale(1);
+    transition: filter .6s, transform .8s;
+}
+
+.b-rec-temp22 .brec-image:nth-child(1) {
+    clip-path: polygon(0 0, 41% 0, 22% 100%, 0 100%);
+}
+
+.b-rec-temp22 .brec-image:nth-child(2) {
+    clip-path: polygon(44% 0, 72% 0, 52% 100%, 25% 100%);
+}
+
+.b-rec-temp22 .brec-image:nth-child(3) {
+    clip-path: polygon(75% 0, 100% 0, 100% 100%, 55% 100%);
+}
+
+.b-rec-temp22 .brec-claws:hover .brec-image {
+    filter: grayscale(0);
+    transform: scale(1.035);
+}
+
+.b-rec-temp22 .brec-beast {
+    position: absolute;
+    right: 20px;
+    bottom: 15px;
+    width: 95px;
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    background: rgba(0, 0, 0, .55);
+    border: 3px double rgba(255, 255, 255, .55);
+    border-radius: 50% 50% 15% 50%;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 25px rgba(var(--ug2), .35);
+}
+
+.b-rec-temp22 .brec-beast .mi {
+    font-size: 60px;
+    filter: drop-shadow(0 0 10px rgb(var(--ug2)));
+}
+
+.b-rec-temp22 .brec-heading {
+    position: relative;
+    padding: 25px clamp(20px, 6%, 40px);
+    background: linear-gradient(100deg, rgba(var(--ug1), .16), transparent 80%);
+}
+
+.b-rec-temp22 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(38px, 8vw, 70px);
+    line-height: .95;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+    background: var(--brec-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    overflow-wrap: anywhere;
+}
+
+.b-rec-temp22 .brec-subtitle {
+    margin-top: 15px;
+    font-style: italic;
+    font-family: var(--title3, Georgia);
+    border-left: 3px solid var(--brec-accent);
+    padding-left: 15px;
+}
+
+.b-rec-temp22 .brec-details {
+    margin-top: 20px;
+    gap: 10px 20px;
+}
+
+.b-rec-temp22 .brec-details .mi {
+    color: var(--brec-accent);
+    margin-right: 6px;
+    font-size: 18px;
+}
+
+.b-rec-temp22 .brec-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 clamp(20px, 6%, 40px);
+    margin-bottom: 25px;
+}
+
+.b-rec-temp22 .brec-divider::before,
+.b-rec-temp22 .brec-divider::after {
+    content: "";
+    flex: 1;
+    height: 3px;
+    background: var(--brec-gradient);
+    clip-path: polygon(0 0, 100% 0, 90% 100%, 10% 100%);
+}
+
+.b-rec-temp22 .brec-divider .mi {
+    display: grid;
+    place-items: center;
+    width: 45px;
+    height: 45px;
+    color: var(--brec-accent);
+    background: var(--brec-wash);
+    font-size: 25px;
+    clip-path: polygon(15% 0, 100% 0, 85% 100%, 0 100%);
+}
+
+.b-rec-temp22 .brec-divider .mi:nth-child(2) {
+    width: 60px;
+    height: 60px;
+    font-size: 38px;
+}
+
+.b-rec-temp22 .brec-body {
+    padding: 0 clamp(20px, 6%, 40px) 30px;
+    text-align: justify;
+}
+
+.b-rec-temp22 .brec-body :is(b, strong) {
+    background: linear-gradient(125deg, rgb(var(--ug4)), rgb(var(--ug1)), rgb(var(--ug2)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: 900;
+    letter-spacing: .4px;
+}
+
+.b-rec-temp22 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(125deg, rgba(var(--ug4), .22), rgba(var(--ug1), .05));
+    color: inherit;
+    border-left: 2px solid var(--brec-line);
+    padding: 2px 6px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+
+.b-rec-temp22 .brec-body u {
+    text-decoration-style: solid;
+    text-decoration-thickness: 2px;
+    text-decoration-color: var(--brec-accent);
+    text-underline-offset: 4px;
+}
+
+.b-rec-temp22 .brec-body :is(s, del, strike) {
+    text-decoration-style: double;
+    text-decoration-color: rgb(var(--ug3));
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp22 .brec-body a {
+    color: inherit;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-bottom: 2px solid var(--brec-accent);
+    background: linear-gradient(125deg, var(--brec-wash), transparent);
+}
+
+.b-rec-temp22 .brec-body a:hover {
+    background: var(--brec-wash);
+}
+
+.b-rec-temp22 .brec-footer {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 65px;
+    align-items: center;
+    gap: 15px;
+    padding: 20px clamp(20px, 6%, 40px);
+    border-top: 3px solid var(--brec-line);
+    background: linear-gradient(110deg, transparent, rgba(var(--ug4), .13));
+}
+
+.b-rec-temp22 .brec-footer .brec-emblem {
+    font-size: 48px;
+    color: var(--brec-accent);
+    text-align: center;
+}
+
+.b-rec-temp22 .brec-tags a {
+    color: inherit;
+    padding: 7px 20px;
+    background: var(--brec-wash);
+    border-left: 3px solid var(--brec-accent);
+    clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 100%, 0 100%);
+    font-weight: 700;
+    font-size: .85em;
+}
+
+.b-rec-temp22 .brec-tags a:hover {
+    background: rgba(var(--ug2), .23);
+    transform: translateX(4px);
+}
+
+.b-rec-temp22 .brec-notes {
+    margin-top: 12px;
+}
+
+
+/* =========================================================
+   23 â€” MOONWOVEN
+   ========================================================= */
+
+.b-rec-temp23 {
+    position: relative;
+    max-width: 540px;
+    padding: 25px clamp(20px, 6%, 35px);
+    background: radial-gradient(ellipse at 50% 150px, rgba(var(--ug2), .13), transparent 400px);
+    isolation: isolate;
+}
+
+.b-rec-temp23 .brec-header {
+    text-align: center;
+}
+
+.b-rec-temp23 .brec-moon {
+    position: relative;
+    width: min(78%, 270px);
+    aspect-ratio: 1;
+    margin: 15px auto 35px;
+    isolation: isolate;
+}
+
+.b-rec-temp23 .brec-image {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: grayscale(1);
+    mask-image: radial-gradient(circle at 72% 33%, transparent 53%, #000 54%);
+    -webkit-mask-image: radial-gradient(circle at 72% 33%, transparent 53%, #000 54%);
+    transition: filter .6s;
+}
+
+.b-rec-temp23 .brec-moon:hover .brec-image {
+    filter: grayscale(0);
+}
+
+.b-rec-temp23 .brec-moon::before {
+    content: "";
+    position: absolute;
+    inset: -7px;
+    border-radius: 50%;
+    border-left: 2px solid var(--brec-accent);
+    border-bottom: 1px solid var(--brec-line);
+    transform: rotate(-15deg);
+    filter: drop-shadow(0 0 10px rgba(var(--ug2), .4));
+}
+
+.b-rec-temp23 .brec-moon::after {
+    content: "";
+    position: absolute;
+    inset: -18px;
+    border: 1px dotted var(--brec-line);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.b-rec-temp23 .brec-stars {
+    position: absolute;
+    inset: 0;
+    color: var(--brec-accent);
+    pointer-events: none;
+}
+
+.b-rec-temp23 .brec-stars .mi {
+    position: absolute;
+    line-height: 1;
+    animation: brec23-starlight 7s ease-in-out infinite;
+}
+
+.b-rec-temp23 .brec-stars .mi:nth-child(1) {
+    font-size: 68px;
+    top: 24%;
+    right: 13%;
+}
+
+.b-rec-temp23 .brec-stars .mi:nth-child(2) {
+    font-size: 30px;
+    top: 5%;
+    right: 4%;
+    animation-delay: -2s;
+}
+
+.b-rec-temp23 .brec-stars .mi:nth-child(3) {
+    font-size: 22px;
+    top: 40%;
+    right: -9%;
+    animation-delay: -4s;
+}
+
+.b-rec-temp23 .brec-stars .mi:nth-child(4) {
+    font-size: 38px;
+    bottom: 5%;
+    right: 0;
+    animation-delay: -3s;
+}
+
+.b-rec-temp23 .brec-stars .mi:nth-child(5) {
+    font-size: 20px;
+    top: -7%;
+    left: 25%;
+    animation-delay: -1s;
+}
+
+.b-rec-temp23 .brec-title {
+    font-family: var(--title3, Georgia);
+    font-size: clamp(32px, 7vw, 56px);
+    font-weight: normal;
+    line-height: 1.1;
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, rgb(var(--ug4)), rgb(var(--ug1)), rgb(var(--ug4)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    overflow-wrap: anywhere;
+}
+
+.b-rec-temp23 .brec-subtitle {
+    max-width: 90%;
+    margin: 15px auto 25px;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.b-rec-temp23 .brec-details {
+    justify-content: center;
+    gap: 10px 20px;
+    margin-bottom: 20px;
+    font-size: .85em;
+}
+
+.b-rec-temp23 .brec-details .mi {
+    color: var(--brec-accent);
+    font-size: 16px;
+    margin-right: 5px;
+}
+
+.b-rec-temp23 .brec-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp23 .brec-divider::before,
+.b-rec-temp23 .brec-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--brec-gradient);
+    opacity: .5;
+}
+
+.b-rec-temp23 .brec-divider .mi {
+    font-size: 17px;
+}
+
+.b-rec-temp23 .brec-divider .mi:nth-child(2),
+.b-rec-temp23 .brec-divider .mi:nth-child(4) {
+    font-size: 23px;
+}
+
+.b-rec-temp23 .brec-divider .mi:nth-child(3) {
+    font-size: 36px;
+}
+
+.b-rec-temp23 .brec-body {
+    padding: 15px 5px;
+    text-align: justify;
+}
+
+.b-rec-temp23 .brec-body :is(b, strong) {
+    background: linear-gradient(90deg, rgb(var(--ug1)), rgb(var(--ug2)), rgb(var(--ug4)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: 700;
+    filter: drop-shadow(0 0 5px rgba(var(--ug2), .15));
+}
+
+.b-rec-temp23 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(90deg, transparent, rgba(var(--ug2), .23), transparent);
+    color: inherit;
+    padding: 2px 7px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+
+.b-rec-temp23 .brec-body u {
+    text-decoration-style: dotted;
+    text-decoration-thickness: 2px;
+    text-decoration-color: var(--brec-accent);
+    text-underline-offset: 5px;
+}
+
+.b-rec-temp23 .brec-body :is(s, del, strike) {
+    text-decoration-color: rgba(var(--ug4), .8);
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp23 .brec-body a {
+    color: inherit;
+    font-weight: 600;
+    padding: 1px 5px;
+    border-bottom: 1px dotted var(--brec-accent);
+    text-shadow: 0 0 8px rgba(var(--ug2), .2);
+}
+
+.b-rec-temp23 .brec-body a:hover {
+    background: var(--brec-wash);
+    border-radius: 10px;
+}
+
+.b-rec-temp23 .brec-footer {
+    position: relative;
+    padding: 25px 0 5px;
+    text-align: center;
+}
+
+.b-rec-temp23 .brec-footer .brec-emblem {
+    font-size: 45px;
+    color: var(--brec-accent);
+    margin-bottom: 15px;
+    animation: brec23-starlight 7s ease-in-out infinite;
+}
+
+.b-rec-temp23 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp23 .brec-tags a {
+    color: inherit;
+    padding: 6px 22px;
+    border: 1px dotted var(--brec-line);
+    border-radius: 50px;
+    background: radial-gradient(ellipse, rgba(var(--ug2), .17), transparent);
+    font-family: var(--title3, Georgia);
+    font-size: .85em;
+    letter-spacing: .5px;
+}
+
+.b-rec-temp23 .brec-tags a:hover {
+    box-shadow: 0 0 20px rgba(var(--ug2), .2);
+}
+
+.b-rec-temp23 .brec-notes {
+    margin-top: 12px;
+    font-style: italic;
+}
+
+@keyframes brec23-starlight {
+    0%, 100% {
+        opacity: .65;
+        filter: drop-shadow(0 0 3px rgba(var(--ug2), .15));
+    }
+
+    50% {
+        opacity: 1;
+        filter: drop-shadow(0 0 15px rgba(var(--ug2), .55));
+    }
+}
+
+
+/* =========================================================
+   24 â€” ROOT & RUIN
+   ========================================================= */
+
+.b-rec-temp24 {
+    position: relative;
+    max-width: 590px;
+    padding: 12px;
+    background: var(--brec-surface);
+    border: 1px solid var(--brec-line);
+    border-radius: 4px 15px 3px 10px;
+}
+
+.b-rec-temp24 .brec-tablet {
+    position: relative;
+    padding: 25px clamp(15px, 5%, 30px);
+    border: 3px double var(--brec-line);
+    background: linear-gradient(145deg, rgba(var(--ug1), .07), transparent 35%, rgba(var(--ug4), .05));
+    isolation: isolate;
+}
+
+.b-rec-temp24 .brec-header {
+    display: grid;
+    grid-template-columns: 95px minmax(0, 1fr);
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 25px;
+    border-bottom: 3px double var(--brec-line);
+}
+
+.b-rec-temp24 .brec-carving {
+    position: relative;
+    display: grid;
+    place-items: center;
+    aspect-ratio: 3 / 4;
+    border: 1px solid var(--brec-line);
+    background: var(--brec-wash);
+    color: var(--brec-accent);
+    border-radius: 45% 45% 5px 5px;
+    box-shadow: inset 0 0 20px rgba(var(--ug2), .1);
+}
+
+.b-rec-temp24 .brec-carving .mi:nth-child(1) {
+    font-size: 65px;
+    opacity: .85;
+}
+
+.b-rec-temp24 .brec-carving .mi:nth-child(2) {
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 16px;
+}
+
+.b-rec-temp24 .brec-carving .mi:nth-child(3) {
+    position: absolute;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 16px;
+}
+
+.b-rec-temp24 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(30px, 6vw, 48px);
+    line-height: 1;
+    text-transform: uppercase;
+    background: linear-gradient(135deg, rgb(var(--ug1)), rgb(var(--ug4)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    overflow-wrap: anywhere;
+}
+
+.b-rec-temp24 .brec-subtitle {
+    margin-top: 12px;
+    font-family: var(--title3, Georgia);
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.b-rec-temp24 .brec-inscription {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px 5px;
+    margin: 15px 0 20px;
+    border-bottom: 1px solid var(--brec-line);
+    background: linear-gradient(90deg, transparent, var(--brec-wash), transparent);
+    color: var(--brec-accent);
+}
+
+.b-rec-temp24 .brec-inscription .mi {
+    font-size: 25px;
+}
+
+.b-rec-temp24 .brec-inscription .mi:nth-child(even) {
+    font-size: 17px;
+    opacity: .65;
+}
+
+.b-rec-temp24 .brec-body {
+    position: relative;
+    text-align: justify;
+    padding: 5px 0 20px;
+}
+
+.b-rec-temp24 .brec-body::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -10px;
+    width: 2px;
+    height: 70px;
+    background: var(--brec-gradient);
+    pointer-events: none;
+}
+
+.b-rec-temp24 .brec-body :is(b, strong) {
+    background: linear-gradient(180deg, rgb(var(--ug1)), rgb(var(--ug3)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: 900;
+}
+
+.b-rec-temp24 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(90deg, rgba(var(--ug1), .18), rgba(var(--ug4), .07));
+    color: inherit;
+    padding: 2px 5px;
+    border-bottom: 1px solid var(--brec-line);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+
+.b-rec-temp24 .brec-body u {
+    text-decoration-style: double;
+    text-decoration-thickness: 1px;
+    text-decoration-color: var(--brec-accent);
+    text-underline-offset: 4px;
+}
+
+.b-rec-temp24 .brec-body :is(s, del, strike) {
+    text-decoration-style: solid;
+    text-decoration-thickness: 2px;
+    text-decoration-color: rgb(var(--ug4));
+}
+
+.b-rec-temp24 .brec-body a {
+    color: inherit;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-bottom: 3px double var(--brec-accent);
+}
+
+.b-rec-temp24 .brec-body a:hover {
+    background: var(--brec-wash);
+}
+
+.b-rec-temp24 .brec-footer {
+    border-top: 3px double var(--brec-line);
+    padding-top: 20px;
+}
+
+.b-rec-temp24 .brec-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.b-rec-temp24 .brec-location,
+.b-rec-temp24 .brec-date {
+    padding: 10px;
+    background: var(--brec-wash);
+    border: 1px solid var(--brec-line);
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.b-rec-temp24 .brec-details .mi {
+    display: block;
+    font-size: 25px;
+    color: var(--brec-accent);
+    margin-bottom: 7px;
+}
+
+.b-rec-temp24 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp24 .brec-tags a {
+    color: inherit;
+    padding: 7px 20px;
+    border: 3px double var(--brec-line);
+    background: var(--brec-wash);
+    font-family: var(--title3, Georgia);
+    font-size: .85em;
+}
+
+.b-rec-temp24 .brec-tags a:hover {
+    border-color: var(--brec-accent);
+}
+
+.b-rec-temp24 .brec-notes {
+    text-align: center;
+    margin-top: 12px;
+}
+
+
+/* =========================================================
+   25 â€” ELDERWOOD
+   ========================================================= */
+
+.b-rec-temp25 {
+    --brec-x: 50%;
+    --brec-y: 15%;
+    position: relative;
+    max-width: 620px;
+    padding: 25px clamp(18px, 6%, 35px);
+    background: var(--brec-surface);
+    border: 1px solid var(--brec-line);
+    border-radius: 50% 50% 6px 6px / 120px 120px 6px 6px;
+    isolation: isolate;
+}
+
+.b-rec-temp25::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(280px circle at var(--brec-x) var(--brec-y), rgba(var(--ug2), .20), rgba(var(--ug4), .07) 45%, transparent 80%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+.b-rec-temp25 .brec-header {
+    position: relative;
+    text-align: center;
+}
+
+.b-rec-temp25 .brec-arch {
+    position: relative;
+    width: min(90%, 330px);
+    margin: 0 auto 30px;
+    padding: 9px;
+    border: 1px solid var(--brec-line);
+    border-radius: 50% 50% 5px 5px / 35% 35% 5px 5px;
+    isolation: isolate;
+}
+
+.b-rec-temp25 .brec-image {
+    width: 100%;
+    aspect-ratio: 4 / 4.5;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: inherit;
+    filter: grayscale(1);
+    mask-image: linear-gradient(to bottom, #000 60%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 60%, transparent 100%);
+    transition: filter .7s;
+}
+
+.b-rec-temp25 .brec-arch:hover .brec-image {
+    filter: grayscale(0);
+}
+
+.b-rec-temp25 .brec-arch::before {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    border: 1px dashed var(--brec-line);
+    border-radius: inherit;
+    pointer-events: none;
+}
+
+.b-rec-temp25 .brec-arch::after {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border-radius: inherit;
+    background: linear-gradient(to bottom, transparent 40%, rgba(var(--ug2), .13));
+    pointer-events: none;
+}
+
+.b-rec-temp25 .brec-keystone {
+    position: absolute;
+    top: -18px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--brec-line);
+    border-radius: 50%;
+    background: var(--brec-surface);
+    color: var(--brec-accent);
+    font-size: 38px;
+    z-index: 2;
+    animation: brec25-keystone 8s ease-in-out infinite;
+}
+
+.b-rec-temp25 .brec-branches {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    color: var(--brec-accent);
+    z-index: 2;
+}
+
+.b-rec-temp25 .brec-branches .mi {
+    position: absolute;
+    line-height: 1;
+}
+
+.b-rec-temp25 .brec-branches .mi:nth-child(1) {
+    top: 20%;
+    left: -18px;
+    font-size: 42px;
+    transform: rotate(-35deg);
+}
+
+.b-rec-temp25 .brec-branches .mi:nth-child(2) {
+    top: 20%;
+    right: -18px;
+    font-size: 42px;
+    transform: rotate(35deg) scaleX(-1);
+}
+
+.b-rec-temp25 .brec-branches .mi:nth-child(3) {
+    bottom: 12%;
+    left: -10px;
+    font-size: 32px;
+    transform: rotate(-65deg);
+}
+
+.b-rec-temp25 .brec-branches .mi:nth-child(4) {
+    bottom: 12%;
+    right: -10px;
+    font-size: 32px;
+    transform: rotate(65deg);
+}
+
+.b-rec-temp25 .brec-branches .mi:nth-child(5) {
+    bottom: 0;
+    left: 50%;
+    font-size: 45px;
+    transform: translateX(-50%);
+    filter: drop-shadow(0 0 10px rgba(var(--ug2), .3));
+}
+
+.b-rec-temp25 .brec-title {
+    position: relative;
+    font-family: var(--title1, Georgia);
+    font-size: clamp(35px, 7vw, 62px);
+    line-height: 1;
+    background: linear-gradient(145deg, rgb(var(--ug1)), rgb(var(--ug2)), rgb(var(--ug4)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    overflow-wrap: anywhere;
+}
+
+.b-rec-temp25 .brec-subtitle {
+    max-width: 90%;
+    margin: 15px auto 25px;
+    font-family: var(--title3, Georgia);
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.b-rec-temp25 .brec-details {
+    justify-content: center;
+    gap: 10px 20px;
+    margin-bottom: 20px;
+}
+
+.b-rec-temp25 .brec-details .mi {
+    color: var(--brec-accent);
+    font-size: 17px;
+    margin-right: 5px;
+}
+
+.b-rec-temp25 .brec-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 25px;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp25 .brec-divider::before,
+.b-rec-temp25 .brec-divider::after {
+    content: "";
+    flex: 1;
+    height: 12px;
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+    border-radius: 50%;
+}
+
+.b-rec-temp25 .brec-divider .mi {
+    font-size: 22px;
+}
+
+.b-rec-temp25 .brec-divider .mi:nth-child(2) {
+    font-size: 35px;
+}
+
+.b-rec-temp25 .brec-frame {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 15px;
+}
+
+.b-rec-temp25 .brec-rail {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding-top: 10px;
+    color: var(--brec-accent);
+    font-size: 22px;
+}
+
+.b-rec-temp25 .brec-rail .mi:nth-child(even) {
+    transform: rotate(35deg);
+    font-size: 17px;
+    opacity: .7;
+}
+
+.b-rec-temp25 .brec-rail .mi:nth-child(odd) {
+    transform: rotate(-25deg);
+}
+
+.b-rec-temp25 .brec-rail::after {
+    content: "";
+    flex: 1;
+    width: 10px;
+    border-left: 1px solid var(--brec-line);
+    border-radius: 50%;
+}
+
+.b-rec-temp25 .brec-body {
+    padding: 5px 0 20px;
+    text-align: justify;
+}
+
+.b-rec-temp25 .brec-body :is(b, strong) {
+    background: linear-gradient(125deg, rgb(var(--ug4)), rgb(var(--ug1)), rgb(var(--ug2)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: 800;
+}
+
+.b-rec-temp25 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(135deg, rgba(var(--ug1), .20), rgba(var(--ug4), .08));
+    color: inherit;
+    padding: 2px 6px;
+    border-radius: 0 12px 0 12px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+
+.b-rec-temp25 .brec-body u {
+    text-decoration-style: wavy;
+    text-decoration-thickness: 1px;
+    text-decoration-color: var(--brec-accent);
+    text-underline-offset: 5px;
+}
+
+.b-rec-temp25 .brec-body :is(s, del, strike) {
+    text-decoration-style: dotted;
+    text-decoration-thickness: 2px;
+    text-decoration-color: rgb(var(--ug4));
+}
+
+.b-rec-temp25 .brec-body a {
+    color: inherit;
+    font-weight: 700;
+    padding: 1px 4px;
+    border-bottom: 1px solid var(--brec-accent);
+    background: linear-gradient(90deg, var(--brec-wash), transparent);
+}
+
+.b-rec-temp25 .brec-body a:hover {
+    background: var(--brec-wash);
+    text-shadow: 0 0 8px rgba(var(--ug2), .25);
+}
+
+.b-rec-temp25 .brec-footer {
+    position: relative;
+    margin-top: 20px;
+    padding: 25px 15px 10px;
+    border-top: 1px solid var(--brec-line);
+    border-radius: 50% 50% 0 0 / 15px 15px 0 0;
+    text-align: center;
+}
+
+.b-rec-temp25 .brec-footer .brec-emblem {
+    font-size: 42px;
+    color: var(--brec-accent);
+    margin-bottom: 15px;
+}
+
+.b-rec-temp25 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp25 .brec-tags a {
+    color: inherit;
+    padding: 7px 24px;
+    border: 1px solid var(--brec-line);
+    border-radius: 40% 0 40% 0;
+    background: var(--brec-wash);
+    font-family: var(--title3, Georgia);
+    font-size: .85em;
+}
+
+.b-rec-temp25 .brec-tags a:hover {
+    box-shadow: 0 0 20px rgba(var(--ug2), .25);
+    border-color: var(--brec-accent);
+}
+
+.b-rec-temp25 .brec-notes {
+    margin-top: 12px;
+    font-style: italic;
+}
+
+@keyframes brec25-keystone {
+    0%, 100% {
+        box-shadow: 0 0 8px rgba(var(--ug2), .12);
+    }
+
+    50% {
+        box-shadow: 0 0 28px rgba(var(--ug2), .4);
+    }
+}
+
+
+/* =========================================================
+   COLLECTION 21â€“25 â€” RESPONSIVE & ACCESSIBILITY
+   ========================================================= */
+
+:is(.b-rec-temp21, .b-rec-temp22, .b-rec-temp23, .b-rec-temp24, .b-rec-temp25) {
+    box-sizing: border-box;
+    width: 100%;
+    margin-inline: auto;
+    min-width: 0;
+}
+
+:is(.b-rec-temp21, .b-rec-temp22, .b-rec-temp23, .b-rec-temp24, .b-rec-temp25) .brec-body {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    color: inherit;
+}
+
+:is(.b-rec-temp21, .b-rec-temp22, .b-rec-temp23, .b-rec-temp24, .b-rec-temp25) .brec-tags a {
+    display: inline-block;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+    transition: background .3s, box-shadow .3s, border-radius .3s, transform .3s;
+}
+
+:is(.b-rec-temp21, .b-rec-temp22, .b-rec-temp23, .b-rec-temp24, .b-rec-temp25) a:focus-visible {
+    outline: 2px solid var(--brec-accent);
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .b-rec-temp21 .brec-crown .mi:nth-child(2),
+    .b-rec-temp21 .brec-crown .mi:nth-child(3) {
+        font-size: 45px;
+    }
+
+    .b-rec-temp22 .brec-beast {
+        width: 65px;
+        right: 12px;
+        bottom: 12px;
+    }
+
+    .b-rec-temp22 .brec-beast .mi {
+        font-size: 40px;
+    }
+
+    .b-rec-temp22 .brec-footer {
+        grid-template-columns: minmax(0, 1fr) 40px;
+    }
+
+    .b-rec-temp22 .brec-footer .brec-emblem {
+        font-size: 32px;
+    }
+
+    .b-rec-temp23 .brec-stars .mi:nth-child(1) {
+        font-size: 45px;
+    }
+
+    .b-rec-temp23 .brec-stars .mi:nth-child(4) {
+        font-size: 25px;
+    }
+
+    .b-rec-temp24 .brec-header {
+        grid-template-columns: 65px minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .b-rec-temp24 .brec-carving .mi:nth-child(1) {
+        font-size: 38px;
+    }
+
+    .b-rec-temp24 .brec-carving .mi:nth-child(2),
+    .b-rec-temp24 .brec-carving .mi:nth-child(3) {
+        font-size: 12px;
+    }
+
+    .b-rec-temp24 .brec-inscription .mi {
+        font-size: 19px;
+    }
+
+    .b-rec-temp25 .brec-frame {
+        grid-template-columns: 18px minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .b-rec-temp25 .brec-rail {
+        font-size: 16px;
+    }
+
+    .b-rec-temp25 .brec-branches .mi:nth-child(1),
+    .b-rec-temp25 .brec-branches .mi:nth-child(2) {
+        font-size: 30px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    :is(.b-rec-temp21, .b-rec-temp22, .b-rec-temp23, .b-rec-temp24, .b-rec-temp25),
+    :is(.b-rec-temp21, .b-rec-temp22, .b-rec-temp23, .b-rec-temp24, .b-rec-temp25) *,
+    :is(.b-rec-temp21, .b-rec-temp22, .b-rec-temp23, .b-rec-temp24, .b-rec-temp25) *::before,
+    :is(.b-rec-temp21, .b-rec-temp22, .b-rec-temp23, .b-rec-temp24, .b-rec-temp25) *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .b-rec-temp25::before {
+        background: radial-gradient(280px circle at 50% 15%, rgba(var(--ug2), .15), transparent 80%);
+    }
+}
+
+@media (forced-colors: active) {
+    :is(.b-rec-temp21, .b-rec-temp22, .b-rec-temp23, .b-rec-temp24, .b-rec-temp25) .brec-title,
+    :is(.b-rec-temp21, .b-rec-temp22, .b-rec-temp23, .b-rec-temp24, .b-rec-temp25) .brec-body :is(b, strong) {
+        background: none;
+        color: inherit;
+        filter: none;
+    }
+}
+
+
+/* =========================================================
+   BLIGHTED RECKONING POSTING COLLECTION
+   ELEGANT & SIGNATURE â€” TEMPLATES 26â€“30
+   ========================================================= */
+
+
+/* =========================================================
+   26 â€” THE QUIET WORD
+   ========================================================= */
+
+.b-rec-temp26 {
+    position: relative;
+    max-width: 540px;
+    padding: 35px clamp(20px, 7%, 45px);
+    isolation: isolate;
+}
+
+.b-rec-temp26 .brec-header {
+    position: relative;
+    padding: 45px 0 25px;
+    isolation: isolate;
+}
+
+.b-rec-temp26 .brec-watermark {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: clamp(100px, 24vw, 175px);
+    line-height: 1;
+    color: rgba(var(--ug2), .09);
+    z-index: -1;
+    pointer-events: none;
+    transform: rotate(-12deg);
+}
+
+.b-rec-temp26 .brec-kicker {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: .7em;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.b-rec-temp26 .brec-kicker .mi {
+    font-size: 23px;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp26 .brec-kicker::after {
+    content: "";
+    width: 55px;
+    height: 1px;
+    background: var(--brec-gradient);
+}
+
+.b-rec-temp26 .brec-title {
+    font-family: var(--title3, Georgia);
+    font-size: clamp(35px, 7vw, 58px);
+    font-weight: normal;
+    line-height: 1.05;
+    letter-spacing: -1px;
+    color: inherit;
+    overflow-wrap: anywhere;
+}
+
+.b-rec-temp26 .brec-subtitle {
+    max-width: 85%;
+    margin-top: 18px;
+    font-family: var(--title3, Georgia);
+    font-style: italic;
+    font-size: .95em;
+    line-height: 1.6;
+}
+
+.b-rec-temp26 .brec-divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 15px 0 30px;
+    color: var(--brec-accent);
+    font-size: 20px;
+}
+
+.b-rec-temp26 .brec-divider::before {
+    content: "";
+    width: 45px;
+    height: 2px;
+    background: var(--brec-gradient);
+}
+
+.b-rec-temp26 .brec-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--brec-line);
+}
+
+.b-rec-temp26 .brec-body {
+    position: relative;
+    text-align: justify;
+    color: inherit;
+    padding-bottom: 25px;
+}
+
+.b-rec-temp26 .brec-body > p:first-of-type::first-letter {
+    float: left;
+    font-family: var(--title1, Georgia);
+    font-size: 4.5em;
+    font-weight: normal;
+    line-height: .85;
+    margin: .08em .15em .03em 0;
+    padding: 0 4px 3px 0;
+    color: var(--brec-accent);
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp26 .brec-body :is(b, strong) {
+    background: linear-gradient(90deg, rgb(var(--ug1)), rgb(var(--ug3)), rgb(var(--ug4)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: 800;
+}
+
+.b-rec-temp26 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(90deg, rgba(var(--ug1), .16), rgba(var(--ug3), .07));
+    color: inherit;
+    padding: 1px 4px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+
+.b-rec-temp26 .brec-body u {
+    text-decoration-style: solid;
+    text-decoration-color: var(--brec-accent);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+}
+
+.b-rec-temp26 .brec-body :is(s, del, strike) {
+    text-decoration-color: rgb(var(--ug3));
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp26 .brec-body a {
+    color: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1px dotted var(--brec-accent);
+    padding: 0 2px;
+}
+
+.b-rec-temp26 .brec-body a:hover {
+    background: var(--brec-wash);
+}
+
+.b-rec-temp26 .brec-footer {
+    position: relative;
+    padding-top: 20px;
+    border-top: 1px solid var(--brec-line);
+}
+
+.b-rec-temp26 .brec-details {
+    justify-content: space-between;
+    gap: 10px 20px;
+    margin-bottom: 20px;
+    font-size: .75em;
+}
+
+.b-rec-temp26 .brec-details .mi {
+    font-size: 16px;
+    color: var(--brec-accent);
+    margin-right: 5px;
+}
+
+.b-rec-temp26 .brec-tags {
+    justify-content: flex-start;
+}
+
+.b-rec-temp26 .brec-tags a {
+    color: inherit;
+    padding: 5px 12px;
+    border-left: 2px solid var(--brec-accent);
+    background: linear-gradient(90deg, rgba(var(--ug1), .13), transparent);
+    font-size: .85em;
+    font-family: var(--title3, Georgia);
+}
+
+.b-rec-temp26 .brec-tags a:hover {
+    background: var(--brec-wash);
+}
+
+.b-rec-temp26 .brec-notes {
+    margin-top: 12px;
+    font-style: italic;
+}
+
+
+/* =========================================================
+   27 â€” ELEGY
+   ========================================================= */
+
+.b-rec-temp27 {
+    position: relative;
+    max-width: 580px;
+    padding: 15px;
+    isolation: isolate;
+}
+
+.b-rec-temp27 .brec-layout {
+    display: grid;
+    grid-template-columns: 65px minmax(0, 1fr);
+    gap: clamp(15px, 4%, 25px);
+}
+
+.b-rec-temp27 .brec-inscription {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    padding: 20px 5px;
+    border-right: 1px solid var(--brec-line);
+    background: linear-gradient(180deg, rgba(var(--ug1), .12), transparent 75%);
+}
+
+.b-rec-temp27 .brec-inscription .mi {
+    color: var(--brec-accent);
+    font-size: 25px;
+}
+
+.b-rec-temp27 .brec-inscription .mi:first-child {
+    font-size: 38px;
+}
+
+.b-rec-temp27 .brec-inscription .mi:last-child {
+    font-size: 18px;
+    transform: rotate(180deg);
+}
+
+.b-rec-temp27 .brec-inscriptiontext {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-family: var(--title3, Georgia);
+    font-size: 1em;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    line-height: 1.3;
+}
+
+.b-rec-temp27 .brec-inscription::after {
+    content: "";
+    flex: 1;
+    width: 1px;
+    background: linear-gradient(180deg, var(--brec-line), transparent);
+}
+
+.b-rec-temp27 .brec-main {
+    min-width: 0;
+    padding: 25px 10px 15px 0;
+}
+
+.b-rec-temp27 .brec-header {
+    position: relative;
+    padding-bottom: 25px;
+    text-align: right;
+}
+
+.b-rec-temp27 .brec-ornament {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp27 .brec-ornament::before {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--brec-line));
+}
+
+.b-rec-temp27 .brec-ornament .mi:nth-child(1) {
+    font-size: 17px;
+}
+
+.b-rec-temp27 .brec-ornament .mi:nth-child(2) {
+    font-size: 35px;
+}
+
+.b-rec-temp27 .brec-ornament .mi:nth-child(3) {
+    font-size: 17px;
+    transform: rotate(180deg);
+}
+
+.b-rec-temp27 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(34px, 7vw, 60px);
+    line-height: 1;
+    font-weight: normal;
+    background: linear-gradient(150deg, rgb(var(--ug4)), rgb(var(--ug2)), rgb(var(--ug1)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    overflow-wrap: anywhere;
+}
+
+.b-rec-temp27 .brec-subtitle {
+    margin-top: 15px;
+    font-family: var(--title3, Georgia);
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.b-rec-temp27 .brec-details {
+    justify-content: flex-end;
+    margin-top: 20px;
+    gap: 8px 15px;
+}
+
+.b-rec-temp27 .brec-details .mi {
+    font-size: 15px;
+    color: var(--brec-accent);
+    margin-right: 4px;
+}
+
+.b-rec-temp27 .brec-body {
+    position: relative;
+    padding: 25px 0;
+    border-top: 3px double var(--brec-line);
+    text-align: justify;
+    color: inherit;
+}
+
+.b-rec-temp27 .brec-body :is(b, strong) {
+    background: linear-gradient(120deg, rgb(var(--ug4)), rgb(var(--ug1)), rgb(var(--ug2)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: 700;
+}
+
+.b-rec-temp27 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(0deg, rgba(var(--ug2), .18), rgba(var(--ug4), .05));
+    color: inherit;
+    padding: 2px 5px;
+    border-radius: 0 8px 0 8px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+
+.b-rec-temp27 .brec-body u {
+    text-decoration-style: double;
+    text-decoration-thickness: 1px;
+    text-decoration-color: var(--brec-accent);
+    text-underline-offset: 4px;
+}
+
+.b-rec-temp27 .brec-body :is(s, del, strike) {
+    text-decoration-style: solid;
+    text-decoration-color: rgb(var(--ug4));
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp27 .brec-body a {
+    color: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid var(--brec-accent);
+    padding: 0 3px;
+}
+
+.b-rec-temp27 .brec-body a:hover {
+    box-shadow: inset 0 -5px 0 rgba(var(--ug2), .12);
+}
+
+.b-rec-temp27 .brec-footer {
+    position: relative;
+    padding-top: 20px;
+    border-top: 1px solid var(--brec-line);
+    text-align: right;
+}
+
+.b-rec-temp27 .brec-footer .brec-emblem {
+    position: absolute;
+    left: 0;
+    top: 20px;
+    font-size: 35px;
+    color: var(--brec-accent);
+    opacity: .65;
+    pointer-events: none;
+}
+
+.b-rec-temp27 .brec-tags {
+    justify-content: flex-end;
+    padding-left: 45px;
+}
+
+.b-rec-temp27 .brec-tags a {
+    color: inherit;
+    padding: 6px 15px;
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+    background: linear-gradient(90deg, transparent, rgba(var(--ug2), .12));
+    font-family: var(--title3, Georgia);
+    font-style: italic;
+    font-size: .85em;
+}
+
+.b-rec-temp27 .brec-tags a:hover {
+    border-color: var(--brec-accent);
+    background: var(--brec-wash);
+}
+
+.b-rec-temp27 .brec-notes {
+    margin-top: 12px;
+    padding-left: 45px;
+}
+
+
+/* =========================================================
+   28 â€” THE PORTRAIT
+   ========================================================= */
+
+.b-rec-temp28 {
+    position: relative;
+    max-width: 650px;
+    padding: 25px clamp(18px, 5%, 35px);
+    background: var(--brec-surface);
+    isolation: isolate;
+}
+
+.b-rec-temp28 .brec-header {
+    position: relative;
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp28 .brec-kicker {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+    border-bottom: 3px double var(--brec-line);
+    font-size: .7em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.b-rec-temp28 .brec-kicker .mi {
+    color: var(--brec-accent);
+    font-size: 25px;
+}
+
+.b-rec-temp28 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(38px, 8vw, 68px);
+    line-height: .95;
+    letter-spacing: -1px;
+    color: inherit;
+    overflow-wrap: anywhere;
+}
+
+.b-rec-temp28 .brec-subtitle {
+    margin-top: 18px;
+    max-width: 90%;
+    font-family: var(--title3, Georgia);
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.b-rec-temp28 .brec-details {
+    margin-top: 20px;
+    gap: 10px 20px;
+}
+
+.b-rec-temp28 .brec-details .mi {
+    font-size: 16px;
+    color: var(--brec-accent);
+    margin-right: 5px;
+}
+
+.b-rec-temp28 .brec-body {
+    display: flow-root;
+    padding: 30px 0;
+    text-align: justify;
+    color: inherit;
+}
+
+.b-rec-temp28 .brec-portrait {
+    position: relative;
+    float: left;
+    width: min(43%, 220px);
+    margin: 5px 22px 18px 0;
+    padding: 6px;
+    border: 1px solid var(--brec-line);
+    background: var(--brec-wash);
+    isolation: isolate;
+}
+
+.b-rec-temp28 .brec-image {
+    width: 100%;
+    aspect-ratio: 3 / 4.3;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: grayscale(1);
+    transition: filter .6s;
+}
+
+.b-rec-temp28 .brec-portrait:hover .brec-image {
+    filter: grayscale(0);
+}
+
+.b-rec-temp28 .brec-portrait::before {
+    content: "";
+    position: absolute;
+    inset: 12px -7px -7px 12px;
+    border: 1px solid var(--brec-line);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.b-rec-temp28 .brec-portraitemblem {
+    position: absolute;
+    right: -12px;
+    top: 15px;
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, .45);
+    background: rgba(0, 0, 0, .65);
+    color: #fff;
+    font-size: 28px;
+    border-radius: 50%;
+    box-shadow: 0 0 15px rgba(var(--ug2), .25);
+}
+
+.b-rec-temp28 .brec-imagecaption {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 3px 4px;
+    font-family: var(--title3, Georgia);
+    font-size: .75em;
+    font-style: italic;
+    text-align: left;
+    line-height: 1.4;
+}
+
+.b-rec-temp28 .brec-imagecaption .mi {
+    color: var(--brec-accent);
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.b-rec-temp28 .brec-body :is(b, strong) {
+    background: linear-gradient(90deg, rgb(var(--ug1)), rgb(var(--ug2)), rgb(var(--ug4)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: 800;
+}
+
+.b-rec-temp28 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(90deg, rgba(var(--ug3), .18), rgba(var(--ug1), .06));
+    color: inherit;
+    padding: 2px 5px;
+    border-bottom: 1px solid var(--brec-line);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+
+.b-rec-temp28 .brec-body u {
+    text-decoration-style: dashed;
+    text-decoration-thickness: 1px;
+    text-decoration-color: var(--brec-accent);
+    text-underline-offset: 4px;
+}
+
+.b-rec-temp28 .brec-body :is(s, del, strike) {
+    text-decoration-style: double;
+    text-decoration-thickness: 1px;
+    text-decoration-color: rgb(var(--ug3));
+}
+
+.b-rec-temp28 .brec-body a {
+    color: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    background: var(--brec-wash);
+    padding: 1px 5px;
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp28 .brec-body a:hover {
+    border-color: var(--brec-accent);
+}
+
+.b-rec-temp28 .brec-footer {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 20px;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 3px double var(--brec-line);
+}
+
+.b-rec-temp28 .brec-footericons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--brec-accent);
+    font-size: 18px;
+}
+
+.b-rec-temp28 .brec-footericons .mi:nth-child(2) {
+    font-size: 35px;
+}
+
+.b-rec-temp28 .brec-tags a {
+    color: inherit;
+    padding: 6px 15px;
+    border: 1px solid var(--brec-line);
+    background: var(--brec-wash);
+    font-size: .8em;
+    font-weight: 600;
+    letter-spacing: .5px;
+}
+
+.b-rec-temp28 .brec-tags a:hover {
+    box-shadow: 3px 3px 0 rgba(var(--ug2), .15);
+}
+
+.b-rec-temp28 .brec-notes {
+    margin-top: 12px;
+}
+
+
+/* =========================================================
+   29 â€” AFTERLIGHT
+   ========================================================= */
+
+.b-rec-temp29 {
+    position: relative;
+    max-width: 550px;
+    padding: 30px clamp(20px, 7%, 40px);
+    isolation: isolate;
+}
+
+.b-rec-temp29::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 75% 300px at 50% 100px, rgba(var(--ug2), .12), rgba(var(--ug4), .04) 55%, transparent 100%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.b-rec-temp29 .brec-header {
+    text-align: center;
+}
+
+.b-rec-temp29 .brec-halo {
+    position: relative;
+    width: min(90%, 260px);
+    height: 190px;
+    margin: 0 auto 20px;
+    isolation: isolate;
+}
+
+.b-rec-temp29 .brec-halo::before {
+    content: "";
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    width: 150px;
+    height: 150px;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(var(--ug2), .18), rgba(var(--ug1), .05) 55%, transparent 72%);
+    animation: brec29-halo-breathe 8s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.b-rec-temp29 .brec-halo .mi {
+    position: absolute;
+    color: var(--brec-accent);
+    line-height: 1;
+}
+
+.b-rec-temp29 .brec-halo .mi:nth-child(1) {
+    top: 40px;
+    left: 50%;
+    font-size: 100px;
+    transform: translateX(-50%);
+    filter: drop-shadow(0 0 18px rgba(var(--ug2), .3));
+    animation: brec29-emblem-float 8s ease-in-out infinite;
+}
+
+.b-rec-temp29 .brec-halo .mi:nth-child(2) {
+    top: 15px;
+    left: 15%;
+    font-size: 20px;
+    animation: brec29-star-breathe 6s ease-in-out infinite;
+}
+
+.b-rec-temp29 .brec-halo .mi:nth-child(3) {
+    top: 30px;
+    right: 10%;
+    font-size: 27px;
+    animation: brec29-star-breathe 7s ease-in-out -2s infinite;
+}
+
+.b-rec-temp29 .brec-halo .mi:nth-child(4) {
+    bottom: 30px;
+    left: 5%;
+    font-size: 16px;
+    animation: brec29-star-breathe 8s ease-in-out -4s infinite;
+}
+
+.b-rec-temp29 .brec-halo .mi:nth-child(5) {
+    bottom: 25px;
+    right: 15%;
+    font-size: 19px;
+    animation: brec29-star-breathe 6s ease-in-out -3s infinite;
+}
+
+.b-rec-temp29 .brec-halo .mi:nth-child(6) {
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 16px;
+    opacity: .7;
+}
+
+.b-rec-temp29 .brec-title {
+    font-family: var(--title3, Georgia);
+    font-size: clamp(34px, 7vw, 56px);
+    font-weight: normal;
+    line-height: 1.15;
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, rgb(var(--ug4)), rgb(var(--ug1)), rgb(var(--ug3)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    overflow-wrap: anywhere;
+}
+
+.b-rec-temp29 .brec-subtitle {
+    max-width: 85%;
+    margin: 20px auto 30px;
+    font-family: var(--title3, Georgia);
+    font-style: italic;
+    font-size: .95em;
+    line-height: 1.7;
+}
+
+.b-rec-temp29 .brec-divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    color: var(--brec-accent);
+    margin: 25px auto 35px;
+    width: 70%;
+}
+
+.b-rec-temp29 .brec-divider::before,
+.b-rec-temp29 .brec-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--brec-line));
+}
+
+.b-rec-temp29 .brec-divider::after {
+    transform: scaleX(-1);
+}
+
+.b-rec-temp29 .brec-divider .mi {
+    font-size: 23px;
+}
+
+.b-rec-temp29 .brec-body {
+    text-align: justify;
+    color: inherit;
+    padding: 0 0 25px;
+}
+
+.b-rec-temp29 .brec-body :is(b, strong) {
+    background: linear-gradient(90deg, rgb(var(--ug1)), rgb(var(--ug3)), rgb(var(--ug4)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: 700;
+    filter: drop-shadow(0 0 5px rgba(var(--ug2), .12));
+}
+
+.b-rec-temp29 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(90deg, transparent, rgba(var(--ug2), .20), transparent);
+    color: inherit;
+    padding: 2px 6px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+
+.b-rec-temp29 .brec-body u {
+    text-decoration-style: dotted;
+    text-decoration-thickness: 1px;
+    text-decoration-color: var(--brec-accent);
+    text-underline-offset: 5px;
+}
+
+.b-rec-temp29 .brec-body :is(s, del, strike) {
+    text-decoration-color: rgba(var(--ug4), .75);
+    text-decoration-thickness: 1px;
+}
+
+.b-rec-temp29 .brec-body a {
+    color: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px dotted var(--brec-accent);
+    padding: 0 4px;
+}
+
+.b-rec-temp29 .brec-body a:hover {
+    background: radial-gradient(ellipse, rgba(var(--ug2), .18), transparent);
+    text-shadow: 0 0 8px rgba(var(--ug2), .25);
+}
+
+.b-rec-temp29 .brec-footer {
+    padding-top: 20px;
+    text-align: center;
+}
+
+.b-rec-temp29 .brec-footer .brec-emblem {
+    color: var(--brec-accent);
+    font-size: 40px;
+    margin-bottom: 25px;
+    animation: brec29-star-breathe 8s ease-in-out infinite;
+}
+
+.b-rec-temp29 .brec-details {
+    justify-content: center;
+    gap: 10px 20px;
+    margin-bottom: 20px;
+}
+
+.b-rec-temp29 .brec-details .mi {
+    font-size: 16px;
+    color: var(--brec-accent);
+    margin-right: 5px;
+}
+
+.b-rec-temp29 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp29 .brec-tags a {
+    color: inherit;
+    padding: 7px 20px;
+    border-radius: 30px;
+    background: radial-gradient(ellipse, rgba(var(--ug2), .15), transparent);
+    border: 1px solid transparent;
+    font-family: var(--title3, Georgia);
+    font-style: italic;
+    font-size: .85em;
+}
+
+.b-rec-temp29 .brec-tags a:hover {
+    border-color: var(--brec-line);
+    box-shadow: 0 0 20px rgba(var(--ug2), .12);
+}
+
+.b-rec-temp29 .brec-notes {
+    margin-top: 15px;
+    font-style: italic;
+}
+
+@keyframes brec29-halo-breathe {
+    0%, 100% { transform: translateX(-50%) scale(.9); opacity: .65; }
+    50% { transform: translateX(-50%) scale(1.15); opacity: 1; }
+}
+
+@keyframes brec29-emblem-float {
+    0%, 100% { transform: translate(-50%, 0); }
+    50% { transform: translate(-50%, -8px); }
+}
+
+@keyframes brec29-star-breathe {
+    0%, 100% { opacity: .55; filter: drop-shadow(0 0 3px rgba(var(--ug2), .1)); }
+    50% { opacity: 1; filter: drop-shadow(0 0 12px rgba(var(--ug2), .5)); }
+}
+
+
+/* =========================================================
+   30 â€” RECKONING
+   SIGNATURE POSTING TEMPLATE
+   ========================================================= */
+
+.b-rec-temp30 {
+    --brec-x: 50%;
+    --brec-y: 10%;
+    position: relative;
+    max-width: 680px;
+    padding: 10px;
+    border: 1px solid var(--brec-line);
+    background: var(--brec-surface);
+    isolation: isolate;
+}
+
+.b-rec-temp30::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(350px circle at var(--brec-x) var(--brec-y), rgba(var(--ug2), .19), rgba(var(--ug4), .07) 45%, transparent 80%);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.b-rec-temp30 .brec-shell {
+    position: relative;
+    border: 1px solid var(--brec-line);
+    isolation: isolate;
+}
+
+.b-rec-temp30 .brec-header {
+    position: relative;
+    isolation: isolate;
+}
+
+.b-rec-temp30 .brec-cinema {
+    position: relative;
+    height: clamp(280px, 60vw, 410px);
+    overflow: hidden;
+    isolation: isolate;
+    background: linear-gradient(145deg, rgba(var(--ug1), .18), rgba(var(--ug4), .08));
+}
+
+.b-rec-temp30 .brec-image {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: grayscale(1);
+}
+
+.b-rec-temp30 .brec-cinema > .brec-image {
+    mask-image: linear-gradient(to bottom, #000 15%, #000 45%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 15%, #000 45%, transparent 100%);
+    transition: filter .8s, transform 1.5s;
+}
+
+.b-rec-temp30 .brec-cinema:hover > .brec-image {
+    filter: grayscale(.35);
+    transform: scale(1.04);
+}
+
+.b-rec-temp30 .brec-cinema::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(125deg, rgba(var(--ug1), .24), transparent 45%, rgba(var(--ug4), .22));
+    mix-blend-mode: screen;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.b-rec-temp30 .brec-cinema::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 45%, transparent 20%, rgba(0, 0, 0, .38) 100%);
+    mask-image: linear-gradient(#000 50%, transparent 100%);
+    -webkit-mask-image: linear-gradient(#000 50%, transparent 100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.b-rec-temp30 .brec-corner {
+    position: absolute;
+    z-index: 5;
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    font-size: 27px;
+    filter: drop-shadow(0 0 4px #000) drop-shadow(0 0 10px rgba(var(--ug2), .65));
+    pointer-events: none;
+}
+
+.b-rec-temp30 .brec-corner:nth-of-type(1) {
+    top: 8px;
+    left: 8px;
+    transform: rotate(-45deg);
+}
+
+.b-rec-temp30 .brec-corner:nth-of-type(2) {
+    top: 8px;
+    right: 8px;
+    transform: rotate(45deg);
+}
+
+.b-rec-temp30 .brec-corner:nth-of-type(3) {
+    bottom: 20px;
+    left: 8px;
+    transform: rotate(-135deg);
+}
+
+.b-rec-temp30 .brec-corner:nth-of-type(4) {
+    bottom: 20px;
+    right: 8px;
+    transform: rotate(135deg);
+}
+
+.b-rec-temp30 .brec-seal {
+    position: absolute;
+    width: min(48%, 240px);
+    aspect-ratio: 1;
+    top: 46%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    isolation: isolate;
+    z-index: 3;
+}
+
+.b-rec-temp30 .brec-seal::before {
+    content: "";
+    position: absolute;
+    inset: -12px;
+    border: 1px dashed rgba(255, 255, 255, .65);
+    border-radius: 50%;
+    animation: brec30-orbit 70s linear infinite;
+    pointer-events: none;
+}
+
+.b-rec-temp30 .brec-seal::after {
+    content: "";
+    position: absolute;
+    inset: 7px;
+    border: 3px double rgba(255, 255, 255, .65);
+    border-radius: 50%;
+    box-shadow: 0 0 35px rgba(var(--ug2), .4), inset 0 0 35px rgba(var(--ug4), .2);
+    animation: brec30-seal-glow 8s ease-in-out infinite;
+    pointer-events: none;
+}
+
+.b-rec-temp30 .brec-sealimage {
+    position: absolute;
+    inset: 12px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: grayscale(1);
+    mask-image: radial-gradient(circle, #000 40%, transparent 100%);
+    -webkit-mask-image: radial-gradient(circle, #000 40%, transparent 100%);
+    opacity: .65;
+}
+
+.b-rec-temp30 .brec-sealcore {
+    position: absolute;
+    inset: 20%;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    font-size: clamp(55px, 13vw, 100px);
+    background: radial-gradient(circle, rgba(0, 0, 0, .4), transparent 70%);
+    filter: drop-shadow(0 0 5px #000) drop-shadow(0 0 15px rgb(var(--ug2)));
+    z-index: 2;
+}
+
+.b-rec-temp30 .brec-orbit {
+    position: absolute;
+    inset: -20px;
+    border-radius: 50%;
+    animation: brec30-orbit 85s linear infinite;
+    pointer-events: none;
+    z-index: 3;
+}
+
+.b-rec-temp30 .brec-orbit .mi {
+    position: absolute;
+    color: #fff;
+    font-size: 26px;
+    line-height: 1;
+    filter: drop-shadow(0 0 4px #000) drop-shadow(0 0 8px rgb(var(--ug2)));
+}
+
+.b-rec-temp30 .brec-orbit .mi:nth-child(1) {
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.b-rec-temp30 .brec-orbit .mi:nth-child(2) {
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%) rotate(90deg);
+}
+
+.b-rec-temp30 .brec-orbit .mi:nth-child(3) {
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%) rotate(180deg);
+}
+
+.b-rec-temp30 .brec-orbit .mi:nth-child(4) {
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%) rotate(-90deg);
+}
+
+.b-rec-temp30 .brec-heading {
+    position: relative;
+    margin-top: -45px;
+    padding: 0 clamp(20px, 7%, 45px) 25px;
+    text-align: center;
+    z-index: 4;
+}
+
+.b-rec-temp30 .brec-kicker {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-family: var(--title3, Georgia);
+    font-size: .75em;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.b-rec-temp30 .brec-kicker .mi {
+    color: var(--brec-accent);
+    font-size: 20px;
+}
+
+.b-rec-temp30 .brec-title {
+    font-family: var(--title1, Georgia);
+    font-size: clamp(38px, 9vw, 76px);
+    line-height: .95;
+    letter-spacing: -1px;
+    text-transform: uppercase;
+    background: linear-gradient(135deg, rgb(var(--ug1)), rgb(var(--ug2)), rgb(var(--ug3)), rgb(var(--ug4)), rgb(var(--ug1)));
+    background-size: 250% 250%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    animation: brec30-title-shift 15s ease-in-out infinite;
+    overflow-wrap: anywhere;
+}
+
+.b-rec-temp30 .brec-subtitle {
+    max-width: 90%;
+    margin: 20px auto 0;
+    font-family: var(--title3, Georgia);
+    font-size: .95em;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.b-rec-temp30 .brec-runes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(5px, 2%, 15px);
+    padding: 15px 10px;
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+    background: linear-gradient(90deg, transparent, rgba(var(--ug2), .13), transparent);
+    color: var(--brec-accent);
+}
+
+.b-rec-temp30 .brec-runes .mi {
+    font-size: 22px;
+    transition: transform .4s, filter .4s;
+}
+
+.b-rec-temp30 .brec-runes .mi:nth-child(2),
+.b-rec-temp30 .brec-runes .mi:nth-child(6) {
+    font-size: 16px;
+    opacity: .7;
+}
+
+.b-rec-temp30 .brec-runes .mi:nth-child(3),
+.b-rec-temp30 .brec-runes .mi:nth-child(5) {
+    font-size: 30px;
+}
+
+.b-rec-temp30 .brec-runes .mi:nth-child(4) {
+    font-size: 48px;
+    animation: brec30-rune-glow 7s ease-in-out infinite;
+}
+
+.b-rec-temp30 .brec-runes .mi:hover {
+    transform: translateY(-3px) scale(1.1);
+    filter: drop-shadow(0 0 12px rgba(var(--ug2), .45));
+}
+
+.b-rec-temp30 .brec-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1px;
+    background: var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp30 .brec-location,
+.b-rec-temp30 .brec-date {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 15px 10px;
+    text-align: center;
+    background: rgba(var(--ug1), .08);
+    overflow-wrap: anywhere;
+}
+
+.b-rec-temp30 .brec-details .mi {
+    color: var(--brec-accent);
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.b-rec-temp30 .brec-frame {
+    display: grid;
+    grid-template-columns: 25px minmax(0, 1fr) 25px;
+    gap: clamp(8px, 3%, 18px);
+    padding: 30px clamp(12px, 4%, 25px);
+}
+
+.b-rec-temp30 .brec-rail {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    color: var(--brec-accent);
+    font-size: 20px;
+}
+
+.b-rec-temp30 .brec-rail .mi:nth-child(even) {
+    font-size: 14px;
+    opacity: .65;
+}
+
+.b-rec-temp30 .brec-rail::before,
+.b-rec-temp30 .brec-rail::after {
+    content: "";
+    width: 1px;
+    flex: 1;
+    min-height: 20px;
+    background: linear-gradient(to bottom, transparent, var(--brec-line));
+}
+
+.b-rec-temp30 .brec-rail::after {
+    transform: scaleY(-1);
+}
+
+.b-rec-temp30 .brec-body {
+    position: relative;
+    text-align: justify;
+    color: inherit;
+    min-width: 0;
+}
+
+.b-rec-temp30 .brec-body :is(b, strong) {
+    background: linear-gradient(125deg, rgb(var(--ug1)), rgb(var(--ug3)), rgb(var(--ug4)), rgb(var(--ug2)));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: 900;
+    filter: drop-shadow(0 0 4px rgba(var(--ug2), .12));
+}
+
+.b-rec-temp30 .brec-body :is(i, em):not(.mi) {
+    background: linear-gradient(125deg, rgba(var(--ug1), .22), rgba(var(--ug4), .08));
+    color: inherit;
+    padding: 2px 6px;
+    border-left: 1px solid var(--brec-line);
+    border-right: 1px solid var(--brec-line);
+    border-radius: 6px 0;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+
+.b-rec-temp30 .brec-body u {
+    text-decoration-style: double;
+    text-decoration-thickness: 1px;
+    text-decoration-color: var(--brec-accent);
+    text-underline-offset: 5px;
+}
+
+.b-rec-temp30 .brec-body :is(s, del, strike) {
+    text-decoration-style: wavy;
+    text-decoration-thickness: 1px;
+    text-decoration-color: rgb(var(--ug4));
+}
+
+.b-rec-temp30 .brec-body a {
+    color: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 1px 5px;
+    background: var(--brec-wash);
+    border-bottom: 2px solid var(--brec-accent);
+    border-radius: 5px 0;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+
+.b-rec-temp30 .brec-body a:hover {
+    box-shadow: 0 0 12px rgba(var(--ug2), .25);
+    background: linear-gradient(90deg, rgba(var(--ug1), .22), rgba(var(--ug4), .13));
+}
+
+.b-rec-temp30 .brec-footer {
+    position: relative;
+    padding: 25px clamp(20px, 6%, 35px) 30px;
+    text-align: center;
+    border-top: 1px solid var(--brec-line);
+    background: radial-gradient(ellipse at 50% 100%, rgba(var(--ug2), .15), transparent 75%);
+}
+
+.b-rec-temp30 .brec-footercrest {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    color: var(--brec-accent);
+}
+
+.b-rec-temp30 .brec-footercrest::before,
+.b-rec-temp30 .brec-footercrest::after {
+    content: "";
+    flex: 1;
+    height: 6px;
+    border-top: 1px solid var(--brec-line);
+    border-bottom: 1px solid var(--brec-line);
+}
+
+.b-rec-temp30 .brec-footercrest .mi {
+    font-size: 22px;
+}
+
+.b-rec-temp30 .brec-footercrest .mi:nth-child(2) {
+    font-size: 48px;
+    animation: brec30-rune-glow 7s ease-in-out infinite;
+}
+
+.b-rec-temp30 .brec-tags {
+    justify-content: center;
+}
+
+.b-rec-temp30 .brec-tags a {
+    position: relative;
+    color: inherit;
+    padding: 8px 24px;
+    border: 3px double var(--brec-line);
+    background: linear-gradient(125deg, rgba(var(--ug1), .15), rgba(var(--ug4), .08));
+    font-family: var(--title3, Georgia);
+    font-size: .85em;
+    letter-spacing: .5px;
+}
+
+.b-rec-temp30 .brec-tags a:hover {
+    border-color: var(--brec-accent);
+    box-shadow: 0 0 20px rgba(var(--ug2), .25);
+    background: var(--brec-wash);
+}
+
+.b-rec-temp30 .brec-notes {
+    margin-top: 15px;
+    font-style: italic;
+}
+
+@keyframes brec30-orbit {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes brec30-seal-glow {
+    0%, 100% { box-shadow: 0 0 15px rgba(var(--ug2), .2), inset 0 0 20px rgba(var(--ug4), .1); }
+    50% { box-shadow: 0 0 40px rgba(var(--ug2), .55), inset 0 0 30px rgba(var(--ug4), .25); }
+}
+
+@keyframes brec30-title-shift {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+@keyframes brec30-rune-glow {
+    0%, 100% { filter: drop-shadow(0 0 4px rgba(var(--ug2), .15)); }
+    50% { filter: drop-shadow(0 0 16px rgba(var(--ug2), .6)); }
+}
+
+
+/* =========================================================
+   COLLECTION 26â€“30 â€” SHARED SAFEGUARDS
+   ========================================================= */
+
+:is(.b-rec-temp26, .b-rec-temp27, .b-rec-temp28, .b-rec-temp29, .b-rec-temp30) {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    margin-inline: auto;
+}
+
+:is(.b-rec-temp26, .b-rec-temp27, .b-rec-temp28, .b-rec-temp29, .b-rec-temp30) .brec-body {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    text-align: justify;
+    color: inherit;
+}
+
+:is(.b-rec-temp26, .b-rec-temp27, .b-rec-temp28, .b-rec-temp29, .b-rec-temp30) .brec-tags a {
+    display: inline-block;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+    transition: background .3s, border-color .3s, box-shadow .3s;
+}
+
+:is(.b-rec-temp26, .b-rec-temp27, .b-rec-temp28, .b-rec-temp29, .b-rec-temp30) a:focus-visible {
+    outline: 2px solid var(--brec-accent);
+    outline-offset: 3px;
+}
+
+
+/* =========================================================
+   RESPONSIVE ADJUSTMENTS
+   ========================================================= */
+
+@media (max-width: 480px) {
+    .b-rec-temp26 .brec-header {
+        padding-top: 30px;
+    }
+
+    .b-rec-temp26 .brec-watermark {
+        font-size: 110px;
+    }
+
+    .b-rec-temp26 .brec-details {
+        justify-content: flex-start;
+    }
+
+    .b-rec-temp27 .brec-layout {
+        grid-template-columns: 32px minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .b-rec-temp27 .brec-inscription {
+        padding-inline: 2px;
+        gap: 12px;
+    }
+
+    .b-rec-temp27 .brec-inscriptiontext {
+        font-size: .8em;
+        letter-spacing: 2px;
+    }
+
+    .b-rec-temp27 .brec-inscription .mi {
+        font-size: 17px;
+    }
+
+    .b-rec-temp27 .brec-inscription .mi:first-child {
+        font-size: 25px;
+    }
+
+    .b-rec-temp28 .brec-portrait {
+        float: none;
+        width: min(80%, 240px);
+        margin: 0 auto 30px;
+    }
+
+    .b-rec-temp28 .brec-footer {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .b-rec-temp28 .brec-footericons {
+        justify-content: center;
+    }
+
+    .b-rec-temp29 .brec-halo {
+        height: 170px;
+    }
+
+    .b-rec-temp29 .brec-halo .mi:nth-child(1) {
+        font-size: 85px;
+    }
+
+    .b-rec-temp30 {
+        padding: 5px;
+    }
+
+    .b-rec-temp30 .brec-cinema {
+        height: 280px;
+    }
+
+    .b-rec-temp30 .brec-corner {
+        width: 30px;
+        height: 30px;
+        font-size: 20px;
+    }
+
+    .b-rec-temp30 .brec-orbit .mi {
+        font-size: 20px;
+    }
+
+    .b-rec-temp30 .brec-frame {
+        grid-template-columns: 12px minmax(0, 1fr) 12px;
+        gap: 8px;
+        padding-inline: 10px;
+    }
+
+    .b-rec-temp30 .brec-rail {
+        font-size: 13px;
+    }
+
+    .b-rec-temp30 .brec-rail .mi:nth-child(even) {
+        font-size: 10px;
+    }
+
+    .b-rec-temp30 .brec-runes .mi {
+        font-size: 16px;
+    }
+
+    .b-rec-temp30 .brec-runes .mi:nth-child(2),
+    .b-rec-temp30 .brec-runes .mi:nth-child(6) {
+        font-size: 12px;
+    }
+
+    .b-rec-temp30 .brec-runes .mi:nth-child(3),
+    .b-rec-temp30 .brec-runes .mi:nth-child(5) {
+        font-size: 22px;
+    }
+
+    .b-rec-temp30 .brec-runes .mi:nth-child(4) {
+        font-size: 32px;
+    }
+
+    .b-rec-temp30 .brec-details {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    :is(.b-rec-temp26, .b-rec-temp27, .b-rec-temp28, .b-rec-temp29, .b-rec-temp30),
+    :is(.b-rec-temp26, .b-rec-temp27, .b-rec-temp28, .b-rec-temp29, .b-rec-temp30) *,
+    :is(.b-rec-temp26, .b-rec-temp27, .b-rec-temp28, .b-rec-temp29, .b-rec-temp30) *::before,
+    :is(.b-rec-temp26, .b-rec-temp27, .b-rec-temp28, .b-rec-temp29, .b-rec-temp30) *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .b-rec-temp30::before {
+        background: radial-gradient(350px circle at 50% 10%, rgba(var(--ug2), .15), transparent 80%);
+    }
+}
+
+@media (forced-colors: active) {
+    :is(.b-rec-temp26, .b-rec-temp27, .b-rec-temp28, .b-rec-temp29, .b-rec-temp30) .brec-title,
+    :is(.b-rec-temp26, .b-rec-temp27, .b-rec-temp28, .b-rec-temp29, .b-rec-temp30) .brec-body :is(b, strong) {
+        background: none;
+        color: inherit;
+        filter: none;
+    }
+}
