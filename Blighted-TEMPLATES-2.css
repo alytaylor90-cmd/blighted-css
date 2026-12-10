@@ -16566,3 +16566,870 @@
         transform: none;
     }
 }
+
+
+/* =========================================================
+   BLIGHTED RECKONING — CHARACTER REQUESTS
+   SHARED FOUNDATION
+   ========================================================= */
+
+.breq {
+    --rqg: linear-gradient(135deg, rgb(var(--ug1)), rgb(var(--ug2)), rgb(var(--ug3)), rgb(var(--ug4)));
+    --rql: rgba(var(--ug2), .35);
+    --rqw: rgba(var(--ug2), .09);
+    width: 100%;
+    max-width: 760px;
+    margin: 25px auto;
+    background: rgb(var(--layc));
+    color: rgb(var(--text1));
+    font-family: var(--font1, font1), sans-serif;
+    font-size: var(--bbtextsize, 13px);
+    line-height: 1.8;
+    container-type: inline-size;
+    overflow: hidden;
+    text-align: left;
+    isolation: isolate;
+}
+
+.breq,
+.breq *,
+.breq *::before,
+.breq *::after {
+    box-sizing: border-box;
+}
+
+.breq .rqhead,
+.breq .rqbody,
+.breq .rqcard,
+.breq .rqframe {
+    min-width: 0;
+}
+
+.breq .rqhead {
+    padding: 28px;
+    position: relative;
+}
+
+.breq .rqtitle {
+    display: block;
+    font: normal clamp(28px, 5vw, 48px)/1.15 var(--title1, title1), Georgia;
+    overflow-wrap: anywhere;
+    color: rgb(var(--text1));
+}
+
+.breq .rqsub {
+    display: block;
+    font-family: var(--title3, title3), Georgia;
+    margin-top: 8px;
+}
+
+.breq .rqtype,
+.breq .rqlabel {
+    display: block;
+    font: normal 10px/1.5 var(--font1, font1), sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.breq .rqtype {
+    margin-top: 12px;
+}
+
+.breq .rqbody {
+    padding: 24px;
+    text-align: justify;
+    overflow-wrap: anywhere;
+}
+
+.breq .rqbody p,
+.breq .rqdesc p {
+    margin: 0 0 1em;
+    text-align: justify;
+}
+
+.breq .rqbody p:last-child,
+.breq .rqdesc p:last-child {
+    margin-bottom: 0;
+}
+
+.breq .rqlabel {
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.breq .rqpic {
+    display: block;
+    width: 100%;
+    min-height: 120px;
+    background-color: var(--rqw);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.breq .rqfc {
+    padding: 14px;
+    border-top: 1px solid var(--rql);
+    overflow-wrap: anywhere;
+}
+
+.breq .rqfc .rqlabel {
+    margin-bottom: 4px;
+}
+
+.breq .rqname {
+    font: normal 25px/1.2 var(--title1, title1), Georgia;
+    display: block;
+    overflow-wrap: anywhere;
+    color: rgb(var(--text1));
+}
+
+.breq .rqdesc {
+    padding: 18px;
+    text-align: justify;
+    overflow-wrap: anywhere;
+}
+
+.breq .rqcard {
+    border: 1px solid var(--rql);
+    background: var(--rqw);
+}
+
+.breq .rqmeta {
+    padding: 15px;
+}
+
+.breq .rqroster {
+    padding: 20px;
+    display: grid;
+    gap: 15px;
+}
+
+.breq .rqhead::after {
+    content: '';
+    display: block;
+    height: 2px;
+    background: var(--rqg);
+    margin-top: 18px;
+}
+
+.breq .rqicon {
+    font-size: 30px;
+    color: rgb(var(--ug2));
+    display: block;
+    margin-bottom: 10px;
+}
+
+.breq .rqscroll {
+    overflow: auto;
+    scrollbar-width: thin;
+    scrollbar-color: rgb(var(--ug2)) transparent;
+}
+
+.breq summary {
+    cursor: pointer;
+    list-style: none;
+}
+
+.breq summary::-webkit-details-marker {
+    display: none;
+}
+
+.breq summary:focus-visible,
+.breq .rqscroll:focus-visible {
+    outline: 2px solid rgb(var(--ug2));
+    outline-offset: -2px;
+}
+
+.breq .rqcard summary .rqmeta::after {
+    content: 'Open / close';
+    display: block;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-top: 8px;
+}
+
+.breq .rqfc b {
+    font-weight: bold;
+}
+
+.breq .rqbody strong {
+    color: rgb(var(--ug2));
+}
+
+/* =========================================================
+   SINGLE CHARACTER REQUESTS
+   ========================================================= */
+
+/* S01 — THE DOSSIER */
+
+.breq-s01 {
+    grid-template-columns: 180px minmax(0, 1fr);
+    display: grid;
+    padding: 18px;
+    gap: 0;
+}
+
+.breq-s01 .rqpic {
+    height: 100%;
+    min-height: 320px;
+    border: 5px solid transparent;
+    background-origin: border-box;
+    background-clip: padding-box;
+}
+
+.breq-s01 .rqhead {
+    border-left: 4px solid;
+    border-image: var(--rqg) 1;
+}
+
+.breq-s01 .rqfc {
+    background: var(--rqw);
+}
+
+/* S02 — THE RELIQUARY */
+
+.breq-s02 {
+    max-width: 560px;
+    padding: 24px;
+    text-align: center;
+}
+
+.breq-s02 .rqpic {
+    width: 170px;
+    height: 220px;
+    margin: 0 auto;
+    border-radius: 100px 100px 0 0;
+    outline: 1px solid var(--rql);
+    outline-offset: 7px;
+}
+
+.breq-s02 .rqhead {
+    text-align: center;
+}
+
+.breq-s02 .rqbody {
+    border: 1px solid var(--rql);
+}
+
+.breq-s02 .rqfc {
+    text-align: center;
+}
+
+/* S03 — THE CINEMATIC */
+
+.breq-s03 {
+    max-width: 740px;
+}
+
+.breq-s03 .rqpic {
+    height: 270px;
+}
+
+.breq-s03 .rqhead {
+    margin: -35px 22px 0;
+    background: rgb(var(--layc));
+    border-top: 5px solid;
+    border-image: var(--rqg) 1;
+}
+
+.breq-s03 .rqbody {
+    padding: 30px;
+}
+
+.breq-s03 .rqfc {
+    margin: 0 30px 25px;
+}
+
+/* S04 — THE LETTER */
+
+.breq-s04 {
+    max-width: 600px;
+    padding: 30px;
+    border: 1px solid var(--rql);
+}
+
+.breq-s04 .rqhead {
+    padding: 0 0 20px;
+}
+
+.breq-s04 .rqbody {
+    padding: 0;
+}
+
+.breq-s04 .rqfc {
+    margin-top: 25px;
+    border: 1px solid var(--rql);
+    border-left: 5px solid;
+    border-image: var(--rqg) 1;
+}
+
+.breq-s04 .rqtitle {
+    font-family: var(--title2, title2), Georgia;
+}
+
+/* S05 — THE WATCHTOWER */
+
+.breq-s05 {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 190px;
+}
+
+.breq-s05 .rqpic {
+    height: 100%;
+    min-height: 380px;
+}
+
+.breq-s05 .rqframe {
+    grid-row: 1;
+    grid-column: 1;
+}
+
+.breq-s05 .rqbody {
+    max-height: 260px;
+    overflow: auto;
+    scrollbar-width: thin;
+}
+
+.breq-s05 .rqhead {
+    background: var(--rqw);
+}
+
+.breq-s05 .rqfc {
+    border-bottom: 4px solid;
+    border-image: var(--rqg) 1;
+}
+
+/* S06 — THE MEDALLION */
+
+.breq-s06 {
+    max-width: 590px;
+    padding: 20px;
+}
+
+.breq-s06 .rqpic {
+    width: 155px;
+    height: 155px;
+    border-radius: 50%;
+    margin: 15px auto;
+    outline: 3px double var(--rql);
+    outline-offset: 8px;
+}
+
+.breq-s06 .rqhead {
+    text-align: center;
+}
+
+.breq-s06 .rqbody {
+    border-top: 1px solid var(--rql);
+    border-bottom: 1px solid var(--rql);
+}
+
+.breq-s06 .rqfc {
+    text-align: center;
+    border: 0;
+}
+
+/* S07 — THE SPLIT CHRONICLE */
+
+.breq-s07 {
+    max-width: 720px;
+}
+
+.breq-s07 .rqhead {
+    background: var(--rqw);
+    text-align: right;
+}
+
+.breq-s07 .rqframe {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+}
+
+.breq-s07 .rqhead {
+    grid-column: 1/-1;
+}
+
+.breq-s07 .rqpic {
+    height: 100%;
+    min-height: 300px;
+}
+
+.breq-s07 .rqfc {
+    grid-column: 1/-1;
+    border-top: 5px solid;
+    border-image: var(--rqg) 1;
+}
+
+.breq-s07 .rqbody {
+    max-height: 330px;
+    overflow: auto;
+    scrollbar-width: thin;
+}
+
+/* S08 — THE OBELISK */
+
+.breq-s08 {
+    max-width: 460px;
+    padding: 12px;
+    border: 1px solid var(--rql);
+}
+
+.breq-s08 .rqpic {
+    height: 330px;
+    clip-path: polygon(0 0, 100% 0, 100% 88%, 50% 100%, 0 88%);
+}
+
+.breq-s08 .rqhead {
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.breq-s08 .rqbody {
+    padding: 18px;
+}
+
+.breq-s08 .rqfc {
+    background: var(--rqw);
+    text-align: center;
+}
+
+/* S09 — THE SEALED RECORD */
+
+.breq-s09 {
+    max-width: 650px;
+    padding: 18px;
+}
+
+.breq-s09 .rqhead {
+    border: 1px solid var(--rql);
+    text-align: center;
+}
+
+.breq-s09 .rqpic {
+    height: 180px;
+}
+
+.breq-s09 .rqbody {
+    padding: 22px;
+}
+
+.breq-s09 .rqfold {
+    border: 1px solid var(--rql);
+    margin-top: 12px;
+}
+
+.breq-s09 .rqfold summary {
+    padding: 15px;
+    background: var(--rqw);
+    border-left: 5px solid;
+    border-image: var(--rqg) 1;
+}
+
+.breq-s09 .rqfc {
+    border: 0;
+}
+
+/* S10 — THE MARGINALIA */
+
+.breq-s10 {
+    max-width: 680px;
+    padding: 25px;
+}
+
+.breq-s10 .rqhead {
+    padding: 0 0 20px 24px;
+    border-left: 8px solid;
+    border-image: var(--rqg) 1;
+}
+
+.breq-s10 .rqbody {
+    margin-left: 30px;
+    padding: 20px 0;
+}
+
+.breq-s10 .rqfc {
+    margin-left: 30px;
+    background: var(--rqw);
+}
+
+.breq-s10 .rqtitle {
+    font-family: var(--title3, title3), Georgia;
+}
+
+/* =========================================================
+   MULTIPLE CHARACTER REQUESTS
+   ========================================================= */
+
+/* M01 — THE CONSTELLATION */
+
+.breq-m01 .rqroster {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.breq-m01 .rqpic {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    margin: 20px auto 0;
+    outline: 2px solid var(--rql);
+    outline-offset: 5px;
+}
+
+.breq-m01 .rqmeta,
+.breq-m01 .rqhead {
+    text-align: center;
+}
+
+/* M02 — THE WAR COUNCIL */
+
+.breq-m02 .rqcard {
+    display: grid;
+    grid-template-columns: 145px minmax(0, 1fr);
+    border-left: 5px solid;
+    border-image: var(--rqg) 1;
+}
+
+.breq-m02 .rqpic {
+    height: 100%;
+}
+
+.breq-m02 .rqhead {
+    background: var(--rqw);
+}
+
+/* M03 — THE GALLERY */
+
+.breq-m03 .rqroster {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+}
+
+.breq-m03 .rqcard {
+    flex: 0 0 min(280px, 85%);
+    scroll-snap-align: start;
+}
+
+.breq-m03 .rqpic {
+    height: 240px;
+}
+
+.breq-m03 .rqdesc {
+    max-height: 190px;
+    overflow: auto;
+}
+
+.breq-m03 .rqhead {
+    text-align: center;
+}
+
+/* M04 — THE ARCHIVES */
+
+.breq-m04 .rqroster {
+    gap: 6px;
+}
+
+.breq-m04 .rqcard summary {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    align-items: center;
+}
+
+.breq-m04 .rqpic {
+    height: 90px;
+    min-height: 90px;
+}
+
+.breq-m04 .rqcard[open] {
+    border-left: 5px solid;
+    border-image: var(--rqg) 1;
+}
+
+.breq-m04 .rqhead {
+    border: 1px solid var(--rql);
+    margin: 20px;
+}
+
+/* M05 — THE BLOODLINE */
+
+.breq-m05 .rqroster {
+    position: relative;
+    padding-left: 45px;
+}
+
+.breq-m05 .rqroster::before {
+    content: "";
+    position: absolute;
+    left: 22px;
+    top: 20px;
+    bottom: 20px;
+    width: 3px;
+    background: var(--rqg);
+}
+
+.breq-m05 .rqcard {
+    position: relative;
+}
+
+.breq-m05 .rqcard::before {
+    content: "";
+    position: absolute;
+    left: -24px;
+    top: 35px;
+    width: 23px;
+    height: 1px;
+    background: var(--rqg);
+}
+
+.breq-m05 .rqpic {
+    height: 150px;
+}
+
+.breq-m05 .rqhead {
+    text-align: center;
+}
+
+/* M06 — THE TRIPTYCH */
+
+.breq-m06 .rqroster {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.breq-m06 .rqpic {
+    height: 210px;
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 50% 100%, 0 90%);
+}
+
+.breq-m06 .rqmeta {
+    text-align: center;
+}
+
+.breq-m06 .rqdesc {
+    padding: 12px;
+}
+
+.breq-m06 .rqfc {
+    padding: 10px;
+}
+
+.breq-m06 .rqname {
+    font-size: 20px;
+}
+
+/* M07 — THE LEDGER */
+
+.breq-m07 .rqroster {
+    gap: 0;
+}
+
+.breq-m07 .rqcard {
+    background: none;
+    border: 0;
+    border-top: 1px solid var(--rql);
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+
+.breq-m07 .rqmeta {
+    background: var(--rqw);
+}
+
+.breq-m07 .rqdesc {
+    padding: 15px;
+}
+
+.breq-m07 .rqfc {
+    grid-column: 1/-1;
+}
+
+.breq-m07 .rqhead {
+    padding-left: 45px;
+    border-left: 7px solid;
+    border-image: var(--rqg) 1;
+}
+
+/* M08 — THE PROCESSION */
+
+.breq-m08 .rqcard {
+    display: grid;
+    grid-template-columns: 160px minmax(0, 1fr);
+}
+
+.breq-m08 .rqcard:nth-child(even) {
+    grid-template-columns: minmax(0, 1fr) 160px;
+}
+
+.breq-m08 .rqcard:nth-child(even) .rqpic {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.breq-m08 .rqcard:nth-child(even) .rqinfo {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.breq-m08 .rqpic {
+    height: 100%;
+}
+
+.breq-m08 .rqhead {
+    text-align: right;
+}
+
+/* M09 — THE EXPEDITION */
+
+.breq-m09 .rqroster {
+    max-height: 520px;
+    overflow: auto;
+    scrollbar-width: thin;
+}
+
+.breq-m09 .rqcard {
+    display: grid;
+    grid-template-columns: 100px minmax(0, 1fr);
+}
+
+.breq-m09 .rqpic {
+    height: 100%;
+    min-height: 180px;
+}
+
+.breq-m09 .rqhead {
+    background: var(--rqw);
+}
+
+.breq-m09 .rqbody {
+    border-bottom: 4px solid;
+    border-image: var(--rqg) 1;
+}
+
+/* M10 — THE PANTHEON */
+
+.breq-m10 .rqroster {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.breq-m10 .rqcard {
+    border-radius: 100px 100px 0 0;
+    overflow: hidden;
+    border-top: 4px solid rgb(var(--ug2));
+}
+
+.breq-m10 .rqpic {
+    height: 250px;
+}
+
+.breq-m10 .rqmeta,
+.breq-m10 .rqhead {
+    text-align: center;
+}
+
+.breq-m10 .rqfc {
+    border-bottom: 4px solid;
+    border-image: var(--rqg) 1;
+}
+
+/* =========================================================
+   RESPONSIVE BEHAVIOUR
+   ========================================================= */
+
+@container (max-width: 480px) {
+    .breq .rqframe,
+    .breq .rqroster:not(.breq-m03 .rqroster),
+    .breq .rqcard:not(details) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .breq .rqcard:nth-child(even) .rqpic,
+    .breq .rqcard:nth-child(even) .rqinfo {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .breq .rqcard .rqpic {
+        min-height: 140px;
+    }
+
+    .breq .rqbody {
+        padding: 16px;
+    }
+
+    .breq .rqhead {
+        padding: 18px;
+    }
+
+    .breq .rqfc {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .breq.breq-s01,
+    .breq.breq-s05 {
+        display: block;
+    }
+
+    .breq-s01 .rqpic,
+    .breq-s05 .rqpic {
+        height: 220px;
+        min-height: 0;
+    }
+
+    .breq-s05 .rqframe {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}
+
+.breq .rqtitle,
+.breq .rqname {
+    background-image: var(--rqg);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.breq .rqicon {
+    display: inline-block;
+    background-image: var(--rqg);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.breq .rqbody b,
+.breq .rqbody strong,
+.breq .rqdesc b,
+.breq .rqdesc strong {
+    background-image: var(--rqg);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: 800;
+}
+
+.breq * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(var(--ug2), .65) transparent;
+}
+
+.breq *::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+
+.breq *::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.breq *::-webkit-scrollbar-thumb {
+    background: var(--rqg);
+}
+
